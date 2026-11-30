@@ -233,22 +233,6 @@
   date: July 4-6, 2026
   place: Shanghai, China
   country: China
-- name: SAT
-  description: International Conference on Theory and Applications of Satisfiability Testing
-  year: 2026
-  link: https://satisfiability.org/SAT26/
-  deadlines:
-  - date: '2026-03-10T23:59:59-12:00'
-    abstract: '2026-03-02T23:59:59-12:00'
-  areas:
-  - CT
-  tags:
-  - CORE-A
-  tba: true
-  dblp: https://dblp.org/db/conf/sat/index.html
-  date: July 20 - July 23, 2026
-  place: Lisbon, Portugal
-  country: Portugal
 - name: APNet
   description: Asia-Pacific Workshop on Networking
   year: 2026
@@ -5139,6 +5123,21 @@
   date: August 22-25, 2027
   place: Nijmegen, Netherlands
   country: Netherlands
+- name: SAT
+  description: International Conference on Theory and Applications of Satisfiability Testing
+  year: 2027
+  link: https://satisfiability.org/SAT27/
+  deadlines:
+  - date: '2027-02-22T23:59:59-12:00'
+    abstract: '2027-02-15T23:59:59-12:00'
+  areas:
+  - CT
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/sat/index.html
+  date: July 5-9, 2027
+  place: Barcelona, Spain
+  country: Spain
 - name: ICFP
   description: International Conference on Function Programming
   year: 2027
