@@ -298,18 +298,6 @@ DESCRIPTION:ACM International Conference on Multimedia Systems\nhttps://202
 URL:https://2027.acmmmsys.org
 END:VEVENT
 BEGIN:VEVENT
-UID:secon-2027-0-paper@conference-deadlines
-DTSTAMP:20261201T045959Z
-DTSTART:20261201T045959Z
-DTEND:20261201T052959Z
-TRANSP:TRANSPARENT
-SUMMARY:SECON 2027 deadline (Acceptance results: February 15 (date-only\; A
- oE end-of-day default converted to UTC-5).)
-DESCRIPTION:IEEE International Conference on Sensing\, Communication\, and 
- Networking\nhttps://secon2027.ieee-secon.org/\nLocation: Lisbon\, Portugal
-URL:https://secon2027.ieee-secon.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:wowmom-2027-0-paper@conference-deadlines
 DTSTAMP:20261202T115959Z
 DTSTART:20261202T115959Z
@@ -395,6 +383,17 @@ DESCRIPTION:ACM International Conference on Mobile Systems\, Applications\,
   and Services\nhttps://www.sigmobile.org/mobisys/2027/\nLocation: Ho Chi M
  inh City\, Vietnam
 URL:https://www.sigmobile.org/mobisys/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:secon-2027-0-paper@conference-deadlines
+DTSTAMP:20261223T115959Z
+DTSTART:20261223T115959Z
+DTEND:20261223T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SECON 2027 deadline
+DESCRIPTION:IEEE International Conference on Sensing\, Communication\, and 
+ Networking\nhttps://secon2027.ieee-secon.org/\nLocation: Lisbon\, Portugal
+URL:https://secon2027.ieee-secon.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:nossdav-2027-0-paper@conference-deadlines

@@ -363,74 +363,6 @@ DESCRIPTION:IEEE Symposium on Security and Privacy\nhttps://sp2027.ieee-sec
 URL:https://sp2027.ieee-security.org/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:acisp-2027-0-paper@conference-deadlines
-DTSTAMP:20261201T115959Z
-DTSTART:20261201T115959Z
-DTEND:20261201T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ACISP 2027 deadline (1st round Deadline)
-DESCRIPTION:Australasia Conference on Information Security and Privacy\nhtt
- ps://acisp.org/\nLocation: Melbourne\, Australia
-URL:https://acisp.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:acisp-2027-1-paper@conference-deadlines
-DTSTAMP:20270302T115959Z
-DTSTART:20270302T115959Z
-DTEND:20270302T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ACISP 2027 deadline (2nd round Deadline)
-DESCRIPTION:Australasia Conference on Information Security and Privacy\nhtt
- ps://acisp.org/\nLocation: Melbourne\, Australia
-URL:https://acisp.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:blocksys-2027-0-paper@conference-deadlines
-DTSTAMP:20261201T115959Z
-DTSTART:20261201T115959Z
-DTEND:20261201T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:BlockSys 2027 deadline (Round 1 Submission Deadline)
-DESCRIPTION:International Conference on Blockchain\, Artificial Intelligenc
- e\, and Trustworthy Systems\nhttps://blocksys.info/2027/\nLocation: Foshan
- \, China
-URL:https://blocksys.info/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:blocksys-2027-1-paper@conference-deadlines
-DTSTAMP:20270201T115959Z
-DTSTART:20270201T115959Z
-DTEND:20270201T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:BlockSys 2027 deadline (Round 2 Submission Deadline)
-DESCRIPTION:International Conference on Blockchain\, Artificial Intelligenc
- e\, and Trustworthy Systems\nhttps://blocksys.info/2027/\nLocation: Foshan
- \, China
-URL:https://blocksys.info/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:pets-2027-0-paper@conference-deadlines
-DTSTAMP:20261201T115959Z
-DTSTART:20261201T115959Z
-DTEND:20261201T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PETS 2027 deadline (Issue 3 Paper Submission Deadline)
-DESCRIPTION:Privacy Enhancing Technologies Symposium\nhttps://petsymposium.
- org/cfp27.php\nLocation: Delft\, The Netherlands
-URL:https://petsymposium.org/cfp27.php
-END:VEVENT
-BEGIN:VEVENT
-UID:pets-2027-1-paper@conference-deadlines
-DTSTAMP:20270301T115959Z
-DTSTART:20270301T115959Z
-DTEND:20270301T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PETS 2027 deadline (Issue 4 Paper Submission Deadline)
-DESCRIPTION:Privacy Enhancing Technologies Symposium\nhttps://petsymposium.
- org/cfp27.php\nLocation: Delft\, The Netherlands
-URL:https://petsymposium.org/cfp27.php
-END:VEVENT
-BEGIN:VEVENT
 UID:fse-2027-0-paper@conference-deadlines
 DTSTAMP:20261202T115959Z
 DTSTART:20261202T115959Z
@@ -608,6 +540,18 @@ DESCRIPTION:IEEE Computer Security Foundations Symposium\nhttps://www.ieee-
 URL:https://www.ieee-security.org/TC/CSF2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:blocksys-2027-0-paper@conference-deadlines
+DTSTAMP:20270201T115959Z
+DTSTART:20270201T115959Z
+DTEND:20270201T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:BlockSys 2027 deadline (Round 2 Submission Deadline)
+DESCRIPTION:International Conference on Blockchain\, Artificial Intelligenc
+ e\, and Trustworthy Systems\nhttps://blocksys.info/2027/\nLocation: Foshan
+ \, China
+URL:https://blocksys.info/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:securecomm-2027-0-paper@conference-deadlines
 DTSTAMP:20270202T115959Z
 DTSTART:20270202T115959Z
@@ -652,5 +596,27 @@ SUMMARY:SACMAT 2027 deadline (Second Cycle)
 DESCRIPTION:ACM Symposium on Access Control Models and Technologies\nhttps:
  //www.sacmat.org/2027/\nLocation: Durham\, England\, United Kingdom
 URL:https://www.sacmat.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:pets-2027-0-paper@conference-deadlines
+DTSTAMP:20270301T115959Z
+DTSTART:20270301T115959Z
+DTEND:20270301T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PETS 2027 deadline (Issue 4 Paper Submission Deadline)
+DESCRIPTION:Privacy Enhancing Technologies Symposium\nhttps://petsymposium.
+ org/cfp27.php\nLocation: Delft\, The Netherlands
+URL:https://petsymposium.org/cfp27.php
+END:VEVENT
+BEGIN:VEVENT
+UID:acisp-2027-0-paper@conference-deadlines
+DTSTAMP:20270302T115959Z
+DTSTART:20270302T115959Z
+DTEND:20270302T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ACISP 2027 deadline (2nd round Deadline)
+DESCRIPTION:Australasia Conference on Information Security and Privacy\nhtt
+ ps://acisp.org/\nLocation: Melbourne\, Australia
+URL:https://acisp.org/
 END:VEVENT
 END:VCALENDAR

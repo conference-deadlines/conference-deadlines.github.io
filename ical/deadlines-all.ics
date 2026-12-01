@@ -3869,86 +3869,6 @@ DESCRIPTION:European Symposium on Artificial Neural Networks\, Computationa
 URL:https://www.esann.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:secon-2027-0-paper@conference-deadlines
-DTSTAMP:20261201T045959Z
-DTSTART:20261201T045959Z
-DTEND:20261201T052959Z
-TRANSP:TRANSPARENT
-SUMMARY:SECON 2027 deadline (Acceptance results: February 15 (date-only\; A
- oE end-of-day default converted to UTC-5).)
-DESCRIPTION:IEEE International Conference on Sensing\, Communication\, and 
- Networking\nhttps://secon2027.ieee-secon.org/\nLocation: Lisbon\, Portugal
-URL:https://secon2027.ieee-secon.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:acisp-2027-0-paper@conference-deadlines
-DTSTAMP:20261201T115959Z
-DTSTART:20261201T115959Z
-DTEND:20261201T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ACISP 2027 deadline (1st round Deadline)
-DESCRIPTION:Australasia Conference on Information Security and Privacy\nhtt
- ps://acisp.org/\nLocation: Melbourne\, Australia
-URL:https://acisp.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:acisp-2027-1-paper@conference-deadlines
-DTSTAMP:20270302T115959Z
-DTSTART:20270302T115959Z
-DTEND:20270302T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ACISP 2027 deadline (2nd round Deadline)
-DESCRIPTION:Australasia Conference on Information Security and Privacy\nhtt
- ps://acisp.org/\nLocation: Melbourne\, Australia
-URL:https://acisp.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:blocksys-2027-0-paper@conference-deadlines
-DTSTAMP:20261201T115959Z
-DTSTART:20261201T115959Z
-DTEND:20261201T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:BlockSys 2027 deadline (Round 1 Submission Deadline)
-DESCRIPTION:International Conference on Blockchain\, Artificial Intelligenc
- e\, and Trustworthy Systems\nhttps://blocksys.info/2027/\nLocation: Foshan
- \, China
-URL:https://blocksys.info/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:blocksys-2027-1-paper@conference-deadlines
-DTSTAMP:20270201T115959Z
-DTSTART:20270201T115959Z
-DTEND:20270201T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:BlockSys 2027 deadline (Round 2 Submission Deadline)
-DESCRIPTION:International Conference on Blockchain\, Artificial Intelligenc
- e\, and Trustworthy Systems\nhttps://blocksys.info/2027/\nLocation: Foshan
- \, China
-URL:https://blocksys.info/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:pets-2027-0-paper@conference-deadlines
-DTSTAMP:20261201T115959Z
-DTSTART:20261201T115959Z
-DTEND:20261201T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PETS 2027 deadline (Issue 3 Paper Submission Deadline)
-DESCRIPTION:Privacy Enhancing Technologies Symposium\nhttps://petsymposium.
- org/cfp27.php\nLocation: Delft\, The Netherlands
-URL:https://petsymposium.org/cfp27.php
-END:VEVENT
-BEGIN:VEVENT
-UID:pets-2027-1-paper@conference-deadlines
-DTSTAMP:20270301T115959Z
-DTSTART:20270301T115959Z
-DTEND:20270301T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PETS 2027 deadline (Issue 4 Paper Submission Deadline)
-DESCRIPTION:Privacy Enhancing Technologies Symposium\nhttps://petsymposium.
- org/cfp27.php\nLocation: Delft\, The Netherlands
-URL:https://petsymposium.org/cfp27.php
-END:VEVENT
-BEGIN:VEVENT
 UID:cscwd-2027-0-paper@conference-deadlines
 DTSTAMP:20261201T115959Z
 DTSTART:20261201T115959Z
@@ -4625,6 +4545,17 @@ DESCRIPTION:International Conference on Geometric Modeling and Processing\n
 URL:https://gmp-conference-2027.github.io/gmp2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:secon-2027-0-paper@conference-deadlines
+DTSTAMP:20261223T115959Z
+DTSTART:20261223T115959Z
+DTEND:20261223T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SECON 2027 deadline
+DESCRIPTION:IEEE International Conference on Sensing\, Communication\, and 
+ Networking\nhttps://secon2027.ieee-secon.org/\nLocation: Lisbon\, Portugal
+URL:https://secon2027.ieee-secon.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:coling-2027-0-paper@conference-deadlines
 DTSTAMP:20261224T115959Z
 DTSTART:20261224T115959Z
@@ -5225,6 +5156,18 @@ DESCRIPTION:Annual Conference on Learning Theory\nhttps://learningtheory.or
 URL:https://learningtheory.org/colt2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:blocksys-2027-0-paper@conference-deadlines
+DTSTAMP:20270201T115959Z
+DTSTART:20270201T115959Z
+DTEND:20270201T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:BlockSys 2027 deadline (Round 2 Submission Deadline)
+DESCRIPTION:International Conference on Blockchain\, Artificial Intelligenc
+ e\, and Trustworthy Systems\nhttps://blocksys.info/2027/\nLocation: Foshan
+ \, China
+URL:https://blocksys.info/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:compsac-2027-0-paper@conference-deadlines
 DTSTAMP:20270201T115959Z
 DTSTART:20270201T115959Z
@@ -5586,6 +5529,17 @@ DESCRIPTION:International Conference on Software Maintenance and Evolution\
 URL:https://conf.researchr.org/home/icsme-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:pets-2027-0-paper@conference-deadlines
+DTSTAMP:20270301T115959Z
+DTSTART:20270301T115959Z
+DTEND:20270301T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PETS 2027 deadline (Issue 4 Paper Submission Deadline)
+DESCRIPTION:Privacy Enhancing Technologies Symposium\nhttps://petsymposium.
+ org/cfp27.php\nLocation: Delft\, The Netherlands
+URL:https://petsymposium.org/cfp27.php
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-cec-2027-0-paper@conference-deadlines
 DTSTAMP:20270301T115959Z
 DTSTART:20270301T115959Z
@@ -5595,6 +5549,17 @@ SUMMARY:IEEE CEC 2027 deadline
 DESCRIPTION:IEEE Congress on Evolutionary Computation\nhttps://ieeecec.org/
  2027\nLocation: Edinburgh\, Scotland\, UK
 URL:https://ieeecec.org/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:acisp-2027-0-paper@conference-deadlines
+DTSTAMP:20270302T115959Z
+DTSTART:20270302T115959Z
+DTEND:20270302T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ACISP 2027 deadline (2nd round Deadline)
+DESCRIPTION:Australasia Conference on Information Security and Privacy\nhtt
+ ps://acisp.org/\nLocation: Melbourne\, Australia
+URL:https://acisp.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:re-2027-0-abstract@conference-deadlines
@@ -5676,30 +5641,6 @@ DESCRIPTION:International Conference on Document Analysis and Recognition\n
 URL:https://icdar2027.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:apweb-waim-2027-0-paper@conference-deadlines
-DTSTAMP:20270308T115959Z
-DTSTART:20270308T115959Z
-DTEND:20270308T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:APWeb-WAIM 2027 deadline
-DESCRIPTION:APWeb-WAIM joint international conference on Web and Big Data\n
- https://conferences.sigappfr.org/apweb2027/\nLocation: Guiyang\, China / O
- nline
-URL:https://conferences.sigappfr.org/apweb2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:apweb-waim-2027-1-paper@conference-deadlines
-DTSTAMP:20270515T115959Z
-DTSTART:20270515T115959Z
-DTEND:20270515T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:APWeb-WAIM 2027 deadline
-DESCRIPTION:APWeb-WAIM joint international conference on Web and Big Data\n
- https://conferences.sigappfr.org/apweb2027/\nLocation: Guiyang\, China / O
- nline
-URL:https://conferences.sigappfr.org/apweb2027/
-END:VEVENT
-BEGIN:VEVENT
 UID:smi-2027-0-abstract@conference-deadlines
 DTSTAMP:20270302T115959Z
 DTSTART:20270302T115959Z
@@ -5744,6 +5685,30 @@ SUMMARY:ICPR 2027 deadline (All dates tentative\; March 1 is paper registra
 DESCRIPTION:International Conference on Pattern Recognition\nhttps://www.ic
  pr2027.com/\nLocation: Online
 URL:https://www.icpr2027.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:apweb-waim-2027-0-paper@conference-deadlines
+DTSTAMP:20270310T115959Z
+DTSTART:20270310T115959Z
+DTEND:20270310T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:APWeb-WAIM 2027 deadline
+DESCRIPTION:APWeb-WAIM joint international conference on Web and Big Data\n
+ https://conferences.sigappfr.org/apweb2027/\nLocation: Guiyang\, China / O
+ nline
+URL:https://conferences.sigappfr.org/apweb2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:apweb-waim-2027-1-paper@conference-deadlines
+DTSTAMP:20270515T115959Z
+DTSTART:20270515T115959Z
+DTEND:20270515T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:APWeb-WAIM 2027 deadline
+DESCRIPTION:APWeb-WAIM joint international conference on Web and Big Data\n
+ https://conferences.sigappfr.org/apweb2027/\nLocation: Guiyang\, China / O
+ nline
+URL:https://conferences.sigappfr.org/apweb2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:icic-2027-0-paper@conference-deadlines

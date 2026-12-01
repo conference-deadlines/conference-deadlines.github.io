@@ -3742,72 +3742,6 @@
   date: April 21 - 23, 2027
   place: Bruges, Belgium and Online
   country: Belgium
-- name: SECON
-  description: IEEE International Conference on Sensing, Communication, and Networking
-  year: 2027
-  link: https://secon2027.ieee-secon.org/
-  deadlines:
-  - date: '2026-11-30T23:59:59-05:00'
-    comment: 'Acceptance results: February 15 (date-only; AoE end-of-day default converted to UTC-5).'
-  areas:
-  - NW
-  tags:
-  - CORE-B
-  dblp: https://dblp.org/db/conf/secon/index.html
-  date: May 5-7, 2027
-  place: Lisbon, Portugal
-  country: Portugal
-- name: ACISP
-  description: Australasia Conference on Information Security and Privacy
-  year: 2027
-  link: https://acisp.org/
-  deadlines:
-  - date: '2026-11-30T23:59:59-12:00'
-    comment: 1st round Deadline
-  - date: '2027-03-01T23:59:59-12:00'
-    comment: 2nd round Deadline
-  areas:
-  - SC
-  tags:
-  - CORE-N
-  dblp: https://dblp.org/db/conf/acisp/index.html
-  date: July 7-10, 2027
-  place: Melbourne, Australia
-  country: Australia
-- name: BlockSys
-  description: International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems
-  year: 2027
-  link: https://blocksys.info/2027/
-  deadlines:
-  - date: '2026-11-30T23:59:59-12:00'
-    comment: Round 1 Submission Deadline
-  - date: '2027-01-31T23:59:59-12:00'
-    comment: Round 2 Submission Deadline
-  areas:
-  - SC
-  tags:
-  - CORE-N
-  dblp: https://dblp.org/db/conf/blocksys/index.html
-  date: April 9-11, 2027
-  place: Foshan, China
-  country: China
-- name: PETS
-  description: Privacy Enhancing Technologies Symposium
-  year: 2027
-  link: https://petsymposium.org/cfp27.php
-  deadlines:
-  - date: '2026-11-30T23:59:59-12:00'
-    comment: Issue 3 Paper Submission Deadline
-  - date: '2027-02-28T23:59:59-12:00'
-    comment: Issue 4 Paper Submission Deadline
-  areas:
-  - SC
-  tags:
-  - CORE-A
-  dblp: https://dblp.org/db/conf/pet/index.html
-  date: July 19-24, 2027
-  place: Delft, The Netherlands
-  country: Netherlands
 - name: CSCWD
   description: International Conference on Computer Supported Cooperative Work in Design
   year: 2027
@@ -3819,6 +3753,7 @@
   - HI
   tags:
   - CORE-C
+  tba: true
   dblp: https://dblp.org/db/conf/cscwd/index.html
   date: May 26-28, 2027
   place: Brisbane, Australia
@@ -4318,6 +4253,20 @@
   date: June 21-25, 2027
   place: Singapore
   country: Singapore
+- name: SECON
+  description: IEEE International Conference on Sensing, Communication, and Networking
+  year: 2027
+  link: https://secon2027.ieee-secon.org/
+  deadlines:
+  - date: '2026-12-22T23:59:59-12:00'
+  areas:
+  - NW
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/secon/index.html
+  date: May 5-7, 2027
+  place: Lisbon, Portugal
+  country: Portugal
 - name: COLING
   description: International Conference on Computational Linguistics
   year: 2027
@@ -4830,6 +4779,21 @@
   date: June 28 - July 2, 2027
   place: Tokyo, Japan
   country: Japan
+- name: BlockSys
+  description: International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems
+  year: 2027
+  link: https://blocksys.info/2027/
+  deadlines:
+  - date: '2027-01-31T23:59:59-12:00'
+    comment: Round 2 Submission Deadline
+  areas:
+  - SC
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/blocksys/index.html
+  date: April 9-11, 2027
+  place: Foshan, China
+  country: China
 - name: COMPSAC
   description: International Computer Software and Applications Conference
   year: 2027
@@ -5168,6 +5132,21 @@
   date: September 7-11, 2027
   place: Toronto, Canada
   country: Canada
+- name: PETS
+  description: Privacy Enhancing Technologies Symposium
+  year: 2027
+  link: https://petsymposium.org/cfp27.php
+  deadlines:
+  - date: '2027-02-28T23:59:59-12:00'
+    comment: Issue 4 Paper Submission Deadline
+  areas:
+  - SC
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/pet/index.html
+  date: July 19-24, 2027
+  place: Delft, The Netherlands
+  country: Netherlands
 - name: IEEE CEC
   description: IEEE Congress on Evolutionary Computation
   year: 2027
@@ -5182,6 +5161,21 @@
   date: July 25-28, 2027
   place: Edinburgh, Scotland, UK
   country: United Kingdom
+- name: ACISP
+  description: Australasia Conference on Information Security and Privacy
+  year: 2027
+  link: https://acisp.org/
+  deadlines:
+  - date: '2027-03-01T23:59:59-12:00'
+    comment: 2nd round Deadline
+  areas:
+  - SC
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/acisp/index.html
+  date: July 7-10, 2027
+  place: Melbourne, Australia
+  country: Australia
 - name: RE
   description: IEEE International Requirements Engineering Conference
   year: 2027
@@ -5246,21 +5240,6 @@
   date: August 18 - 22, 2027
   place: Kuala Lumpur, Malaysia
   country: Malaysia
-- name: APWeb-WAIM
-  description: APWeb-WAIM joint international conference on Web and Big Data
-  year: 2027
-  link: https://conferences.sigappfr.org/apweb2027/
-  deadlines:
-  - date: '2027-03-07T23:59:59-12:00'
-  - date: '2027-05-14T23:59:59-12:00'
-  areas:
-  - DB
-  tags:
-  - CORE-C
-  dblp: https://dblp.org/db/conf/APWeb/index.html
-  date: August 29-31, 2027
-  place: Guiyang, China / Online
-  country: China / Online
 - name: SMI
   description: Shape Modeling International
   year: 2027
@@ -5292,6 +5271,21 @@
   dblp: https://dblp.org/db/conf/icpr/index.html
   date: October 4-6 and 14-15, 2027
   place: Online
+- name: APWeb-WAIM
+  description: APWeb-WAIM joint international conference on Web and Big Data
+  year: 2027
+  link: https://conferences.sigappfr.org/apweb2027/
+  deadlines:
+  - date: '2027-03-09T23:59:59-12:00'
+  - date: '2027-05-14T23:59:59-12:00'
+  areas:
+  - DB
+  tags:
+  - CORE-C
+  dblp: https://dblp.org/db/conf/APWeb/index.html
+  date: August 29-31, 2027
+  place: Guiyang, China / Online
+  country: China / Online
 - name: ICIC
   description: International Conference on Intelligent Computing
   year: 2027
