@@ -1565,22 +1565,6 @@
   date: October 17-19, 2026
   place: Haining, Zhejiang, China
   country: China
-- name: PG
-  description: Pacific Graphics, The Pacific Conference on Computer Graphics and Applications
-  year: 2026
-  link: https://pacificgraphics2026.github.io/
-  deadlines:
-  - date: '2026-06-08T23:59:59-12:00'
-    abstract: '2026-06-01T23:59:59-12:00'
-  areas:
-  - CG
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/pg/index.html
-  date: October 6-9, 2026
-  place: Singapore Management University, Singapore
-  country: Singapore
 - name: ICCD
   description: International Conference on Computer Design
   year: 2026
@@ -3758,25 +3742,6 @@
   date: May 26-28, 2027
   place: Brisbane, Australia
   country: Australia
-- name: VLDB
-  description: International Conference on Very Large Data Bases
-  year: 2027
-  link: https://www.vldb.org/2027/
-  deadlines:
-  - date: '2026-12-01T17:00:00-08:00'
-    abstract: '2026-11-25T17:00:00-08:00'
-  - date: '2027-01-01T17:00:00-08:00'
-    abstract: '2026-12-25T17:00:00-08:00'
-  - date: '2027-02-01T17:00:00-08:00'
-    abstract: '2027-01-25T17:00:00-08:00'
-  areas:
-  - DB
-  tags:
-  - CORE-ASTAR
-  dblp: https://dblp.org/db/conf/vldb/index.html
-  date: August 23 - August 27, 2027
-  place: Athens, Greece
-  country: Greece
 - name: WoWMoM
   description: IEEE International Symposium on a World of Wireless, Mobile and Multimedia Networks
   year: 2027
@@ -3787,6 +3752,7 @@
   - NW
   tags:
   - CORE-B
+  tba: true
   dblp: https://dblp.org/db/conf/wowmom/index.html
   date: June 21-24, 2027
   place: Irvine, California, USA
@@ -3802,55 +3768,11 @@
   - SC
   tags:
   - CORE-B
+  tba: true
   dblp: https://dblp.org/db/conf/fse/index.html
   date: May 24-28, 2027
   place: Maastricht, Netherlands
   country: Netherlands
-- name: CVC
-  description: Computer Vision Conference
-  year: 2027
-  link: https://saiconference.com/CVC
-  deadlines:
-  - date: '2026-12-01T23:59:59-12:00'
-    comment: Round 2
-  areas:
-  - AI
-  tags:
-  - CORE-N
-  dblp: https://dblp.org/db/conf/cvc/index.html
-  date: April 15-16, 2027
-  place: Amsterdam, Netherlands
-  country: Netherlands
-- name: IntelliSys
-  description: Intelligent Systems Conference
-  year: 2027
-  link: https://saiconference.com/IntelliSys
-  deadlines:
-  - date: '2026-12-01T23:59:59-12:00'
-    comment: Round 2
-  areas:
-  - AI
-  tags:
-  - CORE-N
-  dblp: https://dblp.org/db/conf/intellisys/index.html
-  date: September 2-3, 2027
-  place: Amsterdam, Netherlands
-  country: Netherlands
-- name: SAI
-  description: Computing Conference (SAI)
-  year: 2027
-  link: https://saiconference.com/Computing
-  deadlines:
-  - date: '2026-12-01T23:59:59-12:00'
-    comment: Round 2
-  areas:
-  - MX
-  tags:
-  - CORE-N
-  dblp: https://dblp.org/db/conf/sai/index.html
-  date: July 8-9, 2027
-  place: London, United Kingdom
-  country: United Kingdom
 - name: DSN
   description: International Conference on Dependable Systems and Networks
   year: 2027
@@ -4207,6 +4129,68 @@
   date: June 14-16, 2027
   place: Linköping University, Linköping, Sweden
   country: Sweden
+- name: CVC
+  description: Computer Vision Conference
+  year: 2027
+  link: https://saiconference.com/CVC
+  deadlines:
+  - date: '2026-12-15T23:59:59-12:00'
+    comment: Round 2
+  areas:
+  - AI
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/cvc/index.html
+  date: April 15-16, 2027
+  place: Amsterdam, Netherlands
+  country: Netherlands
+- name: IntelliSys
+  description: Intelligent Systems Conference
+  year: 2027
+  link: https://saiconference.com/IntelliSys
+  deadlines:
+  - date: '2026-12-15T23:59:59-12:00'
+    comment: Round 2
+  areas:
+  - AI
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/intellisys/index.html
+  date: September 2-3, 2027
+  place: Amsterdam, Netherlands
+  country: Netherlands
+- name: FTC
+  description: Future Technologies Conference
+  year: 2027
+  link: https://saiconference.com/FTC
+  deadlines:
+  - date: '2026-12-15T23:59:59-12:00'
+    comment: Round 1
+  - date: '2027-01-15T23:59:59-12:00'
+    comment: Round 2
+  areas:
+  - MX
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/ftc/index.html
+  date: October 14-15, 2027
+  place: Nice, France
+  country: France
+- name: SAI
+  description: Computing Conference (SAI)
+  year: 2027
+  link: https://saiconference.com/Computing
+  deadlines:
+  - date: '2026-12-15T23:59:59-12:00'
+    comment: Round 2
+  areas:
+  - MX
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/sai/index.html
+  date: July 8-9, 2027
+  place: London, United Kingdom
+  country: United Kingdom
 - name: ESWC
   description: European Semantic Web Conference
   year: 2027
@@ -4311,6 +4295,25 @@
   date: July 13-17, 2027
   place: Xiamen, China
   country: China
+- name: VLDB
+  description: International Conference on Very Large Data Bases
+  year: 2027
+  link: https://www.vldb.org/2027/
+  deadlines:
+  - date: '2027-01-01T17:00:00-08:00'
+    abstract: '2026-12-25T17:00:00-08:00'
+  - date: '2027-02-01T17:00:00-08:00'
+    abstract: '2027-01-25T17:00:00-08:00'
+  - date: '2027-03-01T17:00:00-08:00'
+    abstract: '2027-02-25T17:00:00-08:00'
+  areas:
+  - DB
+  tags:
+  - CORE-ASTAR
+  dblp: https://dblp.org/db/conf/vldb/index.html
+  date: August 23 - August 27, 2027
+  place: Athens, Greece
+  country: Greece
 - name: ACL
   description: Annual Meeting of the Association for Computational Linguistics
   year: 2027
@@ -5102,6 +5105,21 @@
   date: July 5-9, 2027
   place: Barcelona, Spain
   country: Spain
+- name: MICCAI
+  description: International Conference on Medical Image Computing and Computer Assisted Intervention
+  year: 2027
+  link: https://conferences.miccai.org/2027/en/
+  deadlines:
+  - date: '2027-02-25T23:59:59-08:00'
+    abstract: '2027-02-11T23:59:59-08:00'
+  areas:
+  - MX
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/miccai/index.html
+  date: September 28-30, 2027
+  place: Auckland, New Zealand
+  country: New Zealand
 - name: ICFP
   description: International Conference on Function Programming
   year: 2027

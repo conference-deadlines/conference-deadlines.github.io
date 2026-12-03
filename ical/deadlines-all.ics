@@ -1712,30 +1712,6 @@ DESCRIPTION:CAAI International Conference on Artificial Intelligence\nhttps
 URL:https://cicai.caai.cn/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pg-2026-0-abstract@conference-deadlines
-DTSTAMP:20260602T115959Z
-DTSTART:20260602T115959Z
-DTEND:20260602T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PG 2026 abstract deadline
-DESCRIPTION:Pacific Graphics\, The Pacific Conference on Computer Graphics 
- and Applications\nhttps://pacificgraphics2026.github.io/\nLocation: Singap
- ore Management University\, Singapore
-URL:https://pacificgraphics2026.github.io/
-END:VEVENT
-BEGIN:VEVENT
-UID:pg-2026-0-paper@conference-deadlines
-DTSTAMP:20260609T115959Z
-DTSTART:20260609T115959Z
-DTEND:20260609T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PG 2026 deadline
-DESCRIPTION:Pacific Graphics\, The Pacific Conference on Computer Graphics 
- and Applications\nhttps://pacificgraphics2026.github.io/\nLocation: Singap
- ore Management University\, Singapore
-URL:https://pacificgraphics2026.github.io/
-END:VEVENT
-BEGIN:VEVENT
 UID:iccd-2026-0-abstract@conference-deadlines
 DTSTAMP:20260604T115959Z
 DTSTART:20260604T115959Z
@@ -3881,72 +3857,6 @@ DESCRIPTION:International Conference on Computer Supported Cooperative Work
 URL:https://cscwd2027.dailyeliteevents.com.au/
 END:VEVENT
 BEGIN:VEVENT
-UID:vldb-2027-0-abstract@conference-deadlines
-DTSTAMP:20261126T010000Z
-DTSTART:20261126T010000Z
-DTEND:20261126T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 abstract deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-0-paper@conference-deadlines
-DTSTAMP:20261202T010000Z
-DTSTART:20261202T010000Z
-DTEND:20261202T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-1-abstract@conference-deadlines
-DTSTAMP:20261226T010000Z
-DTSTART:20261226T010000Z
-DTEND:20261226T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 abstract deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-1-paper@conference-deadlines
-DTSTAMP:20270102T010000Z
-DTSTART:20270102T010000Z
-DTEND:20270102T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-2-abstract@conference-deadlines
-DTSTAMP:20270126T010000Z
-DTSTART:20270126T010000Z
-DTEND:20270126T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 abstract deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-2-paper@conference-deadlines
-DTSTAMP:20270202T010000Z
-DTSTART:20270202T010000Z
-DTEND:20270202T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
 UID:wowmom-2027-0-paper@conference-deadlines
 DTSTAMP:20261202T115959Z
 DTSTART:20261202T115959Z
@@ -3969,39 +3879,6 @@ SUMMARY:FSE 2027 deadline (ToSC\, Volume 2027\, Issue 1 Submission deadline
 DESCRIPTION:Fast Software Encryption\nhttps://fse.iacr.org/2027/\nLocation:
   Maastricht\, Netherlands
 URL:https://fse.iacr.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:cvc-2027-0-paper@conference-deadlines
-DTSTAMP:20261202T115959Z
-DTSTART:20261202T115959Z
-DTEND:20261202T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CVC 2027 deadline (Round 2)
-DESCRIPTION:Computer Vision Conference\nhttps://saiconference.com/CVC\nLoca
- tion: Amsterdam\, Netherlands
-URL:https://saiconference.com/CVC
-END:VEVENT
-BEGIN:VEVENT
-UID:intellisys-2027-0-paper@conference-deadlines
-DTSTAMP:20261202T115959Z
-DTSTART:20261202T115959Z
-DTEND:20261202T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IntelliSys 2027 deadline (Round 2)
-DESCRIPTION:Intelligent Systems Conference\nhttps://saiconference.com/Intel
- liSys\nLocation: Amsterdam\, Netherlands
-URL:https://saiconference.com/IntelliSys
-END:VEVENT
-BEGIN:VEVENT
-UID:sai-2027-0-paper@conference-deadlines
-DTSTAMP:20261202T115959Z
-DTSTART:20261202T115959Z
-DTEND:20261202T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SAI 2027 deadline (Round 2)
-DESCRIPTION:Computing Conference (SAI)\nhttps://saiconference.com/Computing
- \nLocation: London\, United Kingdom
-URL:https://saiconference.com/Computing
 END:VEVENT
 BEGIN:VEVENT
 UID:dsn-2027-0-abstract@conference-deadlines
@@ -4477,6 +4354,61 @@ DESCRIPTION:IFIP International Information Security Conference\nhttps://ifi
 URL:https://ifipsec.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:cvc-2027-0-paper@conference-deadlines
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CVC 2027 deadline (Round 2)
+DESCRIPTION:Computer Vision Conference\nhttps://saiconference.com/CVC\nLoca
+ tion: Amsterdam\, Netherlands
+URL:https://saiconference.com/CVC
+END:VEVENT
+BEGIN:VEVENT
+UID:intellisys-2027-0-paper@conference-deadlines
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:IntelliSys 2027 deadline (Round 2)
+DESCRIPTION:Intelligent Systems Conference\nhttps://saiconference.com/Intel
+ liSys\nLocation: Amsterdam\, Netherlands
+URL:https://saiconference.com/IntelliSys
+END:VEVENT
+BEGIN:VEVENT
+UID:ftc-2027-0-paper@conference-deadlines
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:FTC 2027 deadline (Round 1)
+DESCRIPTION:Future Technologies Conference\nhttps://saiconference.com/FTC\n
+ Location: Nice\, France
+URL:https://saiconference.com/FTC
+END:VEVENT
+BEGIN:VEVENT
+UID:ftc-2027-1-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:FTC 2027 deadline (Round 2)
+DESCRIPTION:Future Technologies Conference\nhttps://saiconference.com/FTC\n
+ Location: Nice\, France
+URL:https://saiconference.com/FTC
+END:VEVENT
+BEGIN:VEVENT
+UID:sai-2027-0-paper@conference-deadlines
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SAI 2027 deadline (Round 2)
+DESCRIPTION:Computing Conference (SAI)\nhttps://saiconference.com/Computing
+ \nLocation: London\, United Kingdom
+URL:https://saiconference.com/Computing
+END:VEVENT
+BEGIN:VEVENT
 UID:eswc-2027-0-abstract@conference-deadlines
 DTSTAMP:20261211T115959Z
 DTSTART:20261211T115959Z
@@ -4590,6 +4522,72 @@ SUMMARY:ICME 2027 deadline
 DESCRIPTION:The IEEE International Conference on Multimedia & Expo\nhttps:/
  /2027.ieeeicme.org/\nLocation: Xiamen\, China
 URL:https://2027.ieeeicme.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-0-abstract@conference-deadlines
+DTSTAMP:20261226T010000Z
+DTSTART:20261226T010000Z
+DTEND:20261226T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 abstract deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-0-paper@conference-deadlines
+DTSTAMP:20270102T010000Z
+DTSTART:20270102T010000Z
+DTEND:20270102T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-1-abstract@conference-deadlines
+DTSTAMP:20270126T010000Z
+DTSTART:20270126T010000Z
+DTEND:20270126T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 abstract deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-1-paper@conference-deadlines
+DTSTAMP:20270202T010000Z
+DTSTART:20270202T010000Z
+DTEND:20270202T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-2-abstract@conference-deadlines
+DTSTAMP:20270226T010000Z
+DTSTART:20270226T010000Z
+DTEND:20270226T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 abstract deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-2-paper@conference-deadlines
+DTSTAMP:20270302T010000Z
+DTSTART:20270302T010000Z
+DTEND:20270302T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:acl-2027-0-paper@conference-deadlines
@@ -5494,6 +5492,30 @@ DESCRIPTION:International Conference on Theory and Applications of Satisfia
  bility Testing\nhttps://satisfiability.org/SAT27/\nLocation: Barcelona\, S
  pain
 URL:https://satisfiability.org/SAT27/
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027-0-abstract@conference-deadlines
+DTSTAMP:20270212T075959Z
+DTSTART:20270212T075959Z
+DTEND:20270212T082959Z
+TRANSP:TRANSPARENT
+SUMMARY:MICCAI 2027 abstract deadline
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\nhttps://conferences.miccai.org/2027/en/\nLocation
+ : Auckland\, New Zealand
+URL:https://conferences.miccai.org/2027/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027-0-paper@conference-deadlines
+DTSTAMP:20270226T075959Z
+DTSTART:20270226T075959Z
+DTEND:20270226T082959Z
+TRANSP:TRANSPARENT
+SUMMARY:MICCAI 2027 deadline
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\nhttps://conferences.miccai.org/2027/en/\nLocation
+ : Auckland\, New Zealand
+URL:https://conferences.miccai.org/2027/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:icfp-2027-0-paper@conference-deadlines

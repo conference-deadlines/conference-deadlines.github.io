@@ -271,10 +271,32 @@ DESCRIPTION:International Conference on Research inComputational Molecular
 URL:https://recomb.org/recomb2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:ftc-2027-0-paper@conference-deadlines
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:FTC 2027 deadline (Round 1)
+DESCRIPTION:Future Technologies Conference\nhttps://saiconference.com/FTC\n
+ Location: Nice\, France
+URL:https://saiconference.com/FTC
+END:VEVENT
+BEGIN:VEVENT
+UID:ftc-2027-1-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:FTC 2027 deadline (Round 2)
+DESCRIPTION:Future Technologies Conference\nhttps://saiconference.com/FTC\n
+ Location: Nice\, France
+URL:https://saiconference.com/FTC
+END:VEVENT
+BEGIN:VEVENT
 UID:sai-2027-0-paper@conference-deadlines
-DTSTAMP:20261202T115959Z
-DTSTART:20261202T115959Z
-DTEND:20261202T122959Z
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
 TRANSP:TRANSPARENT
 SUMMARY:SAI 2027 deadline (Round 2)
 DESCRIPTION:Computing Conference (SAI)\nhttps://saiconference.com/Computing
@@ -304,6 +326,30 @@ SUMMARY:ISMB 2027 deadline (Proceedings\; conditional acceptance: March 2\,
 DESCRIPTION:International Conference on Intelligent Systems for Molecular B
  iology\nhttps://www.iscb.org/ismbeccb2027/\nLocation: Copenhagen\, Denmark
 URL:https://www.iscb.org/ismbeccb2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027-0-abstract@conference-deadlines
+DTSTAMP:20270212T075959Z
+DTSTART:20270212T075959Z
+DTEND:20270212T082959Z
+TRANSP:TRANSPARENT
+SUMMARY:MICCAI 2027 abstract deadline
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\nhttps://conferences.miccai.org/2027/en/\nLocation
+ : Auckland\, New Zealand
+URL:https://conferences.miccai.org/2027/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:miccai-2027-0-paper@conference-deadlines
+DTSTAMP:20270226T075959Z
+DTSTART:20270226T075959Z
+DTEND:20270226T082959Z
+TRANSP:TRANSPARENT
+SUMMARY:MICCAI 2027 deadline
+DESCRIPTION:International Conference on Medical Image Computing and Compute
+ r Assisted Intervention\nhttps://conferences.miccai.org/2027/en/\nLocation
+ : Auckland\, New Zealand
+URL:https://conferences.miccai.org/2027/en/
 END:VEVENT
 BEGIN:VEVENT
 UID:icic-2027-0-paper@conference-deadlines

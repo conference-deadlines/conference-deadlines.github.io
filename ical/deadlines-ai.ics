@@ -605,28 +605,6 @@ DESCRIPTION:European Symposium on Artificial Neural Networks\, Computationa
 URL:https://www.esann.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:cvc-2027-0-paper@conference-deadlines
-DTSTAMP:20261202T115959Z
-DTSTART:20261202T115959Z
-DTEND:20261202T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CVC 2027 deadline (Round 2)
-DESCRIPTION:Computer Vision Conference\nhttps://saiconference.com/CVC\nLoca
- tion: Amsterdam\, Netherlands
-URL:https://saiconference.com/CVC
-END:VEVENT
-BEGIN:VEVENT
-UID:intellisys-2027-0-paper@conference-deadlines
-DTSTAMP:20261202T115959Z
-DTSTART:20261202T115959Z
-DTEND:20261202T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IntelliSys 2027 deadline (Round 2)
-DESCRIPTION:Intelligent Systems Conference\nhttps://saiconference.com/Intel
- liSys\nLocation: Amsterdam\, Netherlands
-URL:https://saiconference.com/IntelliSys
-END:VEVENT
-BEGIN:VEVENT
 UID:rss-2027-0-paper@conference-deadlines
 DTSTAMP:20261205T115959Z
 DTSTART:20261205T115959Z
@@ -683,6 +661,28 @@ SUMMARY:ICAPS 2027 deadline
 DESCRIPTION:International Conference on Automated Planning and Scheduling\n
  https://icaps27.icaps-conference.org/\nLocation: Columbia\, SC\, USA
 URL:https://icaps27.icaps-conference.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:cvc-2027-0-paper@conference-deadlines
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CVC 2027 deadline (Round 2)
+DESCRIPTION:Computer Vision Conference\nhttps://saiconference.com/CVC\nLoca
+ tion: Amsterdam\, Netherlands
+URL:https://saiconference.com/CVC
+END:VEVENT
+BEGIN:VEVENT
+UID:intellisys-2027-0-paper@conference-deadlines
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:IntelliSys 2027 deadline (Round 2)
+DESCRIPTION:Intelligent Systems Conference\nhttps://saiconference.com/Intel
+ liSys\nLocation: Amsterdam\, Netherlands
+URL:https://saiconference.com/IntelliSys
 END:VEVENT
 BEGIN:VEVENT
 UID:coling-2027-0-paper@conference-deadlines
