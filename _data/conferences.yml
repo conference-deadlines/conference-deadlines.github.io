@@ -593,22 +593,6 @@
   date: August 24-25, 2026
   place: Memorial Auditorium, Stanford, Palo Alto, CA
   country: United States
-- name: SC
-  description: International Conference for High Performance Computing, Networking, Storage, and Analysis
-  year: 2026
-  link: https://sc26.supercomputing.org/
-  deadlines:
-  - date: '2026-04-08T23:59:59-12:00'
-    abstract: '2026-04-01T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-A
-  tba: true
-  dblp: https://dblp.org/db/conf/sc/index.html
-  date: November 16-20, 2026
-  place: McCormick Place, Chicago, Illinois, USA
-  country: United States
 - name: APPT
   description: International Symposium on Advanced Parallel Programming Technologies
   year: 2026
@@ -3784,6 +3768,7 @@
   - SC
   tags:
   - CORE-A
+  tba: true
   dblp: https://dblp.org/db/conf/dsn/index.html
   date: June 22-25, 2027
   place: Berlin, Germany
@@ -3799,6 +3784,7 @@
   - SC
   tags:
   - CORE-A
+  tba: true
   dblp: https://dblp.org/db/conf/eurosp/index.html
   date: July 5 - 9, 2027
   place: Madrid, Spain
@@ -3814,6 +3800,7 @@
   - CT
   tags:
   - CORE-A
+  tba: true
   dblp: https://dblp.org/db/conf/compgeom/index.html
   date: June 21-25, 2027
   place: Bengaluru, India
@@ -3830,6 +3817,7 @@
   - CG
   tags:
   - CORE-B
+  tba: true
   dblp: https://dblp.org/db/conf/vissym/index.html
   date: May 31-June 4, 2027
   place: Stuttgart, Germany
@@ -3932,20 +3920,6 @@
   date: July 6-11, 2027
   place: Athens, Greece
   country: Greece
-- name: CPAL
-  description: The Conference on Parsimony and Learning
-  year: 2027
-  link: https://cpal.cc/
-  deadlines:
-  - date: '2026-12-05T23:59:59-12:00'
-  areas:
-  - AI
-  tags:
-  - CORE-N
-  dblp: https://dblp.org/db/conf/cpal/index.html
-  date: March 23-26, 2027
-  place: Tokyo, Japan
-  country: Japan
 - name: ICS
   description: ACM International Conference on Supercomputing
   year: 2027
@@ -4052,6 +4026,20 @@
   date: May 3-7, 2027
   place: Hanoi, Vietnam
   country: Vietnam
+- name: CPAL
+  description: The Conference on Parsimony and Learning
+  year: 2027
+  link: https://cpal.cc/
+  deadlines:
+  - date: '2026-12-12T23:59:59-12:00'
+  areas:
+  - AI
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/cpal/index.html
+  date: March 23-26, 2027
+  place: Tokyo, Japan
+  country: Japan
 - name: ISCA
   description: International Symposium on Computer Architecture
   year: 2027
@@ -5363,6 +5351,21 @@
   date: November 29-December 3, 2027
   place: Singapore
   country: Singapore
+- name: SC
+  description: International Conference for High Performance Computing, Networking, Storage, and Analysis
+  year: 2027
+  link: https://sc27.supercomputing.org/
+  deadlines:
+  - date: '2027-04-01T23:59:59-12:00'
+    abstract: '2027-03-25T23:59:59-12:00'
+  areas:
+  - DS
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/sc/index.html
+  date: November 14-19, 2027
+  place: Denver, Colorado, USA
+  country: United States
 - name: IMC
   description: ACM Internet Measurement Conference
   year: 2027

@@ -617,17 +617,6 @@ DESCRIPTION:Robotics Science and Systems\nhttps://roboticsconference.org/\n
 URL:https://roboticsconference.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:cpal-2027-0-paper@conference-deadlines
-DTSTAMP:20261206T115959Z
-DTSTART:20261206T115959Z
-DTEND:20261206T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CPAL 2027 deadline
-DESCRIPTION:The Conference on Parsimony and Learning\nhttps://cpal.cc/\nLoc
- ation: Tokyo\, Japan
-URL:https://cpal.cc/
-END:VEVENT
-BEGIN:VEVENT
 UID:aamas-2027-0-paper@conference-deadlines
 DTSTAMP:20261212T115959Z
 DTSTART:20261212T115959Z
@@ -639,6 +628,17 @@ DESCRIPTION:International Conference on Autonomous Agents and Multiagent Sy
  stems\nhttps://warwick.ac.uk/fac/sci/dcs/aamas2027/\nLocation: Hanoi\, Vie
  tnam
 URL:https://warwick.ac.uk/fac/sci/dcs/aamas2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:cpal-2027-0-paper@conference-deadlines
+DTSTAMP:20261213T115959Z
+DTSTART:20261213T115959Z
+DTEND:20261213T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CPAL 2027 deadline
+DESCRIPTION:The Conference on Parsimony and Learning\nhttps://cpal.cc/\nLoc
+ ation: Tokyo\, Japan
+URL:https://cpal.cc/
 END:VEVENT
 BEGIN:VEVENT
 UID:icaps-2027-0-abstract@conference-deadlines

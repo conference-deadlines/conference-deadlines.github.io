@@ -139,30 +139,6 @@ DESCRIPTION:Hot Chips: A Symposium on High Performance Chips\nhttps://www.h
 URL:https://www.hotchips.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:sc-2026-0-abstract@conference-deadlines
-DTSTAMP:20260402T115959Z
-DTSTART:20260402T115959Z
-DTEND:20260402T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SC 2026 abstract deadline
-DESCRIPTION:International Conference for High Performance Computing\, Netwo
- rking\, Storage\, and Analysis\nhttps://sc26.supercomputing.org/\nLocation
- : McCormick Place\, Chicago\, Illinois\, USA
-URL:https://sc26.supercomputing.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:sc-2026-0-paper@conference-deadlines
-DTSTAMP:20260409T115959Z
-DTSTART:20260409T115959Z
-DTEND:20260409T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SC 2026 deadline
-DESCRIPTION:International Conference for High Performance Computing\, Netwo
- rking\, Storage\, and Analysis\nhttps://sc26.supercomputing.org/\nLocation
- : McCormick Place\, Chicago\, Illinois\, USA
-URL:https://sc26.supercomputing.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:appt-2026-0-abstract@conference-deadlines
 DTSTAMP:20260404T115959Z
 DTSTART:20260404T115959Z
@@ -1066,5 +1042,29 @@ SUMMARY:SPAA 2027 deadline (Cycle 2)
 DESCRIPTION:ACM Symposium on Parallelism in Algorithms and Architectures\nh
  ttps://spaa.acm.org/\nLocation: Atlanta\, GA\, USA
 URL:https://spaa.acm.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-0-abstract@conference-deadlines
+DTSTAMP:20270326T115959Z
+DTSTART:20270326T115959Z
+DTEND:20270326T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SC 2027 abstract deadline
+DESCRIPTION:International Conference for High Performance Computing\, Netwo
+ rking\, Storage\, and Analysis\nhttps://sc27.supercomputing.org/\nLocation
+ : Denver\, Colorado\, USA
+URL:https://sc27.supercomputing.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sc-2027-0-paper@conference-deadlines
+DTSTAMP:20270402T115959Z
+DTSTART:20270402T115959Z
+DTEND:20270402T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SC 2027 deadline
+DESCRIPTION:International Conference for High Performance Computing\, Netwo
+ rking\, Storage\, and Analysis\nhttps://sc27.supercomputing.org/\nLocation
+ : Denver\, Colorado\, USA
+URL:https://sc27.supercomputing.org/
 END:VEVENT
 END:VCALENDAR
