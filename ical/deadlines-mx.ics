@@ -328,6 +328,18 @@ DESCRIPTION:International Conference on Intelligent Systems for Molecular B
 URL:https://www.iscb.org/ismbeccb2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:chase-2027-0-paper@conference-deadlines
+DTSTAMP:20270201T115959Z
+DTSTART:20270201T115959Z
+DTEND:20270201T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CHASE 2027 deadline
+DESCRIPTION:IEEE/ACM Conference on Connected Health: Applications\, Systems
+  and Engineering Technologies\nhttps://conferences.computer.org/chase2027/
+ \nLocation: Chapel Hill\, NC\, USA
+URL:https://conferences.computer.org/chase2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:miccai-2027-0-abstract@conference-deadlines
 DTSTAMP:20270212T075959Z
 DTSTART:20270212T075959Z

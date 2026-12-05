@@ -18,7 +18,7 @@
 - name: Chile
   count: 1
 - name: China
-  count: 39
+  count: 40
 - name: China / Online
   count: 1
 - name: Cyprus
@@ -96,6 +96,6 @@
 - name: United Kingdom
   count: 16
 - name: United States
-  count: 82
+  count: 84
 - name: Vietnam
   count: 4

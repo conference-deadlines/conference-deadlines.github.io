@@ -2697,6 +2697,17 @@ DESCRIPTION:ACM Annual International Conference On Mobile Computing And Net
 URL:https://www.sigmobile.org/mobicom/2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:dsc-2026-0-paper@conference-deadlines
+DTSTAMP:20260906T115959Z
+DTSTART:20260906T115959Z
+DTEND:20260906T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:DSC 2026 deadline
+DESCRIPTION:International Conference on Data Science in Cyberspace\nhttps:/
+ /dsc.pcl.ac.cn/2026/\nLocation: Qingdao\, China
+URL:https://dsc.pcl.ac.cn/2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:asplos-2027-0-paper@conference-deadlines
 DTSTAMP:20260910T115959Z
 DTSTART:20260910T115959Z
@@ -3947,98 +3958,6 @@ DESCRIPTION:International Conference on Compiler Construction\nhttps://conf
 URL:https://conf.researchr.org/home/CC-2027
 END:VEVENT
 BEGIN:VEVENT
-UID:conext-2027-0-abstract@conference-deadlines
-DTSTAMP:20261128T115900Z
-DTSTART:20261128T115900Z
-DTEND:20261128T122900Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNEXT 2027 abstract deadline (December Cycle)
-DESCRIPTION:International Conference on Emerging Networking Experiments and
-  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
- ion: Rio de Janeiro\, Brazil
-URL:https://conferences.sigcomm.org/co-next/2027/#!/home
-END:VEVENT
-BEGIN:VEVENT
-UID:conext-2027-0-paper@conference-deadlines
-DTSTAMP:20261205T115900Z
-DTSTART:20261205T115900Z
-DTEND:20261205T122900Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNEXT 2027 deadline (December Cycle)
-DESCRIPTION:International Conference on Emerging Networking Experiments and
-  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
- ion: Rio de Janeiro\, Brazil
-URL:https://conferences.sigcomm.org/co-next/2027/#!/home
-END:VEVENT
-BEGIN:VEVENT
-UID:conext-2027-1-abstract@conference-deadlines
-DTSTAMP:20270529T115959Z
-DTSTART:20270529T115959Z
-DTEND:20270529T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNEXT 2027 abstract deadline (June Cycle)
-DESCRIPTION:International Conference on Emerging Networking Experiments and
-  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
- ion: Rio de Janeiro\, Brazil
-URL:https://conferences.sigcomm.org/co-next/2027/#!/home
-END:VEVENT
-BEGIN:VEVENT
-UID:conext-2027-1-paper@conference-deadlines
-DTSTAMP:20270605T115959Z
-DTSTART:20270605T115959Z
-DTEND:20270605T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNEXT 2027 deadline (June Cycle)
-DESCRIPTION:International Conference on Emerging Networking Experiments and
-  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
- ion: Rio de Janeiro\, Brazil
-URL:https://conferences.sigcomm.org/co-next/2027/#!/home
-END:VEVENT
-BEGIN:VEVENT
-UID:middleware-2027-0-abstract@conference-deadlines
-DTSTAMP:20261128T115900Z
-DTSTART:20261128T115900Z
-DTEND:20261128T122900Z
-TRANSP:TRANSPARENT
-SUMMARY:Middleware 2027 abstract deadline (Winter cycle)
-DESCRIPTION:International Middleware Conference\nhttps://middleware-conf.gi
- thub.io/2027/\nLocation: Kyoto\, Japan
-URL:https://middleware-conf.github.io/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:middleware-2027-0-paper@conference-deadlines
-DTSTAMP:20261205T115900Z
-DTSTART:20261205T115900Z
-DTEND:20261205T122900Z
-TRANSP:TRANSPARENT
-SUMMARY:Middleware 2027 deadline (Winter cycle)
-DESCRIPTION:International Middleware Conference\nhttps://middleware-conf.gi
- thub.io/2027/\nLocation: Kyoto\, Japan
-URL:https://middleware-conf.github.io/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:middleware-2027-1-abstract@conference-deadlines
-DTSTAMP:20270529T115959Z
-DTSTART:20270529T115959Z
-DTEND:20270529T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:Middleware 2027 abstract deadline (Summer cycle)
-DESCRIPTION:International Middleware Conference\nhttps://middleware-conf.gi
- thub.io/2027/\nLocation: Kyoto\, Japan
-URL:https://middleware-conf.github.io/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:middleware-2027-1-paper@conference-deadlines
-DTSTAMP:20270605T115959Z
-DTSTART:20270605T115959Z
-DTEND:20270605T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:Middleware 2027 deadline (Summer cycle)
-DESCRIPTION:International Middleware Conference\nhttps://middleware-conf.gi
- thub.io/2027/\nLocation: Kyoto\, Japan
-URL:https://middleware-conf.github.io/2027/
-END:VEVENT
-BEGIN:VEVENT
 UID:mobisys-2027-0-abstract@conference-deadlines
 DTSTAMP:20261128T115959Z
 DTSTART:20261128T115959Z
@@ -4714,6 +4633,50 @@ DESCRIPTION:International Conference on Intelligent Systems for Molecular B
 URL:https://www.iscb.org/ismbeccb2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:ccs-2027-0-abstract@conference-deadlines
+DTSTAMP:20270112T115959Z
+DTSTART:20270112T115959Z
+DTEND:20270112T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CCS 2027 abstract deadline (Cycle 1)
+DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
+ /www.sigsac.org/ccs/CCS2027/\nLocation: Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccs-2027-0-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CCS 2027 deadline (Cycle 1)
+DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
+ /www.sigsac.org/ccs/CCS2027/\nLocation: Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccs-2027-1-abstract@conference-deadlines
+DTSTAMP:20270413T115959Z
+DTSTART:20270413T115959Z
+DTEND:20270413T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CCS 2027 abstract deadline (Cycle 2)
+DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
+ /www.sigsac.org/ccs/CCS2027/\nLocation: Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccs-2027-1-paper@conference-deadlines
+DTSTAMP:20270420T115959Z
+DTSTART:20270420T115959Z
+DTEND:20270420T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CCS 2027 deadline (Cycle 2)
+DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
+ /www.sigsac.org/ccs/CCS2027/\nLocation: Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:ches-2027-0-paper@conference-deadlines
 DTSTAMP:20270116T115959Z
 DTSTART:20270116T115959Z
@@ -5173,6 +5136,18 @@ SUMMARY:IJCNN 2027 deadline
 DESCRIPTION:International Joint Conference on Neural Networks\nhttps://ijcn
  n.org/2027\nLocation: Cape Town\, South Africa
 URL:https://ijcnn.org/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:chase-2027-0-paper@conference-deadlines
+DTSTAMP:20270201T115959Z
+DTSTART:20270201T115959Z
+DTEND:20270201T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CHASE 2027 deadline
+DESCRIPTION:IEEE/ACM Conference on Connected Health: Applications\, Systems
+  and Engineering Technologies\nhttps://conferences.computer.org/chase2027/
+ \nLocation: Chapel Hill\, NC\, USA
+URL:https://conferences.computer.org/chase2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:securecomm-2027-0-paper@conference-deadlines
@@ -5945,6 +5920,52 @@ DESCRIPTION:International Conference on Machine Learning and Applications\n
  https://www.icmla-conference.org/icmla27/\nLocation: University of Miami\,
   Coral Gables Campus\, Miami\, Florida\, USA
 URL:https://www.icmla-conference.org/icmla27/
+END:VEVENT
+BEGIN:VEVENT
+UID:conext-2027-0-abstract@conference-deadlines
+DTSTAMP:20270529T115959Z
+DTSTART:20270529T115959Z
+DTEND:20270529T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CoNEXT 2027 abstract deadline (June Cycle)
+DESCRIPTION:International Conference on Emerging Networking Experiments and
+  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
+ ion: Rio de Janeiro\, Brazil
+URL:https://conferences.sigcomm.org/co-next/2027/#!/home
+END:VEVENT
+BEGIN:VEVENT
+UID:conext-2027-0-paper@conference-deadlines
+DTSTAMP:20270605T115959Z
+DTSTART:20270605T115959Z
+DTEND:20270605T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CoNEXT 2027 deadline (June Cycle)
+DESCRIPTION:International Conference on Emerging Networking Experiments and
+  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
+ ion: Rio de Janeiro\, Brazil
+URL:https://conferences.sigcomm.org/co-next/2027/#!/home
+END:VEVENT
+BEGIN:VEVENT
+UID:middleware-2027-0-abstract@conference-deadlines
+DTSTAMP:20270529T115959Z
+DTSTART:20270529T115959Z
+DTEND:20270529T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:Middleware 2027 abstract deadline (Summer cycle)
+DESCRIPTION:International Middleware Conference\nhttps://middleware-conf.gi
+ thub.io/2027/\nLocation: Kyoto\, Japan
+URL:https://middleware-conf.github.io/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:middleware-2027-0-paper@conference-deadlines
+DTSTAMP:20270605T115959Z
+DTSTART:20270605T115959Z
+DTEND:20270605T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:Middleware 2027 deadline (Summer cycle)
+DESCRIPTION:International Middleware Conference\nhttps://middleware-conf.gi
+ thub.io/2027/\nLocation: Kyoto\, Japan
+URL:https://middleware-conf.github.io/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:icdm-2027-0-paper@conference-deadlines

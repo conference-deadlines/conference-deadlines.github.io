@@ -474,6 +474,50 @@ DESCRIPTION:IFIP International Information Security Conference\nhttps://ifi
 URL:https://ifipsec.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:ccs-2027-0-abstract@conference-deadlines
+DTSTAMP:20270112T115959Z
+DTSTART:20270112T115959Z
+DTEND:20270112T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CCS 2027 abstract deadline (Cycle 1)
+DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
+ /www.sigsac.org/ccs/CCS2027/\nLocation: Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccs-2027-0-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CCS 2027 deadline (Cycle 1)
+DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
+ /www.sigsac.org/ccs/CCS2027/\nLocation: Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccs-2027-1-abstract@conference-deadlines
+DTSTAMP:20270413T115959Z
+DTSTART:20270413T115959Z
+DTEND:20270413T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CCS 2027 abstract deadline (Cycle 2)
+DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
+ /www.sigsac.org/ccs/CCS2027/\nLocation: Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ccs-2027-1-paper@conference-deadlines
+DTSTAMP:20270420T115959Z
+DTSTART:20270420T115959Z
+DTEND:20270420T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CCS 2027 deadline (Cycle 2)
+DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
+ /www.sigsac.org/ccs/CCS2027/\nLocation: Atlanta\, USA
+URL:https://www.sigsac.org/ccs/CCS2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:ches-2027-0-paper@conference-deadlines
 DTSTAMP:20270116T115959Z
 DTSTART:20270116T115959Z

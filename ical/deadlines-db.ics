@@ -188,6 +188,17 @@ DESCRIPTION:International Conference on Innovative Data Systems Research\nh
 URL:https://www.cidrdb.org/cidr2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:dsc-2026-0-paper@conference-deadlines
+DTSTAMP:20260906T115959Z
+DTSTART:20260906T115959Z
+DTEND:20260906T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:DSC 2026 deadline
+DESCRIPTION:International Conference on Data Science in Cyberspace\nhttps:/
+ /dsc.pcl.ac.cn/2026/\nLocation: Qingdao\, China
+URL:https://dsc.pcl.ac.cn/2026/
+END:VEVENT
+BEGIN:VEVENT
 UID:icdt-2027-0-abstract@conference-deadlines
 DTSTAMP:20260904T115959Z
 DTSTART:20260904T115959Z

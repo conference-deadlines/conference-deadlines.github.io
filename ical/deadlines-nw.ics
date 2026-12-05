@@ -310,54 +310,6 @@ DESCRIPTION:IEEE International Symposium on a World of Wireless\, Mobile an
 URL:https://wowmom2027.dii.unipi.it/index.html
 END:VEVENT
 BEGIN:VEVENT
-UID:conext-2027-0-abstract@conference-deadlines
-DTSTAMP:20261128T115900Z
-DTSTART:20261128T115900Z
-DTEND:20261128T122900Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNEXT 2027 abstract deadline (December Cycle)
-DESCRIPTION:International Conference on Emerging Networking Experiments and
-  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
- ion: Rio de Janeiro\, Brazil
-URL:https://conferences.sigcomm.org/co-next/2027/#!/home
-END:VEVENT
-BEGIN:VEVENT
-UID:conext-2027-0-paper@conference-deadlines
-DTSTAMP:20261205T115900Z
-DTSTART:20261205T115900Z
-DTEND:20261205T122900Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNEXT 2027 deadline (December Cycle)
-DESCRIPTION:International Conference on Emerging Networking Experiments and
-  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
- ion: Rio de Janeiro\, Brazil
-URL:https://conferences.sigcomm.org/co-next/2027/#!/home
-END:VEVENT
-BEGIN:VEVENT
-UID:conext-2027-1-abstract@conference-deadlines
-DTSTAMP:20270529T115959Z
-DTSTART:20270529T115959Z
-DTEND:20270529T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNEXT 2027 abstract deadline (June Cycle)
-DESCRIPTION:International Conference on Emerging Networking Experiments and
-  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
- ion: Rio de Janeiro\, Brazil
-URL:https://conferences.sigcomm.org/co-next/2027/#!/home
-END:VEVENT
-BEGIN:VEVENT
-UID:conext-2027-1-paper@conference-deadlines
-DTSTAMP:20270605T115959Z
-DTSTART:20270605T115959Z
-DTEND:20270605T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNEXT 2027 deadline (June Cycle)
-DESCRIPTION:International Conference on Emerging Networking Experiments and
-  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
- ion: Rio de Janeiro\, Brazil
-URL:https://conferences.sigcomm.org/co-next/2027/#!/home
-END:VEVENT
-BEGIN:VEVENT
 UID:mobisys-2027-0-abstract@conference-deadlines
 DTSTAMP:20261128T115959Z
 DTSTART:20261128T115959Z
@@ -484,5 +436,29 @@ SUMMARY:IMC 2027 deadline (Cycle 2)
 DESCRIPTION:ACM Internet Measurement Conference\nhttps://conferences.sigcom
  m.org/imc/2027/\nLocation: Atlanta\, GA\, USA
 URL:https://conferences.sigcomm.org/imc/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:conext-2027-0-abstract@conference-deadlines
+DTSTAMP:20270529T115959Z
+DTSTART:20270529T115959Z
+DTEND:20270529T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CoNEXT 2027 abstract deadline (June Cycle)
+DESCRIPTION:International Conference on Emerging Networking Experiments and
+  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
+ ion: Rio de Janeiro\, Brazil
+URL:https://conferences.sigcomm.org/co-next/2027/#!/home
+END:VEVENT
+BEGIN:VEVENT
+UID:conext-2027-0-paper@conference-deadlines
+DTSTAMP:20270605T115959Z
+DTSTART:20270605T115959Z
+DTEND:20270605T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CoNEXT 2027 deadline (June Cycle)
+DESCRIPTION:International Conference on Emerging Networking Experiments and
+  Technologies\nhttps://conferences.sigcomm.org/co-next/2027/#!/home\nLocat
+ ion: Rio de Janeiro\, Brazil
+URL:https://conferences.sigcomm.org/co-next/2027/#!/home
 END:VEVENT
 END:VCALENDAR
