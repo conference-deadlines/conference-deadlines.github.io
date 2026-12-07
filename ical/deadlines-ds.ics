@@ -1044,6 +1044,28 @@ DESCRIPTION:ACM Symposium on Parallelism in Algorithms and Architectures\nh
 URL:https://spaa.acm.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:fast-2028-0-paper@conference-deadlines
+DTSTAMP:20270317T115959Z
+DTSTART:20270317T115959Z
+DTEND:20270317T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:FAST 2028 deadline (Spring deadline\; USENIX preliminary CFP)
+DESCRIPTION:USENIX Conference on File and Storage Technologies\nhttps://www
+ .usenix.org/conference/fast28\nLocation: Seattle\, WA\, USA
+URL:https://www.usenix.org/conference/fast28
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-2028-1-paper@conference-deadlines
+DTSTAMP:20270908T115959Z
+DTSTART:20270908T115959Z
+DTEND:20270908T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:FAST 2028 deadline (Fall deadline\; USENIX preliminary CFP)
+DESCRIPTION:USENIX Conference on File and Storage Technologies\nhttps://www
+ .usenix.org/conference/fast28\nLocation: Seattle\, WA\, USA
+URL:https://www.usenix.org/conference/fast28
+END:VEVENT
+BEGIN:VEVENT
 UID:sc-2027-0-abstract@conference-deadlines
 DTSTAMP:20270326T115959Z
 DTSTART:20270326T115959Z

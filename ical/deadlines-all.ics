@@ -5696,6 +5696,28 @@ DESCRIPTION:International Conference on Intelligent Computing\nhttp://ic-ic
 URL:http://ic-icc.cn/2027/index.php
 END:VEVENT
 BEGIN:VEVENT
+UID:fast-2028-0-paper@conference-deadlines
+DTSTAMP:20270317T115959Z
+DTSTART:20270317T115959Z
+DTEND:20270317T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:FAST 2028 deadline (Spring deadline\; USENIX preliminary CFP)
+DESCRIPTION:USENIX Conference on File and Storage Technologies\nhttps://www
+ .usenix.org/conference/fast28\nLocation: Seattle\, WA\, USA
+URL:https://www.usenix.org/conference/fast28
+END:VEVENT
+BEGIN:VEVENT
+UID:fast-2028-1-paper@conference-deadlines
+DTSTAMP:20270908T115959Z
+DTSTART:20270908T115959Z
+DTEND:20270908T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:FAST 2028 deadline (Fall deadline\; USENIX preliminary CFP)
+DESCRIPTION:USENIX Conference on File and Storage Technologies\nhttps://www
+ .usenix.org/conference/fast28\nLocation: Seattle\, WA\, USA
+URL:https://www.usenix.org/conference/fast28
+END:VEVENT
+BEGIN:VEVENT
 UID:models-2027-0-abstract@conference-deadlines
 DTSTAMP:20270313T115959Z
 DTSTART:20270313T115959Z
@@ -5837,17 +5859,6 @@ DESCRIPTION:International Joint Conference on Biometrics\nhttps://ijcb2027.
 URL:https://ijcb2027.ieee-biometrics.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:ecai-2027-0-paper@conference-deadlines
-DTSTAMP:20270415T115959Z
-DTSTART:20270415T115959Z
-DTEND:20270415T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ECAI 2027 deadline
-DESCRIPTION:European Conference on Artificial Intelligence\nhttps://ecai202
- 7.org/\nLocation: Athens\, Greece
-URL:https://ecai2027.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:cgi-2027-0-paper@conference-deadlines
 DTSTAMP:20270421T115959Z
 DTSTART:20270421T115959Z
@@ -5908,6 +5919,30 @@ DESCRIPTION:International Conference on Principles of Knowledge Representat
  ion and Reasoning\nhttps://kr.org/KR2027/\nLocation: Buenos Aires\, Argent
  ina
 URL:https://kr.org/KR2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ecai-2027-0-abstract@conference-deadlines
+DTSTAMP:20270427T115959Z
+DTSTART:20270427T115959Z
+DTEND:20270427T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ECAI 2027 abstract deadline (Main track\; phase 1 notification June
+  11\; author response June 26-30.)
+DESCRIPTION:European Conference on Artificial Intelligence\nhttps://ecai202
+ 7.org/\nLocation: Athens\, Greece
+URL:https://ecai2027.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:ecai-2027-0-paper@conference-deadlines
+DTSTAMP:20270501T115959Z
+DTSTART:20270501T115959Z
+DTEND:20270501T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ECAI 2027 deadline (Main track\; phase 1 notification June 11\; aut
+ hor response June 26-30.)
+DESCRIPTION:European Conference on Artificial Intelligence\nhttps://ecai202
+ 7.org/\nLocation: Athens\, Greece
+URL:https://ecai2027.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:icmla-2027-0-paper@conference-deadlines

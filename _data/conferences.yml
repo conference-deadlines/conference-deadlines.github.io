@@ -3088,7 +3088,7 @@
   - CORE-A
   tba: true
   dblp: https://dblp.org/db/conf/eacl/index.html
-  date: March 9-14, 2027
+  date: March 10-12, 2027
   place: Athens, Greece
   country: Greece
 - name: ALT
@@ -4838,7 +4838,7 @@
   tags:
   - CORE-N
   dblp: https://dblp.org/db/conf/chase/index.html
-  date: Early August, 2027
+  date: August 2-5, 2027
   place: Chapel Hill, NC, USA
   country: United States
 - name: SecureComm
@@ -5321,6 +5321,23 @@
   date: July 22-26, 2027
   place: Jinan, China
   country: China
+- name: FAST
+  description: USENIX Conference on File and Storage Technologies
+  year: 2028
+  link: https://www.usenix.org/conference/fast28
+  deadlines:
+  - date: '2027-03-16T23:59:59-12:00'
+    comment: Spring deadline; USENIX preliminary CFP
+  - date: '2027-09-07T23:59:59-12:00'
+    comment: Fall deadline; USENIX preliminary CFP
+  areas:
+  - DS
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/fast/index.html
+  date: February 28-March 1, 2028
+  place: Seattle, WA, USA
+  country: United States
 - name: MoDELS
   description: International Conference on Model Driven Engineering Languages and Systems
   year: 2027
@@ -5440,20 +5457,6 @@
   date: September 13-17, 2027
   place: Foz do Iguaçu, Brazil
   country: Brazil
-- name: ECAI
-  description: European Conference on Artificial Intelligence
-  year: 2027
-  link: https://ecai2027.org/
-  deadlines:
-  - date: '2027-04-14T23:59:59-12:00'
-  areas:
-  - AI
-  tags:
-  - CORE-A
-  dblp: https://dblp.org/db/conf/ecai/index.html
-  date: October 4-7, 2027
-  place: Athens, Greece
-  country: Greece
 - name: CGI
   description: Computer Graphics International
   year: 2027
@@ -5500,6 +5503,22 @@
   date: September 21-24, 2027
   place: Buenos Aires, Argentina
   country: Argentina
+- name: ECAI
+  description: European Conference on Artificial Intelligence
+  year: 2027
+  link: https://ecai2027.org/
+  deadlines:
+  - date: '2027-04-30T23:59:59-12:00'
+    comment: Main track; phase 1 notification June 11; author response June 26-30.
+    abstract: '2027-04-26T23:59:59-12:00'
+  areas:
+  - AI
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/ecai/index.html
+  date: October 4-7, 2027
+  place: Athens, Greece
+  country: Greece
 - name: ICMLA
   description: International Conference on Machine Learning and Applications
   year: 2027
