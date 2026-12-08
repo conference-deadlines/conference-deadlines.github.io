@@ -106,28 +106,6 @@ DESCRIPTION:International Conference on Formal Techniques for (Networked an
 URL:https://www.discotec.org/2026/forte
 END:VEVENT
 BEGIN:VEVENT
-UID:iwqos-2026-0-abstract@conference-deadlines
-DTSTAMP:20260217T115959Z
-DTSTART:20260217T115959Z
-DTEND:20260217T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IWQoS 2026 abstract deadline
-DESCRIPTION:IEEE/ACM International Symposium on Quality of Service\nhttps:/
- /iwqos2026.ieee-iwqos.org/\nLocation: Istanbul\, Türkiye
-URL:https://iwqos2026.ieee-iwqos.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:iwqos-2026-0-paper@conference-deadlines
-DTSTAMP:20260224T115959Z
-DTSTART:20260224T115959Z
-DTEND:20260224T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IWQoS 2026 deadline
-DESCRIPTION:IEEE/ACM International Symposium on Quality of Service\nhttps:/
- /iwqos2026.ieee-iwqos.org/\nLocation: Istanbul\, Türkiye
-URL:https://iwqos2026.ieee-iwqos.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:uai-2026-0-paper@conference-deadlines
 DTSTAMP:20260226T115959Z
 DTSTART:20260226T115959Z
@@ -4350,6 +4328,55 @@ DESCRIPTION:International Symposium on Performance Analysis of Systems and
 URL:https://ispass.org/2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:sstd-2027-0-abstract@conference-deadlines
+DTSTAMP:20261214T115959Z
+DTSTART:20261214T115959Z
+DTEND:20261214T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SSTD 2027 abstract deadline (Round 1\; Regular research papers\; ex
+ tended from November 29 / December 6\, 2026\; notification January 2027 (T
+ BD))
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nhttps://s
+ stdconf27.github.io/\nLocation: Raleigh\, North Carolina\, USA
+URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd-2027-0-paper@conference-deadlines
+DTSTAMP:20261220T115959Z
+DTSTART:20261220T115959Z
+DTEND:20261220T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SSTD 2027 deadline (Round 1\; Regular research papers\; extended fr
+ om November 29 / December 6\, 2026\; notification January 2027 (TBD))
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nhttps://s
+ stdconf27.github.io/\nLocation: Raleigh\, North Carolina\, USA
+URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd-2027-1-abstract@conference-deadlines
+DTSTAMP:20270405T115959Z
+DTSTART:20270405T115959Z
+DTEND:20270405T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SSTD 2027 abstract deadline (Round 2\; Regular research papers\; no
+ tification June 2027 (TBD))
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nhttps://s
+ stdconf27.github.io/\nLocation: Raleigh\, North Carolina\, USA
+URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:sstd-2027-1-paper@conference-deadlines
+DTSTAMP:20270412T115959Z
+DTSTART:20270412T115959Z
+DTEND:20270412T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SSTD 2027 deadline (Round 2\; Regular research papers\; notificatio
+ n June 2027 (TBD))
+DESCRIPTION:International Symposium on Spatial and Temporal Data\nhttps://s
+ stdconf27.github.io/\nLocation: Raleigh\, North Carolina\, USA
+URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
 UID:gmp-2027-0-abstract@conference-deadlines
 DTSTAMP:20261214T235959Z
 DTSTART:20261214T235959Z
@@ -4547,9 +4574,9 @@ DTEND:20270112T122959Z
 TRANSP:TRANSPARENT
 SUMMARY:NOSSDAV 2027 deadline
 DESCRIPTION:International Workshop on Network and Operating System Support 
- for Digital Audio and Video\nhttps://nossdav.org/\nLocation: Ghent\, Belgi
- um
-URL:https://nossdav.org/
+ for Digital Audio and Video\nhttps://nossdav.org/2027/\nLocation: Ghent\, 
+ Belgium
+URL:https://nossdav.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:issta-2027-0-abstract@conference-deadlines
@@ -5091,6 +5118,28 @@ SUMMARY:COLT 2027 deadline (Expected rebuttal March 29 - April 2\; author n
 DESCRIPTION:Annual Conference on Learning Theory\nhttps://learningtheory.or
  g/colt2027/\nLocation: Tokyo\, Japan
 URL:https://learningtheory.org/colt2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:iwqos-2027-0-abstract@conference-deadlines
+DTSTAMP:20270125T050000Z
+DTSTART:20270125T050000Z
+DTEND:20270125T053000Z
+TRANSP:TRANSPARENT
+SUMMARY:IWQoS 2027 abstract deadline
+DESCRIPTION:IEEE/ACM International Symposium on Quality of Service\nhttps:/
+ /iwqos2027.ieee-iwqos.org/\nLocation: Atlanta\, Georgia\, United States
+URL:https://iwqos2027.ieee-iwqos.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:iwqos-2027-0-paper@conference-deadlines
+DTSTAMP:20270201T050000Z
+DTSTART:20270201T050000Z
+DTEND:20270201T053000Z
+TRANSP:TRANSPARENT
+SUMMARY:IWQoS 2027 deadline
+DESCRIPTION:IEEE/ACM International Symposium on Quality of Service\nhttps:/
+ /iwqos2027.ieee-iwqos.org/\nLocation: Atlanta\, Georgia\, United States
+URL:https://iwqos2027.ieee-iwqos.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:blocksys-2027-0-paper@conference-deadlines

@@ -29,28 +29,6 @@ DESCRIPTION:International Conference on Formal Techniques for (Networked an
 URL:https://www.discotec.org/2026/forte
 END:VEVENT
 BEGIN:VEVENT
-UID:iwqos-2026-0-abstract@conference-deadlines
-DTSTAMP:20260217T115959Z
-DTSTART:20260217T115959Z
-DTEND:20260217T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IWQoS 2026 abstract deadline
-DESCRIPTION:IEEE/ACM International Symposium on Quality of Service\nhttps:/
- /iwqos2026.ieee-iwqos.org/\nLocation: Istanbul\, Türkiye
-URL:https://iwqos2026.ieee-iwqos.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:iwqos-2026-0-paper@conference-deadlines
-DTSTAMP:20260224T115959Z
-DTSTART:20260224T115959Z
-DTEND:20260224T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IWQoS 2026 deadline
-DESCRIPTION:IEEE/ACM International Symposium on Quality of Service\nhttps:/
- /iwqos2026.ieee-iwqos.org/\nLocation: Istanbul\, Türkiye
-URL:https://iwqos2026.ieee-iwqos.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:iscc-2026-0-paper@conference-deadlines
 DTSTAMP:20260228T115959Z
 DTSTART:20260228T115959Z
@@ -355,9 +333,9 @@ DTEND:20270112T122959Z
 TRANSP:TRANSPARENT
 SUMMARY:NOSSDAV 2027 deadline
 DESCRIPTION:International Workshop on Network and Operating System Support 
- for Digital Audio and Video\nhttps://nossdav.org/\nLocation: Ghent\, Belgi
- um
-URL:https://nossdav.org/
+ for Digital Audio and Video\nhttps://nossdav.org/2027/\nLocation: Ghent\, 
+ Belgium
+URL:https://nossdav.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:networking-2027-0-abstract@conference-deadlines
@@ -380,6 +358,28 @@ SUMMARY:Networking 2027 deadline
 DESCRIPTION:IFIP International Conference on Networking\nhttps://networking
  .ifip.org/2027/\nLocation: Dublin\, Ireland
 URL:https://networking.ifip.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:iwqos-2027-0-abstract@conference-deadlines
+DTSTAMP:20270125T050000Z
+DTSTART:20270125T050000Z
+DTEND:20270125T053000Z
+TRANSP:TRANSPARENT
+SUMMARY:IWQoS 2027 abstract deadline
+DESCRIPTION:IEEE/ACM International Symposium on Quality of Service\nhttps:/
+ /iwqos2027.ieee-iwqos.org/\nLocation: Atlanta\, Georgia\, United States
+URL:https://iwqos2027.ieee-iwqos.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:iwqos-2027-0-paper@conference-deadlines
+DTSTAMP:20270201T050000Z
+DTSTART:20270201T050000Z
+DTEND:20270201T053000Z
+TRANSP:TRANSPARENT
+SUMMARY:IWQoS 2027 deadline
+DESCRIPTION:IEEE/ACM International Symposium on Quality of Service\nhttps:/
+ /iwqos2027.ieee-iwqos.org/\nLocation: Atlanta\, Georgia\, United States
+URL:https://iwqos2027.ieee-iwqos.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:sigcomm-2027-0-paper@conference-deadlines

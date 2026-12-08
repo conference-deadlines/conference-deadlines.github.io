@@ -91,11 +91,9 @@
   count: 3
 - name: Thailand
   count: 2
-- name: Türkiye
-  count: 1
 - name: United Kingdom
   count: 16
 - name: United States
-  count: 85
+  count: 87
 - name: Vietnam
   count: 4

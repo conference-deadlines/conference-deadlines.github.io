@@ -94,22 +94,6 @@
   date: June 9-11, 2026
   place: Urbino, Italy
   country: Italy
-- name: IWQoS
-  description: IEEE/ACM International Symposium on Quality of Service
-  year: 2026
-  link: https://iwqos2026.ieee-iwqos.org/
-  deadlines:
-  - date: '2026-02-23T23:59:59-12:00'
-    abstract: '2026-02-16T23:59:59-12:00'
-  areas:
-  - NW
-  tags:
-  - CORE-B
-  tba: true
-  dblp: https://dblp.org/db/conf/iwqos/index.html
-  date: June 30 - July 2, 2026
-  place: Istanbul, Türkiye
-  country: Türkiye
 - name: UAI
   description: Conference on Uncertainty in Artificial Intelligence
   year: 2026
@@ -3292,7 +3276,7 @@
   - CORE-N
   tba: true
   dblp: https://dblp.org/db/conf/mlsys/index.html
-  date: June 21-25, 2027
+  date: June 22-24, 2027
   place: Bellevue, Washington, USA
   country: United States
 - name: ICC
@@ -3912,6 +3896,7 @@
   - DS
   tags:
   - CORE-A
+  tba: true
   dblp: https://dblp.org/db/conf/ics/index.html
   date: June 5-8, 2027
   place: Atlanta, Georgia, USA
@@ -3927,6 +3912,7 @@
   - SC
   tags:
   - CORE-N
+  tba: true
   dblp: https://dblp.org/db/conf/codaspy/index.html
   date: June 14-17, 2027
   place: Fort Collins, Colorado, USA
@@ -4191,6 +4177,25 @@
   date: May 9-11, 2027
   place: New York City, USA
   country: United States
+- name: SSTD
+  description: International Symposium on Spatial and Temporal Data
+  year: 2027
+  link: https://sstdconf27.github.io/
+  deadlines:
+  - date: '2026-12-19T23:59:59-12:00'
+    comment: Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD)
+    abstract: '2026-12-13T23:59:59-12:00'
+  - date: '2027-04-11T23:59:59-12:00'
+    comment: Round 2; Regular research papers; notification June 2027 (TBD)
+    abstract: '2027-04-04T23:59:59-12:00'
+  areas:
+  - DB
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/ssd/index.html
+  date: TBD
+  place: Raleigh, North Carolina, USA
+  country: United States
 - name: GMP
   description: International Conference on Geometric Modeling and Processing
   year: 2027
@@ -4345,7 +4350,7 @@
 - name: NOSSDAV
   description: International Workshop on Network and Operating System Support for Digital Audio and Video
   year: 2027
-  link: https://nossdav.org/
+  link: https://nossdav.org/2027/
   deadlines:
   - date: '2027-01-11T23:59:59-12:00'
   areas:
@@ -4353,7 +4358,7 @@
   tags:
   - CORE-B
   dblp: https://dblp.org/db/conf/nossdav/index.html
-  date: TBD
+  date: April 2, 2027
   place: Ghent, Belgium
   country: Belgium
 - name: ISSTA
@@ -4770,6 +4775,21 @@
   date: June 28 - July 2, 2027
   place: Tokyo, Japan
   country: Japan
+- name: IWQoS
+  description: IEEE/ACM International Symposium on Quality of Service
+  year: 2027
+  link: https://iwqos2027.ieee-iwqos.org/
+  deadlines:
+  - date: '2027-02-01T00:00:00-05:00'
+    abstract: '2027-01-25T00:00:00-05:00'
+  areas:
+  - NW
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/iwqos/index.html
+  date: June 7-9, 2027
+  place: Atlanta, Georgia, United States
+  country: United States
 - name: BlockSys
   description: International Conference on Blockchain, Artificial Intelligence, and Trustworthy Systems
   year: 2027
