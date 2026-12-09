@@ -3928,6 +3928,7 @@
   - SE
   tags:
   - CORE-ASTAR
+  tba: true
   dblp: https://dblp.org/db/conf/osdi/index.html
   date: July 7-9, 2027
   place: Baltimore, MD, USA
@@ -3943,6 +3944,7 @@
   - DS
   tags:
   - CORE-B
+  tba: true
   dblp: https://dblp.org/db/conf/ccgrid/index.html
   date: May 24-27, 2027
   place: Dallas-Fort Worth, Texas, USA
