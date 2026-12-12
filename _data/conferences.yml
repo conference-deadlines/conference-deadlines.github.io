@@ -3977,6 +3977,7 @@
   - SC
   tags:
   - CORE-A
+  tba: true
   dblp: https://dblp.org/db/conf/ccs/index.html
   date: July 12-16, 2027
   place: Macau, China
@@ -3992,6 +3993,7 @@
   - AI
   tags:
   - CORE-ASTAR
+  tba: true
   dblp: https://dblp.org/db/conf/ifaamas/index.html
   date: May 3-7, 2027
   place: Hanoi, Vietnam
@@ -4196,7 +4198,7 @@
   tags:
   - CORE-B
   dblp: https://dblp.org/db/conf/ssd/index.html
-  date: TBD
+  date: September 1-3, 2027
   place: Raleigh, North Carolina, USA
   country: United States
 - name: GMP
