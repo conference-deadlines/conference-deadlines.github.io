@@ -16,17 +16,6 @@ DESCRIPTION:Conference on Computational Natural Language Learning\nhttps://
 URL:https://www.conll.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:uai-2026-0-paper@conference-deadlines
-DTSTAMP:20260226T115959Z
-DTSTART:20260226T115959Z
-DTEND:20260226T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:UAI 2026 deadline
-DESCRIPTION:Conference on Uncertainty in Artificial Intelligence\nhttps://w
- ww.auai.org/uai2026/\nLocation: Amsterdam\, Netherlands (Hybrid)
-URL:https://www.auai.org/uai2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:ksem-2026-0-paper@conference-deadlines
 DTSTAMP:20260301T115959Z
 DTSTART:20260301T115959Z

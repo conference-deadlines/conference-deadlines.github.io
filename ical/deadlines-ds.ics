@@ -876,9 +876,9 @@ URL:https://iscaconf.org/isca2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ets-2027-0-abstract@conference-deadlines
-DTSTAMP:20261209T115959Z
-DTSTART:20261209T115959Z
-DTEND:20261209T122959Z
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
 TRANSP:TRANSPARENT
 SUMMARY:ETS 2027 abstract deadline (Regular papers\; official CFP dates. Cl
  ock 23:59:59 and timezone AoE are repository defaults\, not published cuto
@@ -889,9 +889,9 @@ URL:https://www.ets2027.co.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:ets-2027-0-paper@conference-deadlines
-DTSTAMP:20261216T115959Z
-DTSTART:20261216T115959Z
-DTEND:20261216T122959Z
+DTSTAMP:20261223T115959Z
+DTSTART:20261223T115959Z
+DTEND:20261223T122959Z
 TRANSP:TRANSPARENT
 SUMMARY:ETS 2027 deadline (Regular papers\; official CFP dates. Clock 23:59
  :59 and timezone AoE are repository defaults\, not published cutoff precis

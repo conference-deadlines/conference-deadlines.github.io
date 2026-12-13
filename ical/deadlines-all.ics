@@ -106,17 +106,6 @@ DESCRIPTION:International Conference on Formal Techniques for (Networked an
 URL:https://www.discotec.org/2026/forte
 END:VEVENT
 BEGIN:VEVENT
-UID:uai-2026-0-paper@conference-deadlines
-DTSTAMP:20260226T115959Z
-DTSTART:20260226T115959Z
-DTEND:20260226T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:UAI 2026 deadline
-DESCRIPTION:Conference on Uncertainty in Artificial Intelligence\nhttps://w
- ww.auai.org/uai2026/\nLocation: Amsterdam\, Netherlands (Hybrid)
-URL:https://www.auai.org/uai2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:iscc-2026-0-paper@conference-deadlines
 DTSTAMP:20260228T115959Z
 DTSTART:20260228T115959Z
@@ -475,28 +464,6 @@ SUMMARY:EMSOFT 2026 deadline
 DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
  rg/emsoft/\nLocation: Barcelona\, Spain
 URL:https://esweek.org/emsoft/
-END:VEVENT
-BEGIN:VEVENT
-UID:ieee-vis-2026-0-abstract@conference-deadlines
-DTSTAMP:20260322T115959Z
-DTSTART:20260322T115959Z
-DTEND:20260322T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IEEE VIS 2026 abstract deadline
-DESCRIPTION:IEEE Visualization Conference\nhttps://ieeevis.org/year/2026/we
- lcome\nLocation: Boston\, Massachusetts\, USA
-URL:https://ieeevis.org/year/2026/welcome
-END:VEVENT
-BEGIN:VEVENT
-UID:ieee-vis-2026-0-paper@conference-deadlines
-DTSTAMP:20260401T115959Z
-DTSTART:20260401T115959Z
-DTEND:20260401T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IEEE VIS 2026 deadline
-DESCRIPTION:IEEE Visualization Conference\nhttps://ieeevis.org/year/2026/we
- lcome\nLocation: Boston\, Massachusetts\, USA
-URL:https://ieeevis.org/year/2026/welcome
 END:VEVENT
 BEGIN:VEVENT
 UID:colm-2026-0-abstract@conference-deadlines
@@ -1550,17 +1517,6 @@ SUMMARY:BMVC 2026 deadline
 DESCRIPTION:British Machine Vision Conference\nhttps://bmvc2026.bmva.org/\n
  Location: Lancaster\, UK
 URL:https://bmvc2026.bmva.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:prcv-2026-0-paper@conference-deadlines
-DTSTAMP:20260531T115959Z
-DTSTART:20260531T115959Z
-DTEND:20260531T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PRCV 2026 deadline
-DESCRIPTION:Chinese Conference on Pattern Recognition and Computer Vision\n
- https://www.prcv.cn/web/#/home\nLocation: Harbin\, China
-URL:https://www.prcv.cn/web/#/home
 END:VEVENT
 BEGIN:VEVENT
 UID:uic-2026-0-paper@conference-deadlines
@@ -4179,32 +4135,6 @@ DESCRIPTION:International Conference on Automated Planning and Scheduling\n
 URL:https://icaps27.icaps-conference.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:ets-2027-0-abstract@conference-deadlines
-DTSTAMP:20261209T115959Z
-DTSTART:20261209T115959Z
-DTEND:20261209T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ETS 2027 abstract deadline (Regular papers\; official CFP dates. Cl
- ock 23:59:59 and timezone AoE are repository defaults\, not published cuto
- ff precision.)
-DESCRIPTION:IEEE European Test Symposium\nhttps://www.ets2027.co.uk/\nLocat
- ion: London\, UK
-URL:https://www.ets2027.co.uk/
-END:VEVENT
-BEGIN:VEVENT
-UID:ets-2027-0-paper@conference-deadlines
-DTSTAMP:20261216T115959Z
-DTSTART:20261216T115959Z
-DTEND:20261216T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ETS 2027 deadline (Regular papers\; official CFP dates. Clock 23:59
- :59 and timezone AoE are repository defaults\, not published cutoff precis
- ion.)
-DESCRIPTION:IEEE European Test Symposium\nhttps://www.ets2027.co.uk/\nLocat
- ion: London\, UK
-URL:https://www.ets2027.co.uk/
-END:VEVENT
-BEGIN:VEVENT
 UID:icdf2c-2027-0-paper@conference-deadlines
 DTSTAMP:20261216T115959Z
 DTSTART:20261216T115959Z
@@ -4397,6 +4327,32 @@ SUMMARY:GMP 2027 deadline
 DESCRIPTION:International Conference on Geometric Modeling and Processing\n
  https://gmp-conference-2027.github.io/gmp2027/\nLocation: Singapore
 URL:https://gmp-conference-2027.github.io/gmp2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ets-2027-0-abstract@conference-deadlines
+DTSTAMP:20261216T115959Z
+DTSTART:20261216T115959Z
+DTEND:20261216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ETS 2027 abstract deadline (Regular papers\; official CFP dates. Cl
+ ock 23:59:59 and timezone AoE are repository defaults\, not published cuto
+ ff precision.)
+DESCRIPTION:IEEE European Test Symposium\nhttps://www.ets2027.co.uk/\nLocat
+ ion: London\, UK
+URL:https://www.ets2027.co.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:ets-2027-0-paper@conference-deadlines
+DTSTAMP:20261223T115959Z
+DTSTART:20261223T115959Z
+DTEND:20261223T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ETS 2027 deadline (Regular papers\; official CFP dates. Clock 23:59
+ :59 and timezone AoE are repository defaults\, not published cutoff precis
+ ion.)
+DESCRIPTION:IEEE European Test Symposium\nhttps://www.ets2027.co.uk/\nLocat
+ ion: London\, UK
+URL:https://www.ets2027.co.uk/
 END:VEVENT
 BEGIN:VEVENT
 UID:secon-2027-0-paper@conference-deadlines
@@ -5815,6 +5771,28 @@ DESCRIPTION:The IEEE International Conference on Image Processing\nhttps://
 URL:https://2027.ieeeicip.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:ieee-vis-2027-0-abstract@conference-deadlines
+DTSTAMP:20270322T115959Z
+DTSTART:20270322T115959Z
+DTEND:20270322T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:IEEE VIS 2027 abstract deadline
+DESCRIPTION:IEEE Visualization Conference\nhttps://ieeevis.org/year/2027/we
+ lcome/\nLocation: Chicago\, Illinois\, USA
+URL:https://ieeevis.org/year/2027/welcome/
+END:VEVENT
+BEGIN:VEVENT
+UID:ieee-vis-2027-0-paper@conference-deadlines
+DTSTAMP:20270401T115959Z
+DTSTART:20270401T115959Z
+DTEND:20270401T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:IEEE VIS 2027 deadline
+DESCRIPTION:IEEE Visualization Conference\nhttps://ieeevis.org/year/2027/we
+ lcome/\nLocation: Chicago\, Illinois\, USA
+URL:https://ieeevis.org/year/2027/welcome/
+END:VEVENT
+BEGIN:VEVENT
 UID:sc-2027-0-abstract@conference-deadlines
 DTSTAMP:20270326T115959Z
 DTSTART:20270326T115959Z
@@ -6062,5 +6040,16 @@ SUMMARY:ICDM 2027 deadline (Full papers\; dates are tentative and subject t
 DESCRIPTION:IEEE International Conference on Data Mining\nhttps://icdm2027-
  website.onrender.com/\nLocation: Brisbane\, Australia
 URL:https://icdm2027-website.onrender.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:prcv-2027-0-paper@conference-deadlines
+DTSTAMP:20270610T155959Z
+DTSTART:20270610T155959Z
+DTEND:20270610T162959Z
+TRANSP:TRANSPARENT
+SUMMARY:PRCV 2027 deadline
+DESCRIPTION:Chinese Conference on Pattern Recognition and Computer Vision\n
+ https://www.prcv.cn/\nLocation: Dunhuang\, China
+URL:https://www.prcv.cn/
 END:VEVENT
 END:VCALENDAR

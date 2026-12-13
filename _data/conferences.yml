@@ -94,21 +94,6 @@
   date: June 9-11, 2026
   place: Urbino, Italy
   country: Italy
-- name: UAI
-  description: Conference on Uncertainty in Artificial Intelligence
-  year: 2026
-  link: https://www.auai.org/uai2026/
-  deadlines:
-  - date: '2026-02-25T23:59:59-12:00'
-  areas:
-  - AI
-  tags:
-  - CORE-A
-  tba: true
-  dblp: https://dblp.org/db/conf/uai/index.html
-  date: August 18-20, 2026
-  place: Amsterdam, Netherlands (Hybrid)
-  country: Netherlands
 - name: ISCC
   description: IEEE Symposium on Computers and Communications
   year: 2026
@@ -465,22 +450,6 @@
   date: October 5-7, 2026
   place: Barcelona, Spain
   country: Spain
-- name: IEEE VIS
-  description: IEEE Visualization Conference
-  year: 2026
-  link: https://ieeevis.org/year/2026/welcome
-  deadlines:
-  - date: '2026-03-31T23:59:59-12:00'
-    abstract: '2026-03-21T23:59:59-12:00'
-  areas:
-  - CG
-  tags:
-  - CORE-A
-  tba: true
-  dblp: https://dblp.org/db/conf/visualization/index.html
-  date: November 10-13, 2026
-  place: Boston, Massachusetts, USA
-  country: United States
 - name: COLM
   description: Conference on Language Modeling
   year: 2026
@@ -1410,21 +1379,6 @@
   date: November 23-26, 2026
   place: Lancaster, UK
   country: United Kingdom
-- name: PRCV
-  description: Chinese Conference on Pattern Recognition and Computer Vision
-  year: 2026
-  link: https://www.prcv.cn/web/#/home
-  deadlines:
-  - date: '2026-05-30T23:59:59-12:00'
-  areas:
-  - CG
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/prcv/index.html
-  date: August 23-24, 2026
-  place: Harbin, China
-  country: China
 - name: UIC
   description: IEEE International Conference on Ubiquitous Intelligence and Computing
   year: 2026
@@ -4008,6 +3962,7 @@
   - AI
   tags:
   - CORE-N
+  tba: true
   dblp: https://dblp.org/db/conf/cpal/index.html
   date: March 23-26, 2027
   place: Tokyo, Japan
@@ -4043,22 +3998,6 @@
   date: June 30 - July 2, 2027
   place: Columbia, SC, USA
   country: United States
-- name: ETS
-  description: IEEE European Test Symposium
-  year: 2027
-  link: https://www.ets2027.co.uk/
-  deadlines:
-  - date: '2026-12-15T23:59:59-12:00'
-    comment: Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision.
-    abstract: '2026-12-08T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-B
-  dblp: https://dblp.org/db/conf/ets/index.html
-  date: May 24-28, 2027
-  place: London, UK
-  country: United Kingdom
 - name: ICDF2C
   description: International Conference on Digital Forensics & Cyber Crime
   year: 2027
@@ -4216,6 +4155,22 @@
   date: June 21-25, 2027
   place: Singapore
   country: Singapore
+- name: ETS
+  description: IEEE European Test Symposium
+  year: 2027
+  link: https://www.ets2027.co.uk/
+  deadlines:
+  - date: '2026-12-22T23:59:59-12:00'
+    comment: Regular papers; official CFP dates. Clock 23:59:59 and timezone AoE are repository defaults, not published cutoff precision.
+    abstract: '2026-12-15T23:59:59-12:00'
+  areas:
+  - DS
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/ets/index.html
+  date: May 24-28, 2027
+  place: London, UK
+  country: United Kingdom
 - name: SECON
   description: IEEE International Conference on Sensing, Communication, and Networking
   year: 2027
@@ -5407,6 +5362,21 @@
   date: November 29-December 3, 2027
   place: Singapore
   country: Singapore
+- name: IEEE VIS
+  description: IEEE Visualization Conference
+  year: 2027
+  link: https://ieeevis.org/year/2027/welcome/
+  deadlines:
+  - date: '2027-03-31T23:59:59-12:00'
+    abstract: '2027-03-21T23:59:59-12:00'
+  areas:
+  - CG
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/visualization/index.html
+  date: November 7-12, 2027
+  place: Chicago, Illinois, USA
+  country: United States
 - name: SC
   description: International Conference for High Performance Computing, Networking, Storage, and Analysis
   year: 2027
@@ -5606,3 +5576,17 @@
   date: November 15-18, 2027
   place: Brisbane, Australia
   country: Australia
+- name: PRCV
+  description: Chinese Conference on Pattern Recognition and Computer Vision
+  year: 2027
+  link: https://www.prcv.cn/
+  deadlines:
+  - date: '2027-06-10T23:59:59+08:00'
+  areas:
+  - CG
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/prcv/index.html
+  date: October 15-17, 2027
+  place: Dunhuang, China
+  country: China
