@@ -3979,6 +3979,7 @@
   - DS
   tags:
   - CORE-ASTAR
+  tba: true
   dblp: https://dblp.org/db/conf/isca/index.html
   date: June 5-9, 2027
   place: Atlanta, Georgia, USA
@@ -5132,6 +5133,20 @@
   date: September 7-11, 2027
   place: Toronto, Canada
   country: Canada
+- name: UAI
+  description: Conference on Uncertainty in Artificial Intelligence
+  year: 2027
+  link: https://www.auai.org/uai2027/
+  deadlines:
+  - date: '2027-02-26T23:59:59-12:00'
+  areas:
+  - AI
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/uai/index.html
+  date: August 17-19, 2027
+  place: Toronto, Canada
+  country: Canada
 - name: PETS
   description: Privacy Enhancing Technologies Symposium
   year: 2027
@@ -5286,6 +5301,22 @@
   date: August 29-31, 2027
   place: Guiyang, China / Online
   country: China / Online
+- name: ECML-PKDD
+  description: European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases
+  year: 2027
+  link: https://ecmlpkdd.org/2027/
+  deadlines:
+  - date: '2027-03-12T23:59:59-12:00'
+    comment: Research track
+    abstract: '2027-03-05T23:59:59-12:00'
+  areas:
+  - DB
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/pkdd/index.html
+  date: August 30 - September 3, 2027
+  place: Eindhoven, The Netherlands
+  country: Netherlands
 - name: ICIC
   description: International Conference on Intelligent Computing
   year: 2027
@@ -5318,6 +5349,20 @@
   date: February 28-March 1, 2028
   place: Seattle, WA, USA
   country: United States
+- name: ICANN
+  description: International Conference on Artificial Neural Networks
+  year: 2027
+  link: https://e-nns.org/icann2027/
+  deadlines:
+  - date: '2027-03-16T23:59:59-12:00'
+  areas:
+  - AI
+  tags:
+  - CORE-C
+  dblp: https://dblp.org/db/conf/icann/index.html
+  date: August 24-27, 2027
+  place: Linköping, Sweden
+  country: Sweden
 - name: MoDELS
   description: International Conference on Model Driven Engineering Languages and Systems
   year: 2027
@@ -5438,6 +5483,21 @@
   date: October 27-29, 2027
   place: VIECON - Vienna Congress & Convention Center, Vienna, Austria
   country: Austria
+- name: RecSys
+  description: ACM Conference on Recommender Systems
+  year: 2027
+  link: https://recsys.acm.org/recsys27/
+  deadlines:
+  - date: '2027-04-08T23:59:59-12:00'
+    abstract: '2027-04-01T23:59:59-12:00'
+  areas:
+  - DB
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/recsys/index.html
+  date: August 23-27, 2027
+  place: Honolulu, O‘ahu, Hawaii, USA
+  country: United States
 - name: IJCB
   description: International Joint Conference on Biometrics
   year: 2027

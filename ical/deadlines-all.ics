@@ -5507,6 +5507,17 @@ DESCRIPTION:International Conference on Software Maintenance and Evolution\
 URL:https://conf.researchr.org/home/icsme-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:uai-2027-0-paper@conference-deadlines
+DTSTAMP:20270227T115959Z
+DTSTART:20270227T115959Z
+DTEND:20270227T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:UAI 2027 deadline
+DESCRIPTION:Conference on Uncertainty in Artificial Intelligence\nhttps://w
+ ww.auai.org/uai2027/\nLocation: Toronto\, Canada
+URL:https://www.auai.org/uai2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:pets-2027-0-paper@conference-deadlines
 DTSTAMP:20270301T115959Z
 DTSTART:20270301T115959Z
@@ -5689,6 +5700,30 @@ DESCRIPTION:APWeb-WAIM joint international conference on Web and Big Data\n
 URL:https://conferences.sigappfr.org/apweb2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:ecml-pkdd-2027-0-abstract@conference-deadlines
+DTSTAMP:20270306T115959Z
+DTSTART:20270306T115959Z
+DTEND:20270306T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ECML-PKDD 2027 abstract deadline (Research track)
+DESCRIPTION:European Conference on Machine Learning and 25th Principles and
+  Practice of Knowledge Discovery in Databases\nhttps://ecmlpkdd.org/2027/\
+ nLocation: Eindhoven\, The Netherlands
+URL:https://ecmlpkdd.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ecml-pkdd-2027-0-paper@conference-deadlines
+DTSTAMP:20270313T115959Z
+DTSTART:20270313T115959Z
+DTEND:20270313T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ECML-PKDD 2027 deadline (Research track)
+DESCRIPTION:European Conference on Machine Learning and 25th Principles and
+  Practice of Knowledge Discovery in Databases\nhttps://ecmlpkdd.org/2027/\
+ nLocation: Eindhoven\, The Netherlands
+URL:https://ecmlpkdd.org/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:icic-2027-0-paper@conference-deadlines
 DTSTAMP:20270316T115959Z
 DTSTART:20270316T115959Z
@@ -5721,6 +5756,17 @@ SUMMARY:FAST 2028 deadline (Fall deadline\; USENIX preliminary CFP)
 DESCRIPTION:USENIX Conference on File and Storage Technologies\nhttps://www
  .usenix.org/conference/fast28\nLocation: Seattle\, WA\, USA
 URL:https://www.usenix.org/conference/fast28
+END:VEVENT
+BEGIN:VEVENT
+UID:icann-2027-0-paper@conference-deadlines
+DTSTAMP:20270317T115959Z
+DTSTART:20270317T115959Z
+DTEND:20270317T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ICANN 2027 deadline
+DESCRIPTION:International Conference on Artificial Neural Networks\nhttps:/
+ /e-nns.org/icann2027/\nLocation: Linköping\, Sweden
+URL:https://e-nns.org/icann2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:models-2027-0-abstract@conference-deadlines
@@ -5873,6 +5919,28 @@ DESCRIPTION:ACM Symposium on User Interface Software and Technology\nhttps:
  //uist.acm.org/2027/\nLocation: VIECON - Vienna Congress & Convention Cent
  er\, Vienna\, Austria
 URL:https://uist.acm.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:recsys-2027-0-abstract@conference-deadlines
+DTSTAMP:20270402T115959Z
+DTSTART:20270402T115959Z
+DTEND:20270402T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:RecSys 2027 abstract deadline
+DESCRIPTION:ACM Conference on Recommender Systems\nhttps://recsys.acm.org/r
+ ecsys27/\nLocation: Honolulu\, O‘ahu\, Hawaii\, USA
+URL:https://recsys.acm.org/recsys27/
+END:VEVENT
+BEGIN:VEVENT
+UID:recsys-2027-0-paper@conference-deadlines
+DTSTAMP:20270409T115959Z
+DTSTART:20270409T115959Z
+DTEND:20270409T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:RecSys 2027 deadline
+DESCRIPTION:ACM Conference on Recommender Systems\nhttps://recsys.acm.org/r
+ ecsys27/\nLocation: Honolulu\, O‘ahu\, Hawaii\, USA
+URL:https://recsys.acm.org/recsys27/
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcb-2027-0-paper@conference-deadlines

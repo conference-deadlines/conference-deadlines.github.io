@@ -801,6 +801,17 @@ DESCRIPTION:International Joint Conference on Neural Networks\nhttps://ijcn
 URL:https://ijcnn.org/2027
 END:VEVENT
 BEGIN:VEVENT
+UID:uai-2027-0-paper@conference-deadlines
+DTSTAMP:20270227T115959Z
+DTSTART:20270227T115959Z
+DTEND:20270227T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:UAI 2027 deadline
+DESCRIPTION:Conference on Uncertainty in Artificial Intelligence\nhttps://w
+ ww.auai.org/uai2027/\nLocation: Toronto\, Canada
+URL:https://www.auai.org/uai2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:ieee-cec-2027-0-paper@conference-deadlines
 DTSTAMP:20270301T115959Z
 DTSTART:20270301T115959Z
@@ -869,6 +880,17 @@ SUMMARY:ICPR 2027 deadline (All dates tentative\; March 1 is paper registra
 DESCRIPTION:International Conference on Pattern Recognition\nhttps://www.ic
  pr2027.com/\nLocation: Online
 URL:https://www.icpr2027.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:icann-2027-0-paper@conference-deadlines
+DTSTAMP:20270317T115959Z
+DTSTART:20270317T115959Z
+DTEND:20270317T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ICANN 2027 deadline
+DESCRIPTION:International Conference on Artificial Neural Networks\nhttps:/
+ /e-nns.org/icann2027/\nLocation: Linköping\, Sweden
+URL:https://e-nns.org/icann2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:ecaf-2027-0-paper@conference-deadlines

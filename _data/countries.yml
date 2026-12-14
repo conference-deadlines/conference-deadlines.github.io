@@ -14,7 +14,7 @@
 - name: Cambodia
   count: 1
 - name: Canada
-  count: 14
+  count: 15
 - name: Chile
   count: 1
 - name: China
@@ -64,7 +64,7 @@
 - name: Morocco
   count: 3
 - name: Netherlands
-  count: 11
+  count: 12
 - name: New Zealand
   count: 3
 - name: Panama
@@ -84,7 +84,7 @@
 - name: Spain
   count: 7
 - name: Sweden
-  count: 3
+  count: 4
 - name: Switzerland
   count: 1
 - name: Taiwan
@@ -94,6 +94,6 @@
 - name: United Kingdom
   count: 16
 - name: United States
-  count: 87
+  count: 88
 - name: Vietnam
   count: 4
