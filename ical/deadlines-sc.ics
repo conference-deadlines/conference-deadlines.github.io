@@ -61,17 +61,6 @@ DESCRIPTION:International Symposium on Recent Advances in Intrusion Detecti
 URL:https://raid2026.org
 END:VEVENT
 BEGIN:VEVENT
-UID:esorics-2026-0-paper@conference-deadlines
-DTSTAMP:20260422T115959Z
-DTSTART:20260422T115959Z
-DTEND:20260422T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ESORICS 2026 deadline (Spring)
-DESCRIPTION:European Symposium on Research in Computer Security\nhttps://si
- tes.google.com/di.uniroma1.it/esorics2026/home\nLocation: Rome\, Italy
-URL:https://sites.google.com/di.uniroma1.it/esorics2026/home
-END:VEVENT
-BEGIN:VEVENT
 UID:inscrypt-2026-0-paper@conference-deadlines
 DTSTAMP:20260509T115959Z
 DTSTART:20260509T115959Z
@@ -472,6 +461,28 @@ SUMMARY:SEC 2027 deadline (Full papers)
 DESCRIPTION:IFIP International Information Security Conference\nhttps://ifi
  psec.org/\nLocation: Linköping University\, Linköping\, Sweden
 URL:https://ifipsec.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2027-0-paper@conference-deadlines
+DTSTAMP:20270109T115959Z
+DTSTART:20270109T115959Z
+DTEND:20270109T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ESORICS 2027 deadline (Winter)
+DESCRIPTION:European Symposium on Research in Computer Security\nhttps://ww
+ w.esorics2027.org/\nLocation: Vienna\, Austria
+URL:https://www.esorics2027.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2027-1-paper@conference-deadlines
+DTSTAMP:20270421T115959Z
+DTSTART:20270421T115959Z
+DTEND:20270421T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ESORICS 2027 deadline (Spring)
+DESCRIPTION:European Symposium on Research in Computer Security\nhttps://ww
+ w.esorics2027.org/\nLocation: Vienna\, Austria
+URL:https://www.esorics2027.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ccs-2027-0-abstract@conference-deadlines

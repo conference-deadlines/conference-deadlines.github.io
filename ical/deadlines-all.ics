@@ -763,17 +763,6 @@ DESCRIPTION:SIAM International Conference on Data Mining\nhttps://www.siam.
 URL:https://www.siam.org/conferences-events/siam-conferences/sdm26/
 END:VEVENT
 BEGIN:VEVENT
-UID:esorics-2026-0-paper@conference-deadlines
-DTSTAMP:20260422T115959Z
-DTSTART:20260422T115959Z
-DTEND:20260422T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ESORICS 2026 deadline (Spring)
-DESCRIPTION:European Symposium on Research in Computer Security\nhttps://si
- tes.google.com/di.uniroma1.it/esorics2026/home\nLocation: Rome\, Italy
-URL:https://sites.google.com/di.uniroma1.it/esorics2026/home
-END:VEVENT
-BEGIN:VEVENT
 UID:qrs-2026-0-abstract@conference-deadlines
 DTSTAMP:20260409T115959Z
 DTSTART:20260409T115959Z
@@ -2985,9 +2974,9 @@ URL:https://eg2027.isti.cnr.it/
 END:VEVENT
 BEGIN:VEVENT
 UID:fse-2027-0-paper@conference-deadlines
-DTSTAMP:20261003T115959Z
-DTSTART:20261003T115959Z
-DTEND:20261003T122959Z
+DTSTAMP:20261004T115959Z
+DTSTART:20261004T115959Z
+DTEND:20261004T122959Z
 TRANSP:TRANSPARENT
 SUMMARY:FSE 2027 deadline
 DESCRIPTION:ACM International Conference on the Foundations of Software Eng
@@ -4477,6 +4466,28 @@ SUMMARY:ACL 2027 deadline (ARR Submission)
 DESCRIPTION:Annual Meeting of the Association for Computational Linguistics
  \nhttps://2027.aclweb.org/\nLocation: Kyoto\, Japan
 URL:https://2027.aclweb.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2027-0-paper@conference-deadlines
+DTSTAMP:20270109T115959Z
+DTSTART:20270109T115959Z
+DTEND:20270109T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ESORICS 2027 deadline (Winter)
+DESCRIPTION:European Symposium on Research in Computer Security\nhttps://ww
+ w.esorics2027.org/\nLocation: Vienna\, Austria
+URL:https://www.esorics2027.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:esorics-2027-1-paper@conference-deadlines
+DTSTAMP:20270421T115959Z
+DTSTART:20270421T115959Z
+DTEND:20270421T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ESORICS 2027 deadline (Spring)
+DESCRIPTION:European Symposium on Research in Computer Security\nhttps://ww
+ w.esorics2027.org/\nLocation: Vienna\, Austria
+URL:https://www.esorics2027.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:isit-2027-0-paper@conference-deadlines

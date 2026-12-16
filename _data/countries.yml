@@ -4,7 +4,7 @@
 - name: Australia
   count: 14
 - name: Austria
-  count: 3
+  count: 4
 - name: Barbados
   count: 1
 - name: Belgium
@@ -48,7 +48,7 @@
 - name: Ireland
   count: 6
 - name: Italy
-  count: 22
+  count: 21
 - name: Japan
   count: 13
 - name: Lithuania
