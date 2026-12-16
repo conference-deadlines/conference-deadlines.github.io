@@ -3995,6 +3995,7 @@
   - SC
   tags:
   - CORE-N
+  tba: true
   dblp: https://dblp.org/db/conf/icdf2c/index.html
   date: June 25-27, 2027
   place: New York, USA
@@ -4010,6 +4011,7 @@
   - SC
   tags:
   - CORE-N
+  tba: true
   dblp: https://dblp.org/db/conf/sec/index.html
   date: June 14-16, 2027
   place: Linköping University, Linköping, Sweden
@@ -4025,6 +4027,7 @@
   - AI
   tags:
   - CORE-N
+  tba: true
   dblp: https://dblp.org/db/conf/cvc/index.html
   date: April 15-16, 2027
   place: Amsterdam, Netherlands
@@ -4040,27 +4043,11 @@
   - AI
   tags:
   - CORE-N
+  tba: true
   dblp: https://dblp.org/db/conf/intellisys/index.html
   date: September 2-3, 2027
   place: Amsterdam, Netherlands
   country: Netherlands
-- name: FTC
-  description: Future Technologies Conference
-  year: 2027
-  link: https://saiconference.com/FTC
-  deadlines:
-  - date: '2026-12-15T23:59:59-12:00'
-    comment: Round 1
-  - date: '2027-01-15T23:59:59-12:00'
-    comment: Round 2
-  areas:
-  - MX
-  tags:
-  - CORE-N
-  dblp: https://dblp.org/db/conf/ftc/index.html
-  date: October 14-15, 2027
-  place: Nice, France
-  country: France
 - name: SAI
   description: Computing Conference (SAI)
   year: 2027
@@ -4072,6 +4059,7 @@
   - MX
   tags:
   - CORE-N
+  tba: true
   dblp: https://dblp.org/db/conf/sai/index.html
   date: July 8-9, 2027
   place: London, United Kingdom
@@ -4436,6 +4424,21 @@
   date: TBD
   place: Edinburgh, Scotland
   country: United Kingdom
+- name: FTC
+  description: Future Technologies Conference
+  year: 2027
+  link: https://saiconference.com/FTC
+  deadlines:
+  - date: '2027-01-15T23:59:59-12:00'
+    comment: Round 2
+  areas:
+  - MX
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/ftc/index.html
+  date: October 14-15, 2027
+  place: Nice, France
+  country: France
 - name: FCCM
   description: IEEE Symposium on Field-Programmable Custom Computing Machines
   year: 2027
