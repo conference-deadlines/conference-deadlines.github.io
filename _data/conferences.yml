@@ -4016,22 +4016,6 @@
   date: June 14-16, 2027
   place: Linköping University, Linköping, Sweden
   country: Sweden
-- name: CVC
-  description: Computer Vision Conference
-  year: 2027
-  link: https://saiconference.com/CVC
-  deadlines:
-  - date: '2026-12-15T23:59:59-12:00'
-    comment: Round 2
-  areas:
-  - AI
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/cvc/index.html
-  date: April 15-16, 2027
-  place: Amsterdam, Netherlands
-  country: Netherlands
 - name: IntelliSys
   description: Intelligent Systems Conference
   year: 2027
@@ -4409,6 +4393,21 @@
   date: September 6 - 9, 2027
   place: Cancún, Mexico
   country: Mexico
+- name: CVC
+  description: Computer Vision Conference
+  year: 2027
+  link: https://saiconference.com/CVC
+  deadlines:
+  - date: '2027-01-15T23:59:59-12:00'
+    comment: Late Breaking Round
+  areas:
+  - AI
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/cvc/index.html
+  date: April 15-16, 2027
+  place: Amsterdam, Netherlands
+  country: Netherlands
 - name: ICWSM
   description: The International AAAI Conference on Web and Social Media
   year: 2027

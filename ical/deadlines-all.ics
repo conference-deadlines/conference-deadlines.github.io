@@ -4146,17 +4146,6 @@ DESCRIPTION:IFIP International Information Security Conference\nhttps://ifi
 URL:https://ifipsec.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:cvc-2027-0-paper@conference-deadlines
-DTSTAMP:20261216T115959Z
-DTSTART:20261216T115959Z
-DTEND:20261216T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CVC 2027 deadline (Round 2)
-DESCRIPTION:Computer Vision Conference\nhttps://saiconference.com/CVC\nLoca
- tion: Amsterdam\, Netherlands
-URL:https://saiconference.com/CVC
-END:VEVENT
-BEGIN:VEVENT
 UID:intellisys-2027-0-paper@conference-deadlines
 DTSTAMP:20261216T115959Z
 DTSTART:20261216T115959Z
@@ -4669,6 +4658,17 @@ SUMMARY:CHES 2027 deadline (Schedule for TCHES Volume 2027/4)
 DESCRIPTION:International Conference on Cryptographic Hardware and Embedded
   Systems\nhttps://ches.iacr.org/2027/\nLocation: Cancún\, Mexico
 URL:https://ches.iacr.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:cvc-2027-0-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CVC 2027 deadline (Late Breaking Round)
+DESCRIPTION:Computer Vision Conference\nhttps://saiconference.com/CVC\nLoca
+ tion: Amsterdam\, Netherlands
+URL:https://saiconference.com/CVC
 END:VEVENT
 BEGIN:VEVENT
 UID:icwsm-2027-0-paper@conference-deadlines
