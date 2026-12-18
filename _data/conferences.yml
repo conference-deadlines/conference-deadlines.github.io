@@ -3060,23 +3060,6 @@
   date: March 7-11, 2027
   place: Berlin, Germany
   country: Germany
-- name: SIGMOD
-  description: ACM Conference on Management of Data
-  year: 2027
-  link: https://2027.sigmod.org/
-  deadlines:
-  - date: '2026-10-17T23:59:59-12:00'
-    comment: round 4
-    abstract: '2026-10-10T23:59:59-12:00'
-  areas:
-  - DB
-  tags:
-  - CORE-ASTAR
-  tba: true
-  dblp: https://dblp.org/db/conf/sigmod/index.html
-  date: June 13-18, 2027
-  place: Huntington Beach, CA, USA
-  country: United States
 - name: PDCAT
   description: International Conference on Parallel and Distributed Computing, Applications and Technologies
   year: 2026
@@ -4453,6 +4436,28 @@
   date: May 10-11, 2027
   place: Provo, Utah, USA
   country: United States
+- name: SIGMOD
+  description: ACM Conference on Management of Data
+  year: 2028
+  link: https://2028.sigmod.org/
+  deadlines:
+  - date: '2027-01-17T23:59:59-12:00'
+    comment: round 1
+    abstract: '2027-01-10T23:59:59-12:00'
+  - date: '2027-04-17T23:59:59-12:00'
+    comment: round 2
+    abstract: '2027-04-10T23:59:59-12:00'
+  - date: '2027-07-17T23:59:59-12:00'
+    comment: round 3
+    abstract: '2027-07-10T23:59:59-12:00'
+  areas:
+  - DB
+  tags:
+  - CORE-ASTAR
+  dblp: https://dblp.org/db/conf/sigmod/index.html
+  date: June 17-23, 2028
+  place: Seoul, South Korea
+  country: South Korea
 - name: HPDC
   description: ACM Symposium on High-Performance Parallel and Distributed Computing
   year: 2027

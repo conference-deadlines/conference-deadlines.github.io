@@ -276,28 +276,6 @@ DESCRIPTION:ACM SIGIR Conference on Human Information Interaction and Retri
 URL:https://chiir2027.github.io/
 END:VEVENT
 BEGIN:VEVENT
-UID:sigmod-2027-0-abstract@conference-deadlines
-DTSTAMP:20261011T115959Z
-DTSTART:20261011T115959Z
-DTEND:20261011T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SIGMOD 2027 abstract deadline (round 4)
-DESCRIPTION:ACM Conference on Management of Data\nhttps://2027.sigmod.org/\
- nLocation: Huntington Beach\, CA\, USA
-URL:https://2027.sigmod.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:sigmod-2027-0-paper@conference-deadlines
-DTSTAMP:20261018T115959Z
-DTSTART:20261018T115959Z
-DTEND:20261018T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SIGMOD 2027 deadline (round 4)
-DESCRIPTION:ACM Conference on Management of Data\nhttps://2027.sigmod.org/\
- nLocation: Huntington Beach\, CA\, USA
-URL:https://2027.sigmod.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:icde-2027-0-paper@conference-deadlines
 DTSTAMP:20261112T010000Z
 DTSTART:20261112T010000Z
@@ -502,6 +480,72 @@ SUMMARY:VLDB 2027 deadline
 DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
  vldb.org/2027/\nLocation: Athens\, Greece
 URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigmod-2028-0-abstract@conference-deadlines
+DTSTAMP:20270111T115959Z
+DTSTART:20270111T115959Z
+DTEND:20270111T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGMOD 2028 abstract deadline (round 1)
+DESCRIPTION:ACM Conference on Management of Data\nhttps://2028.sigmod.org/\
+ nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigmod-2028-0-paper@conference-deadlines
+DTSTAMP:20270118T115959Z
+DTSTART:20270118T115959Z
+DTEND:20270118T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGMOD 2028 deadline (round 1)
+DESCRIPTION:ACM Conference on Management of Data\nhttps://2028.sigmod.org/\
+ nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigmod-2028-1-abstract@conference-deadlines
+DTSTAMP:20270411T115959Z
+DTSTART:20270411T115959Z
+DTEND:20270411T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGMOD 2028 abstract deadline (round 2)
+DESCRIPTION:ACM Conference on Management of Data\nhttps://2028.sigmod.org/\
+ nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigmod-2028-1-paper@conference-deadlines
+DTSTAMP:20270418T115959Z
+DTSTART:20270418T115959Z
+DTEND:20270418T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGMOD 2028 deadline (round 2)
+DESCRIPTION:ACM Conference on Management of Data\nhttps://2028.sigmod.org/\
+ nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigmod-2028-2-abstract@conference-deadlines
+DTSTAMP:20270711T115959Z
+DTSTART:20270711T115959Z
+DTEND:20270711T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGMOD 2028 abstract deadline (round 3)
+DESCRIPTION:ACM Conference on Management of Data\nhttps://2028.sigmod.org/\
+ nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigmod-2028-2-paper@conference-deadlines
+DTSTAMP:20270718T115959Z
+DTSTART:20270718T115959Z
+DTEND:20270718T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGMOD 2028 deadline (round 3)
+DESCRIPTION:ACM Conference on Management of Data\nhttps://2028.sigmod.org/\
+ nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:sigir-2027-0-abstract@conference-deadlines
