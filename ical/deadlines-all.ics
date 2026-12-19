@@ -3999,28 +3999,6 @@ DESCRIPTION:IEEE International Symposium on Cluster\, Cloud and Internet Co
 URL:https://hpcclab.org/ccgrid27/
 END:VEVENT
 BEGIN:VEVENT
-UID:pods-2027-0-abstract@conference-deadlines
-DTSTAMP:20261204T115959Z
-DTSTART:20261204T115959Z
-DTEND:20261204T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PODS 2027 abstract deadline (Second Submission Cycle)
-DESCRIPTION:ACM Symposium on Principles of Database Systems\nhttps://2027.s
- igmod.org/\nLocation: Huntington Beach\, California\, USA
-URL:https://2027.sigmod.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:pods-2027-0-paper@conference-deadlines
-DTSTAMP:20261211T115959Z
-DTSTART:20261211T115959Z
-DTEND:20261211T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PODS 2027 deadline (Second Submission Cycle)
-DESCRIPTION:ACM Symposium on Principles of Database Systems\nhttps://2027.s
- igmod.org/\nLocation: Huntington Beach\, California\, USA
-URL:https://2027.sigmod.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:asiaccs-2027-0-paper@conference-deadlines
 DTSTAMP:20261212T115959Z
 DTSTART:20261212T115959Z
@@ -6094,6 +6072,50 @@ DESCRIPTION:International Conference on Machine Learning and Applications\n
  https://www.icmla-conference.org/icmla27/\nLocation: University of Miami\,
   Coral Gables Campus\, Miami\, Florida\, USA
 URL:https://www.icmla-conference.org/icmla27/
+END:VEVENT
+BEGIN:VEVENT
+UID:pods-2028-0-abstract@conference-deadlines
+DTSTAMP:20270527T115959Z
+DTSTART:20270527T115959Z
+DTEND:20270527T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PODS 2028 abstract deadline (First Submission Cycle)
+DESCRIPTION:ACM Symposium on Principles of Database Systems\nhttps://2028.s
+ igmod.org/calls/pods-research/\nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/calls/pods-research/
+END:VEVENT
+BEGIN:VEVENT
+UID:pods-2028-0-paper@conference-deadlines
+DTSTAMP:20270603T115959Z
+DTSTART:20270603T115959Z
+DTEND:20270603T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PODS 2028 deadline (First Submission Cycle)
+DESCRIPTION:ACM Symposium on Principles of Database Systems\nhttps://2028.s
+ igmod.org/calls/pods-research/\nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/calls/pods-research/
+END:VEVENT
+BEGIN:VEVENT
+UID:pods-2028-1-abstract@conference-deadlines
+DTSTAMP:20271202T115959Z
+DTSTART:20271202T115959Z
+DTEND:20271202T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PODS 2028 abstract deadline (Second Submission Cycle)
+DESCRIPTION:ACM Symposium on Principles of Database Systems\nhttps://2028.s
+ igmod.org/calls/pods-research/\nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/calls/pods-research/
+END:VEVENT
+BEGIN:VEVENT
+UID:pods-2028-1-paper@conference-deadlines
+DTSTAMP:20271209T115959Z
+DTSTART:20271209T115959Z
+DTEND:20271209T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PODS 2028 deadline (Second Submission Cycle)
+DESCRIPTION:ACM Symposium on Principles of Database Systems\nhttps://2028.s
+ igmod.org/calls/pods-research/\nLocation: Seoul\, South Korea
+URL:https://2028.sigmod.org/calls/pods-research/
 END:VEVENT
 BEGIN:VEVENT
 UID:conext-2027-0-abstract@conference-deadlines

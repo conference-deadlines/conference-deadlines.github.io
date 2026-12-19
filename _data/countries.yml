@@ -80,7 +80,7 @@
 - name: South Africa
   count: 1
 - name: South Korea
-  count: 5
+  count: 6
 - name: Spain
   count: 7
 - name: Sweden
@@ -94,6 +94,6 @@
 - name: United Kingdom
   count: 16
 - name: United States
-  count: 87
+  count: 86
 - name: Vietnam
   count: 4

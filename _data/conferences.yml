@@ -3870,23 +3870,6 @@
   date: May 24-27, 2027
   place: Dallas-Fort Worth, Texas, USA
   country: United States
-- name: PODS
-  description: ACM Symposium on Principles of Database Systems
-  year: 2027
-  link: https://2027.sigmod.org/
-  deadlines:
-  - date: '2026-12-10T23:59:59-12:00'
-    comment: Second Submission Cycle
-    abstract: '2026-12-03T23:59:59-12:00'
-  areas:
-  - DB
-  tags:
-  - CORE-ASTAR
-  tba: true
-  dblp: https://dblp.org/db/conf/pods/index.html
-  date: June 13-18, 2027
-  place: Huntington Beach, California, USA
-  country: United States
 - name: AsiaCCS
   description: Asia Conference on Computer and Communications Security
   year: 2027
@@ -4043,6 +4026,7 @@
   - DB
   tags:
   - CORE-B
+  tba: true
   dblp: https://dblp.org/db/conf/esws/index.html
   date: May 23-27, 2027
   place: Limassol, Cyprus
@@ -5598,6 +5582,25 @@
   date: December 14-16, 2027
   place: University of Miami, Coral Gables Campus, Miami, Florida, USA
   country: United States
+- name: PODS
+  description: ACM Symposium on Principles of Database Systems
+  year: 2028
+  link: https://2028.sigmod.org/calls/pods-research/
+  deadlines:
+  - date: '2027-06-02T23:59:59-12:00'
+    comment: First Submission Cycle
+    abstract: '2027-05-26T23:59:59-12:00'
+  - date: '2027-12-08T23:59:59-12:00'
+    comment: Second Submission Cycle
+    abstract: '2027-12-01T23:59:59-12:00'
+  areas:
+  - DB
+  tags:
+  - CORE-ASTAR
+  dblp: https://dblp.org/db/conf/pods/index.html
+  date: June 17-23, 2028
+  place: Seoul, South Korea
+  country: South Korea
 - name: CoNEXT
   description: International Conference on Emerging Networking Experiments and Technologies
   year: 2027
