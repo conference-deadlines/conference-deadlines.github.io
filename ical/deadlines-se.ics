@@ -97,17 +97,6 @@ DESCRIPTION:IEEE International Conference on Software Services Engineering\
 URL:https://services.conferences.computer.org/2026/sse/
 END:VEVENT
 BEGIN:VEVENT
-UID:ase-2026-0-paper@conference-deadlines
-DTSTAMP:20260327T115959Z
-DTSTART:20260327T115959Z
-DTEND:20260327T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ASE 2026 deadline (March 30 updates only)
-DESCRIPTION:International Conference on Automated Software Engineering\nhtt
- ps://conf.researchr.org/home/ase-2026\nLocation: Munich\, Germany
-URL:https://conf.researchr.org/home/ase-2026
-END:VEVENT
-BEGIN:VEVENT
 UID:sosp-2026-0-abstract@conference-deadlines
 DTSTAMP:20260327T115959Z
 DTSTART:20260327T115959Z
@@ -793,6 +782,30 @@ SUMMARY:RE 2027 deadline (Research Papers)
 DESCRIPTION:IEEE International Requirements Engineering Conference\nhttps:/
  /conf.researchr.org/home/RE-2027\nLocation: Milan\, Italy
 URL:https://conf.researchr.org/home/RE-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ase-2027-0-abstract@conference-deadlines
+DTSTAMP:20270305T115959Z
+DTSTART:20270305T115959Z
+DTEND:20270305T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ASE 2027 abstract deadline (Early rejection May 19. Initial notific
+ ation June 10. Major revision due July 8 with final notification July 27.)
+DESCRIPTION:International Conference on Automated Software Engineering\nhtt
+ ps://conf.researchr.org/home/ase-2027\nLocation: El Paso\, Texas\, USA
+URL:https://conf.researchr.org/home/ase-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ase-2027-0-paper@conference-deadlines
+DTSTAMP:20270311T115959Z
+DTSTART:20270311T115959Z
+DTEND:20270311T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ASE 2027 deadline (Early rejection May 19. Initial notification Jun
+ e 10. Major revision due July 8 with final notification July 27.)
+DESCRIPTION:International Conference on Automated Software Engineering\nhtt
+ ps://conf.researchr.org/home/ase-2027\nLocation: El Paso\, Texas\, USA
+URL:https://conf.researchr.org/home/ase-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:models-2027-0-abstract@conference-deadlines

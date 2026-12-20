@@ -34,7 +34,7 @@
 - name: France
   count: 8
 - name: Germany
-  count: 14
+  count: 13
 - name: Greece
   count: 8
 - name: Hungary
@@ -94,6 +94,6 @@
 - name: United Kingdom
   count: 16
 - name: United States
-  count: 86
+  count: 87
 - name: Vietnam
   count: 4
