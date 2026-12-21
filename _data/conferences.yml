@@ -4031,25 +4031,6 @@
   date: May 9-11, 2027
   place: New York City, USA
   country: United States
-- name: SSTD
-  description: International Symposium on Spatial and Temporal Data
-  year: 2027
-  link: https://sstdconf27.github.io/
-  deadlines:
-  - date: '2026-12-19T23:59:59-12:00'
-    comment: Round 1; Regular research papers; extended from November 29 / December 6, 2026; notification January 2027 (TBD)
-    abstract: '2026-12-13T23:59:59-12:00'
-  - date: '2027-04-11T23:59:59-12:00'
-    comment: Round 2; Regular research papers; notification June 2027 (TBD)
-    abstract: '2027-04-04T23:59:59-12:00'
-  areas:
-  - DB
-  tags:
-  - CORE-B
-  dblp: https://dblp.org/db/conf/ssd/index.html
-  date: August 9-11, 2027
-  place: Raleigh, North Carolina, USA
-  country: United States
 - name: GMP
   description: International Conference on Geometric Modeling and Processing
   year: 2027
@@ -5506,6 +5487,22 @@
   date: September 13-17, 2027
   place: Foz do Iguaçu, Brazil
   country: Brazil
+- name: SSTD
+  description: International Symposium on Spatial and Temporal Data
+  year: 2027
+  link: https://sstdconf27.github.io/
+  deadlines:
+  - date: '2027-04-11T23:59:59-12:00'
+    comment: Round 2; Regular research papers; notification June 2027 (TBD)
+    abstract: '2027-04-04T23:59:59-12:00'
+  areas:
+  - DB
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/ssd/index.html
+  date: August 9-11, 2027
+  place: Raleigh, North Carolina, USA
+  country: United States
 - name: CGI
   description: Computer Graphics International
   year: 2027
