@@ -4091,28 +4091,6 @@ DESCRIPTION:IFIP International Information Security Conference\nhttps://ifi
 URL:https://ifipsec.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:intellisys-2027-0-paper@conference-deadlines
-DTSTAMP:20261216T115959Z
-DTSTART:20261216T115959Z
-DTEND:20261216T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IntelliSys 2027 deadline (Round 2)
-DESCRIPTION:Intelligent Systems Conference\nhttps://saiconference.com/Intel
- liSys\nLocation: Amsterdam\, Netherlands
-URL:https://saiconference.com/IntelliSys
-END:VEVENT
-BEGIN:VEVENT
-UID:sai-2027-0-paper@conference-deadlines
-DTSTAMP:20261216T115959Z
-DTSTART:20261216T115959Z
-DTEND:20261216T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SAI 2027 deadline (Round 2)
-DESCRIPTION:Computing Conference (SAI)\nhttps://saiconference.com/Computing
- \nLocation: London\, United Kingdom
-URL:https://saiconference.com/Computing
-END:VEVENT
-BEGIN:VEVENT
 UID:eswc-2027-0-abstract@conference-deadlines
 DTSTAMP:20261211T115959Z
 DTSTART:20261211T115959Z
@@ -4567,6 +4545,17 @@ DESCRIPTION:Computer Vision Conference\nhttps://saiconference.com/CVC\nLoca
 URL:https://saiconference.com/CVC
 END:VEVENT
 BEGIN:VEVENT
+UID:intellisys-2027-0-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:IntelliSys 2027 deadline (Round 2)
+DESCRIPTION:Intelligent Systems Conference\nhttps://saiconference.com/Intel
+ liSys\nLocation: Amsterdam\, Netherlands
+URL:https://saiconference.com/IntelliSys
+END:VEVENT
+BEGIN:VEVENT
 UID:icwsm-2027-0-paper@conference-deadlines
 DTSTAMP:20270116T115959Z
 DTSTART:20270116T115959Z
@@ -4583,10 +4572,32 @@ DTSTAMP:20270116T115959Z
 DTSTART:20270116T115959Z
 DTEND:20270116T122959Z
 TRANSP:TRANSPARENT
+SUMMARY:FTC 2027 deadline (Round 1)
+DESCRIPTION:Future Technologies Conference\nhttps://saiconference.com/FTC\n
+ Location: Nice\, France
+URL:https://saiconference.com/FTC
+END:VEVENT
+BEGIN:VEVENT
+UID:ftc-2027-1-paper@conference-deadlines
+DTSTAMP:20270202T115959Z
+DTSTART:20270202T115959Z
+DTEND:20270202T122959Z
+TRANSP:TRANSPARENT
 SUMMARY:FTC 2027 deadline (Round 2)
 DESCRIPTION:Future Technologies Conference\nhttps://saiconference.com/FTC\n
  Location: Nice\, France
 URL:https://saiconference.com/FTC
+END:VEVENT
+BEGIN:VEVENT
+UID:sai-2027-0-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SAI 2027 deadline (Round 2)
+DESCRIPTION:Computing Conference (SAI)\nhttps://saiconference.com/Computing
+ \nLocation: London\, United Kingdom
+URL:https://saiconference.com/Computing
 END:VEVENT
 BEGIN:VEVENT
 UID:fccm-2027-0-abstract@conference-deadlines
@@ -5434,6 +5445,30 @@ DESCRIPTION:International Conference on Medical Image Computing and Compute
  r Assisted Intervention\nhttps://conferences.miccai.org/2027/en/\nLocation
  : Auckland\, New Zealand
 URL:https://conferences.miccai.org/2027/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:soups-2027-0-abstract@conference-deadlines
+DTSTAMP:20270219T115959Z
+DTSTART:20270219T115959Z
+DTEND:20270219T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SOUPS 2027 abstract deadline (Mandatory paper registration requires
+  title and abstract\, not a PDF.)
+DESCRIPTION:Symposium On Usable Privacy and Security\nhttps://www.usenix.or
+ g/conference/soups2027\nLocation: Denver\, Colorado\, USA
+URL:https://www.usenix.org/conference/soups2027
+END:VEVENT
+BEGIN:VEVENT
+UID:soups-2027-0-paper@conference-deadlines
+DTSTAMP:20270226T115959Z
+DTSTART:20270226T115959Z
+DTEND:20270226T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SOUPS 2027 deadline (Mandatory paper registration requires title an
+ d abstract\, not a PDF.)
+DESCRIPTION:Symposium On Usable Privacy and Security\nhttps://www.usenix.or
+ g/conference/soups2027\nLocation: Denver\, Colorado\, USA
+URL:https://www.usenix.org/conference/soups2027
 END:VEVENT
 BEGIN:VEVENT
 UID:icfp-2027-0-paper@conference-deadlines

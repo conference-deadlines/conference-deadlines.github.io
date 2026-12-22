@@ -652,17 +652,6 @@ DESCRIPTION:International Conference on Automated Planning and Scheduling\n
 URL:https://icaps27.icaps-conference.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:intellisys-2027-0-paper@conference-deadlines
-DTSTAMP:20261216T115959Z
-DTSTART:20261216T115959Z
-DTEND:20261216T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:IntelliSys 2027 deadline (Round 2)
-DESCRIPTION:Intelligent Systems Conference\nhttps://saiconference.com/Intel
- liSys\nLocation: Amsterdam\, Netherlands
-URL:https://saiconference.com/IntelliSys
-END:VEVENT
-BEGIN:VEVENT
 UID:coling-2027-0-paper@conference-deadlines
 DTSTAMP:20261224T115959Z
 DTSTART:20261224T115959Z
@@ -732,6 +721,17 @@ SUMMARY:CVC 2027 deadline (Late Breaking Round)
 DESCRIPTION:Computer Vision Conference\nhttps://saiconference.com/CVC\nLoca
  tion: Amsterdam\, Netherlands
 URL:https://saiconference.com/CVC
+END:VEVENT
+BEGIN:VEVENT
+UID:intellisys-2027-0-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:IntelliSys 2027 deadline (Round 2)
+DESCRIPTION:Intelligent Systems Conference\nhttps://saiconference.com/Intel
+ liSys\nLocation: Amsterdam\, Netherlands
+URL:https://saiconference.com/IntelliSys
 END:VEVENT
 BEGIN:VEVENT
 UID:icml-2027-0-abstract@conference-deadlines

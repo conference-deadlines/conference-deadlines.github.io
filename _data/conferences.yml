@@ -3966,38 +3966,6 @@
   date: June 14-16, 2027
   place: Linköping University, Linköping, Sweden
   country: Sweden
-- name: IntelliSys
-  description: Intelligent Systems Conference
-  year: 2027
-  link: https://saiconference.com/IntelliSys
-  deadlines:
-  - date: '2026-12-15T23:59:59-12:00'
-    comment: Round 2
-  areas:
-  - AI
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/intellisys/index.html
-  date: September 2-3, 2027
-  place: Amsterdam, Netherlands
-  country: Netherlands
-- name: SAI
-  description: Computing Conference (SAI)
-  year: 2027
-  link: https://saiconference.com/Computing
-  deadlines:
-  - date: '2026-12-15T23:59:59-12:00'
-    comment: Round 2
-  areas:
-  - MX
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/sai/index.html
-  date: July 8-9, 2027
-  place: London, United Kingdom
-  country: United Kingdom
 - name: ESWC
   description: European Semantic Web Conference
   year: 2027
@@ -4042,6 +4010,7 @@
   - CG
   tags:
   - CORE-C
+  tba: true
   dblp: https://dblp.org/db/conf/gmp/index.html
   date: June 21-25, 2027
   place: Singapore
@@ -4341,6 +4310,21 @@
   date: April 15-16, 2027
   place: Amsterdam, Netherlands
   country: Netherlands
+- name: IntelliSys
+  description: Intelligent Systems Conference
+  year: 2027
+  link: https://saiconference.com/IntelliSys
+  deadlines:
+  - date: '2027-01-15T23:59:59-12:00'
+    comment: Round 2
+  areas:
+  - AI
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/intellisys/index.html
+  date: September 2-3, 2027
+  place: Amsterdam, Netherlands
+  country: Netherlands
 - name: ICWSM
   description: The International AAAI Conference on Web and Social Media
   year: 2027
@@ -4362,6 +4346,8 @@
   link: https://saiconference.com/FTC
   deadlines:
   - date: '2027-01-15T23:59:59-12:00'
+    comment: Round 1
+  - date: '2027-02-01T23:59:59-12:00'
     comment: Round 2
   areas:
   - MX
@@ -4371,6 +4357,21 @@
   date: October 14-15, 2027
   place: Nice, France
   country: France
+- name: SAI
+  description: Computing Conference (SAI)
+  year: 2027
+  link: https://saiconference.com/Computing
+  deadlines:
+  - date: '2027-01-15T23:59:59-12:00'
+    comment: Round 2
+  areas:
+  - MX
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/sai/index.html
+  date: July 8-9, 2027
+  place: London, United Kingdom
+  country: United Kingdom
 - name: FCCM
   description: IEEE Symposium on Field-Programmable Custom Computing Machines
   year: 2027
@@ -5062,6 +5063,22 @@
   date: September 28-30, 2027
   place: Auckland, New Zealand
   country: New Zealand
+- name: SOUPS
+  description: Symposium On Usable Privacy and Security
+  year: 2027
+  link: https://www.usenix.org/conference/soups2027
+  deadlines:
+  - date: '2027-02-25T23:59:59-12:00'
+    comment: Mandatory paper registration requires title and abstract, not a PDF.
+    abstract: '2027-02-18T23:59:59-12:00'
+  areas:
+  - SC
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/soups/index.html
+  date: August 8-10, 2027
+  place: Denver, Colorado, USA
+  country: United States
 - name: ICFP
   description: International Conference on Function Programming
   year: 2027

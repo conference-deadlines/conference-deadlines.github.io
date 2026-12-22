@@ -653,6 +653,30 @@ DESCRIPTION:ACM Symposium on Access Control Models and Technologies\nhttps:
 URL:https://www.sacmat.org/2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:soups-2027-0-abstract@conference-deadlines
+DTSTAMP:20270219T115959Z
+DTSTART:20270219T115959Z
+DTEND:20270219T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SOUPS 2027 abstract deadline (Mandatory paper registration requires
+  title and abstract\, not a PDF.)
+DESCRIPTION:Symposium On Usable Privacy and Security\nhttps://www.usenix.or
+ g/conference/soups2027\nLocation: Denver\, Colorado\, USA
+URL:https://www.usenix.org/conference/soups2027
+END:VEVENT
+BEGIN:VEVENT
+UID:soups-2027-0-paper@conference-deadlines
+DTSTAMP:20270226T115959Z
+DTSTART:20270226T115959Z
+DTEND:20270226T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SOUPS 2027 deadline (Mandatory paper registration requires title an
+ d abstract\, not a PDF.)
+DESCRIPTION:Symposium On Usable Privacy and Security\nhttps://www.usenix.or
+ g/conference/soups2027\nLocation: Denver\, Colorado\, USA
+URL:https://www.usenix.org/conference/soups2027
+END:VEVENT
+BEGIN:VEVENT
 UID:pets-2027-0-paper@conference-deadlines
 DTSTAMP:20270301T115959Z
 DTSTART:20270301T115959Z

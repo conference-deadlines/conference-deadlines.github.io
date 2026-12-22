@@ -271,17 +271,6 @@ DESCRIPTION:International Conference on Research inComputational Molecular
 URL:https://recomb.org/recomb2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:sai-2027-0-paper@conference-deadlines
-DTSTAMP:20261216T115959Z
-DTSTART:20261216T115959Z
-DTEND:20261216T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SAI 2027 deadline (Round 2)
-DESCRIPTION:Computing Conference (SAI)\nhttps://saiconference.com/Computing
- \nLocation: London\, United Kingdom
-URL:https://saiconference.com/Computing
-END:VEVENT
-BEGIN:VEVENT
 UID:bis-2027-0-paper@conference-deadlines
 DTSTAMP:20270111T115959Z
 DTSTART:20270111T115959Z
@@ -311,10 +300,32 @@ DTSTAMP:20270116T115959Z
 DTSTART:20270116T115959Z
 DTEND:20270116T122959Z
 TRANSP:TRANSPARENT
+SUMMARY:FTC 2027 deadline (Round 1)
+DESCRIPTION:Future Technologies Conference\nhttps://saiconference.com/FTC\n
+ Location: Nice\, France
+URL:https://saiconference.com/FTC
+END:VEVENT
+BEGIN:VEVENT
+UID:ftc-2027-1-paper@conference-deadlines
+DTSTAMP:20270202T115959Z
+DTSTART:20270202T115959Z
+DTEND:20270202T122959Z
+TRANSP:TRANSPARENT
 SUMMARY:FTC 2027 deadline (Round 2)
 DESCRIPTION:Future Technologies Conference\nhttps://saiconference.com/FTC\n
  Location: Nice\, France
 URL:https://saiconference.com/FTC
+END:VEVENT
+BEGIN:VEVENT
+UID:sai-2027-0-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SAI 2027 deadline (Round 2)
+DESCRIPTION:Computing Conference (SAI)\nhttps://saiconference.com/Computing
+ \nLocation: London\, United Kingdom
+URL:https://saiconference.com/Computing
 END:VEVENT
 BEGIN:VEVENT
 UID:chase-2027-0-paper@conference-deadlines
