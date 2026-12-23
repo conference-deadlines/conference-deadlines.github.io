@@ -5721,6 +5721,28 @@ DESCRIPTION:International Conference on Automated Software Engineering\nhtt
 URL:https://conf.researchr.org/home/ase-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:iccv-2027-0-abstract@conference-deadlines
+DTSTAMP:20270305T115959Z
+DTSTART:20270305T115959Z
+DTEND:20270305T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ICCV 2027 abstract deadline
+DESCRIPTION:IEEE International Conference on Computer Vision\nhttps://iccv.
+ thecvf.com/Conferences/2027\nLocation: Hong Kong\, China
+URL:https://iccv.thecvf.com/Conferences/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:iccv-2027-0-paper@conference-deadlines
+DTSTAMP:20270312T115959Z
+DTSTART:20270312T115959Z
+DTEND:20270312T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ICCV 2027 deadline
+DESCRIPTION:IEEE International Conference on Computer Vision\nhttps://iccv.
+ thecvf.com/Conferences/2027\nLocation: Hong Kong\, China
+URL:https://iccv.thecvf.com/Conferences/2027
+END:VEVENT
+BEGIN:VEVENT
 UID:ecml-pkdd-2027-0-abstract@conference-deadlines
 DTSTAMP:20270306T115959Z
 DTSTART:20270306T115959Z

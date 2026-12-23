@@ -4027,6 +4027,7 @@
   - DS
   tags:
   - CORE-B
+  tba: true
   dblp: https://dblp.org/db/conf/ets/index.html
   date: May 24-27, 2027
   place: London, UK
@@ -4041,6 +4042,7 @@
   - NW
   tags:
   - CORE-B
+  tba: true
   dblp: https://dblp.org/db/conf/secon/index.html
   date: May 5-7, 2027
   place: Lisbon, Portugal
@@ -5293,6 +5295,21 @@
   date: October 24-28, 2027
   place: El Paso, Texas, USA
   country: United States
+- name: ICCV
+  description: IEEE International Conference on Computer Vision
+  year: 2027
+  link: https://iccv.thecvf.com/Conferences/2027
+  deadlines:
+  - date: '2027-03-11T23:59:59-12:00'
+    abstract: '2027-03-04T23:59:59-12:00'
+  areas:
+  - AI
+  tags:
+  - CORE-ASTAR
+  dblp: https://dblp.org/db/conf/iccv/index.html
+  date: October 5-7, 2027
+  place: Hong Kong, China
+  country: China
 - name: ECML-PKDD
   description: European Conference on Machine Learning and 25th Principles and Practice of Knowledge Discovery in Databases
   year: 2027
