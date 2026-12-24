@@ -4221,17 +4221,6 @@ DESCRIPTION:The Annual Conference of the North American Chapter of the Asso
 URL:https://2027.naacl.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:icme-2027-0-paper@conference-deadlines
-DTSTAMP:20261231T115959Z
-DTSTART:20261231T115959Z
-DTEND:20261231T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ICME 2027 deadline
-DESCRIPTION:The IEEE International Conference on Multimedia & Expo\nhttps:/
- /2027.ieeeicme.org/\nLocation: Xiamen\, China
-URL:https://2027.ieeeicme.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:vldb-2027-0-abstract@conference-deadlines
 DTSTAMP:20261226T010000Z
 DTSTART:20261226T010000Z
@@ -4340,6 +4329,17 @@ SUMMARY:ISIT 2027 deadline
 DESCRIPTION:IEEE International Symposium on Information Theory\nhttps://202
  7.ieee-isit.org/\nLocation: Sorrento\, Italy
 URL:https://2027.ieee-isit.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:icme-2027-0-paper@conference-deadlines
+DTSTAMP:20270111T115959Z
+DTSTART:20270111T115959Z
+DTEND:20270111T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ICME 2027 deadline
+DESCRIPTION:The IEEE International Conference on Multimedia & Expo\nhttps:/
+ /2027.ieeeicme.org/\nLocation: Xiamen\, China
+URL:https://2027.ieeeicme.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:bis-2027-0-paper@conference-deadlines

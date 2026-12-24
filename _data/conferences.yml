@@ -4058,6 +4058,7 @@
   - AI
   tags:
   - CORE-B
+  tba: true
   dblp: https://dblp.org/db/conf/coling/index.html
   date: May 9-14 (in-person) and 6-7 (virtual), 2027
   place: Macau SAR, China / Online
@@ -4073,24 +4074,11 @@
   - AI
   tags:
   - CORE-A
+  tba: true
   dblp: https://dblp.org/db/conf/naacl/index.html
   date: June 1-5, 2027
   place: San Francisco, California, USA
   country: United States
-- name: ICME
-  description: The IEEE International Conference on Multimedia & Expo
-  year: 2027
-  link: https://2027.ieeeicme.org/
-  deadlines:
-  - date: '2026-12-30T23:59:59-12:00'
-  areas:
-  - CG
-  tags:
-  - CORE-A
-  dblp: https://dblp.org/db/conf/icme/index.html
-  date: July 13-17, 2027
-  place: Xiamen, China
-  country: China
 - name: VLDB
   description: International Conference on Very Large Data Bases
   year: 2027
@@ -4156,6 +4144,20 @@
   date: June 27 - July 2, 2027
   place: Sorrento, Italy
   country: Italy
+- name: ICME
+  description: The IEEE International Conference on Multimedia & Expo
+  year: 2027
+  link: https://2027.ieeeicme.org/
+  deadlines:
+  - date: '2027-01-10T23:59:59-12:00'
+  areas:
+  - CG
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/icme/index.html
+  date: July 13-17, 2027
+  place: Xiamen, China
+  country: China
 - name: BIS
   description: International Conference on Business Information Systems
   year: 2027
