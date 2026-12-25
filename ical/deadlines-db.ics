@@ -63,63 +63,6 @@ DESCRIPTION:Web Information Systems and Applications\nhttps://conf.ccf.org.
 URL:https://conf.ccf.org.cn/WISA2026
 END:VEVENT
 BEGIN:VEVENT
-UID:er-2026-0-abstract@conference-deadlines
-DTSTAMP:20260513T115959Z
-DTSTART:20260513T115959Z
-DTEND:20260513T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ER 2026 abstract deadline (Main conference full and short papers\; 
- extended deadlines\; abstract mandatory)
-DESCRIPTION:International Conference on Conceptual Modeling\nhttps://www.er
- 2026.org/\nLocation: St. John's\, NL\, Canada
-URL:https://www.er2026.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:er-2026-0-paper@conference-deadlines
-DTSTAMP:20260520T115959Z
-DTSTART:20260520T115959Z
-DTEND:20260520T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ER 2026 deadline (Main conference full and short papers\; extended 
- deadlines\; abstract mandatory)
-DESCRIPTION:International Conference on Conceptual Modeling\nhttps://www.er
- 2026.org/\nLocation: St. John's\, NL\, Canada
-URL:https://www.er2026.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:cikm-2026-0-abstract@conference-deadlines
-DTSTAMP:20260517T115959Z
-DTSTART:20260517T115959Z
-DTEND:20260517T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CIKM 2026 abstract deadline
-DESCRIPTION:ACM International Conference on Information and Knowledge Manag
- ement\nhttps://cikm2026.diag.uniroma1.it/\nLocation: Rome\, Italy
-URL:https://cikm2026.diag.uniroma1.it/
-END:VEVENT
-BEGIN:VEVENT
-UID:cikm-2026-0-paper@conference-deadlines
-DTSTAMP:20260524T115959Z
-DTSTART:20260524T115959Z
-DTEND:20260524T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CIKM 2026 deadline
-DESCRIPTION:ACM International Conference on Information and Knowledge Manag
- ement\nhttps://cikm2026.diag.uniroma1.it/\nLocation: Rome\, Italy
-URL:https://cikm2026.diag.uniroma1.it/
-END:VEVENT
-BEGIN:VEVENT
-UID:wise-2026-0-paper@conference-deadlines
-DTSTAMP:20260701T115959Z
-DTSTART:20260701T115959Z
-DTEND:20260701T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:WISE 2026 deadline (Extended submission deadline)
-DESCRIPTION:International Conference on Web Information Systems Engineering
- \nhttps://conferences.sigappfr.org/wise2026/\nLocation: Venice\, Italy
-URL:https://conferences.sigappfr.org/wise2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:adma-2026-0-paper@conference-deadlines
 DTSTAMP:20260718T115959Z
 DTSTART:20260718T115959Z
@@ -604,6 +547,17 @@ SUMMARY:SSTD 2027 deadline (Round 2\; Regular research papers\; notificatio
 DESCRIPTION:International Symposium on Spatial and Temporal Data\nhttps://s
  stdconf27.github.io/\nLocation: Raleigh\, North Carolina\, USA
 URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:clef-2027-0-paper@conference-deadlines
+DTSTAMP:20270519T115959Z
+DTSTART:20270519T115959Z
+DTEND:20270519T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CLEF 2027 deadline
+DESCRIPTION:Conference and Labs of the Evaluation Forum\nhttps://clef2027.c
+ lef-initiative.eu/\nLocation: Bucharest\, Romania
+URL:https://clef2027.clef-initiative.eu/
 END:VEVENT
 BEGIN:VEVENT
 UID:pods-2028-0-abstract@conference-deadlines

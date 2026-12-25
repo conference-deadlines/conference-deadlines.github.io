@@ -1193,30 +1193,6 @@ DESCRIPTION:Theory of Cryptography Conference\nhttps://tcc.iacr.org/2026/\n
 URL:https://tcc.iacr.org/2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:er-2026-0-abstract@conference-deadlines
-DTSTAMP:20260513T115959Z
-DTSTART:20260513T115959Z
-DTEND:20260513T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ER 2026 abstract deadline (Main conference full and short papers\; 
- extended deadlines\; abstract mandatory)
-DESCRIPTION:International Conference on Conceptual Modeling\nhttps://www.er
- 2026.org/\nLocation: St. John's\, NL\, Canada
-URL:https://www.er2026.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:er-2026-0-paper@conference-deadlines
-DTSTAMP:20260520T115959Z
-DTSTART:20260520T115959Z
-DTEND:20260520T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ER 2026 deadline (Main conference full and short papers\; extended 
- deadlines\; abstract mandatory)
-DESCRIPTION:International Conference on Conceptual Modeling\nhttps://www.er
- 2026.org/\nLocation: St. John's\, NL\, Canada
-URL:https://www.er2026.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:apsys-2026-0-abstract@conference-deadlines
 DTSTAMP:20260514T115959Z
 DTSTART:20260514T115959Z
@@ -1363,28 +1339,6 @@ SUMMARY:RuleML+RR 2026 deadline
 DESCRIPTION:International Joint Conference on Rules and Reasoning\nhttps://
  2026.declarativeai.net/ruleml-rr\nLocation: Vilnius\, Lithuania
 URL:https://2026.declarativeai.net/ruleml-rr
-END:VEVENT
-BEGIN:VEVENT
-UID:cikm-2026-0-abstract@conference-deadlines
-DTSTAMP:20260517T115959Z
-DTSTART:20260517T115959Z
-DTEND:20260517T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CIKM 2026 abstract deadline
-DESCRIPTION:ACM International Conference on Information and Knowledge Manag
- ement\nhttps://cikm2026.diag.uniroma1.it/\nLocation: Rome\, Italy
-URL:https://cikm2026.diag.uniroma1.it/
-END:VEVENT
-BEGIN:VEVENT
-UID:cikm-2026-0-paper@conference-deadlines
-DTSTAMP:20260524T115959Z
-DTSTART:20260524T115959Z
-DTEND:20260524T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CIKM 2026 deadline
-DESCRIPTION:ACM International Conference on Information and Knowledge Manag
- ement\nhttps://cikm2026.diag.uniroma1.it/\nLocation: Rome\, Italy
-URL:https://cikm2026.diag.uniroma1.it/
 END:VEVENT
 BEGIN:VEVENT
 UID:systor-2026-0-paper@conference-deadlines
@@ -1801,17 +1755,6 @@ SUMMARY:ICSE 2027 deadline (Single Submission Cycle Deadline)
 DESCRIPTION:International Conference on Software Engineering\nhttps://conf.
  researchr.org/home/icse-2027\nLocation: Dublin\, Ireland
 URL:https://conf.researchr.org/home/icse-2027
-END:VEVENT
-BEGIN:VEVENT
-UID:wise-2026-0-paper@conference-deadlines
-DTSTAMP:20260701T115959Z
-DTSTART:20260701T115959Z
-DTEND:20260701T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:WISE 2026 deadline (Extended submission deadline)
-DESCRIPTION:International Conference on Web Information Systems Engineering
- \nhttps://conferences.sigappfr.org/wise2026/\nLocation: Venice\, Italy
-URL:https://conferences.sigappfr.org/wise2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:slt-2026-0-abstract@conference-deadlines
@@ -6117,6 +6060,17 @@ DESCRIPTION:International Conference on Machine Learning and Applications\n
  https://www.icmla-conference.org/icmla27/\nLocation: University of Miami\,
   Coral Gables Campus\, Miami\, Florida\, USA
 URL:https://www.icmla-conference.org/icmla27/
+END:VEVENT
+BEGIN:VEVENT
+UID:clef-2027-0-paper@conference-deadlines
+DTSTAMP:20270519T115959Z
+DTSTART:20270519T115959Z
+DTEND:20270519T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CLEF 2027 deadline
+DESCRIPTION:Conference and Labs of the Evaluation Forum\nhttps://clef2027.c
+ lef-initiative.eu/\nLocation: Bucharest\, Romania
+URL:https://clef2027.clef-initiative.eu/
 END:VEVENT
 BEGIN:VEVENT
 UID:pods-2028-0-abstract@conference-deadlines

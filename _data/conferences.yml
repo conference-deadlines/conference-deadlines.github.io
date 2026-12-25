@@ -1110,23 +1110,6 @@
   date: November 10-13, 2026
   place: New York City, USA
   country: United States
-- name: ER
-  description: International Conference on Conceptual Modeling
-  year: 2026
-  link: https://www.er2026.org/
-  deadlines:
-  - date: '2026-05-19T23:59:59-12:00'
-    comment: Main conference full and short papers; extended deadlines; abstract mandatory
-    abstract: '2026-05-12T23:59:59-12:00'
-  areas:
-  - DB
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/er/index.html
-  date: October 6-8, 2026
-  place: St. John's, NL, Canada
-  country: Canada
 - name: APSys
   description: ACM SIGOPS Asia-Pacific Workshop on Systems
   year: 2026
@@ -1238,22 +1221,6 @@
   date: August 24-26, 2026
   place: Vilnius, Lithuania
   country: Lithuania
-- name: CIKM
-  description: ACM International Conference on Information and Knowledge Management
-  year: 2026
-  link: https://cikm2026.diag.uniroma1.it/
-  deadlines:
-  - date: '2026-05-23T23:59:59-12:00'
-    abstract: '2026-05-16T23:59:59-12:00'
-  areas:
-  - DB
-  tags:
-  - CORE-A
-  tba: true
-  dblp: https://dblp.org/db/conf/cikm/index.html
-  date: November 9-11, 2026
-  place: Rome, Italy
-  country: Italy
 - name: SYSTOR
   description: The ACM International Systems and Storage Conference
   year: 2026
@@ -1687,22 +1654,6 @@
   date: April 25-May 01, 2027
   place: Dublin, Ireland
   country: Ireland
-- name: WISE
-  description: International Conference on Web Information Systems Engineering
-  year: 2026
-  link: https://conferences.sigappfr.org/wise2026/
-  deadlines:
-  - date: '2026-06-30T23:59:59-12:00'
-    comment: Extended submission deadline
-  areas:
-  - DB
-  tags:
-  - CORE-B
-  tba: true
-  dblp: https://dblp.org/db/conf/wise/index.html
-  date: November 1-5, 2026
-  place: Venice, Italy
-  country: Italy
 - name: SLT
   description: IEEE Spoken Language Technology (SLT) Workshop
   year: 2026
@@ -2709,7 +2660,7 @@
   - CORE-A
   tba: true
   dblp: https://dblp.org/db/conf/eurosys/index.html
-  date: April 19-23, 2027
+  date: April 19-22, 2027
   place: Rabat, Morocco
   country: Morocco
 - name: FC
@@ -3880,7 +3831,7 @@
   areas:
   - AI
   tags:
-  - CORE-ASTAR
+  - CORE-A
   tba: true
   dblp: https://dblp.org/db/conf/ifaamas/index.html
   date: May 3-7, 2027
@@ -5616,6 +5567,20 @@
   date: December 14-16, 2027
   place: University of Miami, Coral Gables Campus, Miami, Florida, USA
   country: United States
+- name: CLEF
+  description: Conference and Labs of the Evaluation Forum
+  year: 2027
+  link: https://clef2027.clef-initiative.eu/
+  deadlines:
+  - date: '2027-05-18T23:59:59-12:00'
+  areas:
+  - DB
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/clef/index.html
+  date: September 7-10, 2027
+  place: Bucharest, Romania
+  country: Romania
 - name: PODS
   description: ACM Symposium on Principles of Database Systems
   year: 2028

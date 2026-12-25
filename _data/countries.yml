@@ -14,7 +14,7 @@
 - name: Cambodia
   count: 1
 - name: Canada
-  count: 15
+  count: 14
 - name: Chile
   count: 1
 - name: China
@@ -48,7 +48,7 @@
 - name: Ireland
   count: 6
 - name: Italy
-  count: 21
+  count: 19
 - name: Japan
   count: 13
 - name: Lithuania
@@ -73,6 +73,8 @@
   count: 4
 - name: Portugal
   count: 6
+- name: Romania
+  count: 1
 - name: Singapore
   count: 14
 - name: Slovakia
