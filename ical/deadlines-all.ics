@@ -71,17 +71,6 @@ DESCRIPTION:Detection of Intrusions and Malware & Vulnerability Assessment\
 URL:https://www.dimva.org/dimva2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:conll-2026-0-paper@conference-deadlines
-DTSTAMP:20260220T115959Z
-DTSTART:20260220T115959Z
-DTEND:20260220T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNLL 2026 deadline
-DESCRIPTION:Conference on Computational Natural Language Learning\nhttps://
- www.conll.org/\nLocation: San Diego\, California\, United States
-URL:https://www.conll.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:forte-2026-0-abstract@conference-deadlines
 DTSTAMP:20260214T115959Z
 DTSTART:20260214T115959Z
@@ -1429,28 +1418,6 @@ DESCRIPTION:The Conference on Robot Learning\nhttps://www.corl.org/\nLocati
 URL:https://www.corl.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:bmvc-2026-0-abstract@conference-deadlines
-DTSTAMP:20260523T115959Z
-DTSTART:20260523T115959Z
-DTEND:20260523T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:BMVC 2026 abstract deadline
-DESCRIPTION:British Machine Vision Conference\nhttps://bmvc2026.bmva.org/\n
- Location: Lancaster\, UK
-URL:https://bmvc2026.bmva.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:bmvc-2026-0-paper@conference-deadlines
-DTSTAMP:20260530T115959Z
-DTSTART:20260530T115959Z
-DTEND:20260530T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:BMVC 2026 deadline
-DESCRIPTION:British Machine Vision Conference\nhttps://bmvc2026.bmva.org/\n
- Location: Lancaster\, UK
-URL:https://bmvc2026.bmva.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:uic-2026-0-paper@conference-deadlines
 DTSTAMP:20260531T215959Z
 DTSTART:20260531T215959Z
@@ -2101,28 +2068,6 @@ DESCRIPTION:International Conference on Algorithms and Architectures for Pa
 URL:https://hpcn.exeter.ac.uk/ica3pp2026/
 END:VEVENT
 BEGIN:VEVENT
-UID:sigkdd-2027-0-abstract@conference-deadlines
-DTSTAMP:20260720T115959Z
-DTSTART:20260720T115959Z
-DTEND:20260720T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SIGKDD 2027 abstract deadline (1st round of 2 total rounds)
-DESCRIPTION:ACM Knowledge Discovery and Data Mining\nhttps://kdd2027.kdd.or
- g/\nLocation: San Jose\, California\, USA
-URL:https://kdd2027.kdd.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:sigkdd-2027-0-paper@conference-deadlines
-DTSTAMP:20260727T115959Z
-DTSTART:20260727T115959Z
-DTEND:20260727T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SIGKDD 2027 deadline (1st round of 2 total rounds)
-DESCRIPTION:ACM Knowledge Discovery and Data Mining\nhttps://kdd2027.kdd.or
- g/\nLocation: San Jose\, California\, USA
-URL:https://kdd2027.kdd.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:aaai-2027-0-abstract@conference-deadlines
 DTSTAMP:20260722T115959Z
 DTSTART:20260722T115959Z
@@ -2224,18 +2169,6 @@ SUMMARY:INFOCOM 2027 deadline
 DESCRIPTION:IEEE International Conference on Computer Communications\nhttps
  ://infocom2027.ieee-infocom.org/\nLocation: Honolulu\, HI\, USA
 URL:https://infocom2027.ieee-infocom.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:emnlp-2026-0-paper@conference-deadlines
-DTSTAMP:20260803T115959Z
-DTSTART:20260803T115959Z
-DTEND:20260803T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:EMNLP 2026 deadline (Commitment deadline for papers with ARR review
- s and meta-reviews)
-DESCRIPTION:The annual Conference on Empirical Methods in Natural Language 
- Processing\nhttps://2026.emnlp.org/\nLocation: Budapest\, Hungary (Hybrid)
-URL:https://2026.emnlp.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ppopp-2027-0-paper@conference-deadlines
@@ -4855,6 +4788,28 @@ DESCRIPTION:IEEE International Conference on Mobile Data Management\nhttps:
 URL:https://mdm2027.github.io/index.html
 END:VEVENT
 BEGIN:VEVENT
+UID:sigkdd-2027-0-abstract@conference-deadlines
+DTSTAMP:20270119T115959Z
+DTSTART:20270119T115959Z
+DTEND:20270119T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGKDD 2027 abstract deadline (2nd round of 2 total rounds)
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nhttps://kdd2027.kdd.or
+ g/\nLocation: San Jose\, California\, USA
+URL:https://kdd2027.kdd.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigkdd-2027-0-paper@conference-deadlines
+DTSTAMP:20270126T115959Z
+DTSTART:20270126T115959Z
+DTEND:20270126T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGKDD 2027 deadline (2nd round of 2 total rounds)
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nhttps://kdd2027.kdd.or
+ g/\nLocation: San Jose\, California\, USA
+URL:https://kdd2027.kdd.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:gecco-2027-0-abstract@conference-deadlines
 DTSTAMP:20270119T115959Z
 DTSTART:20270119T115959Z
@@ -5710,6 +5665,28 @@ DESCRIPTION:European Conference on Machine Learning and 25th Principles and
 URL:https://ecmlpkdd.org/2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:ismar-2027-0-abstract@conference-deadlines
+DTSTAMP:20270309T115959Z
+DTSTART:20270309T115959Z
+DTEND:20270309T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ISMAR 2027 abstract deadline (Tentative deadlines)
+DESCRIPTION:International Symposium on Mixed and Augmented Reality\nhttps:/
+ /www.ieeeismar.net/2027/\nLocation: Kobe\, Japan
+URL:https://www.ieeeismar.net/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ismar-2027-0-paper@conference-deadlines
+DTSTAMP:20270316T115959Z
+DTSTART:20270316T115959Z
+DTEND:20270316T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ISMAR 2027 deadline (Tentative deadlines)
+DESCRIPTION:International Symposium on Mixed and Augmented Reality\nhttps:/
+ /www.ieeeismar.net/2027/\nLocation: Kobe\, Japan
+URL:https://www.ieeeismar.net/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:icic-2027-0-paper@conference-deadlines
 DTSTAMP:20270316T115959Z
 DTSTART:20270316T115959Z
@@ -5753,6 +5730,17 @@ SUMMARY:ICANN 2027 deadline
 DESCRIPTION:International Conference on Artificial Neural Networks\nhttps:/
  /e-nns.org/icann2027/\nLocation: Linköping\, Sweden
 URL:https://e-nns.org/icann2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:conll-2027-0-paper@conference-deadlines
+DTSTAMP:20270319T115959Z
+DTSTART:20270319T115959Z
+DTEND:20270319T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CoNLL 2027 deadline
+DESCRIPTION:Conference on Computational Natural Language Learning\nhttps://
+ conll.org/\nLocation: Kyoto\, Japan
+URL:https://conll.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:models-2027-0-abstract@conference-deadlines
@@ -5847,6 +5835,18 @@ DESCRIPTION:International Conference for High Performance Computing\, Netwo
  rking\, Storage\, and Analysis\nhttps://sc27.supercomputing.org/\nLocation
  : Denver\, Colorado\, USA
 URL:https://sc27.supercomputing.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:emnlp-2027-0-paper@conference-deadlines
+DTSTAMP:20270406T115959Z
+DTSTART:20270406T115959Z
+DTEND:20270406T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:EMNLP 2027 deadline (ARR Submission)
+DESCRIPTION:The annual Conference on Empirical Methods in Natural Language 
+ Processing\nhttps://2027.emnlp.org/\nLocation: Barceló Maya Riviera\, Mex
+ ico
+URL:https://2027.emnlp.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:imc-2027-0-abstract@conference-deadlines

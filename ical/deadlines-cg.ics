@@ -430,6 +430,28 @@ DESCRIPTION:Shape Modeling International\nhttps://smiconf.github.io/2027/\n
 URL:https://smiconf.github.io/2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:ismar-2027-0-abstract@conference-deadlines
+DTSTAMP:20270309T115959Z
+DTSTART:20270309T115959Z
+DTEND:20270309T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ISMAR 2027 abstract deadline (Tentative deadlines)
+DESCRIPTION:International Symposium on Mixed and Augmented Reality\nhttps:/
+ /www.ieeeismar.net/2027/\nLocation: Kobe\, Japan
+URL:https://www.ieeeismar.net/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ismar-2027-0-paper@conference-deadlines
+DTSTAMP:20270316T115959Z
+DTSTART:20270316T115959Z
+DTEND:20270316T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ISMAR 2027 deadline (Tentative deadlines)
+DESCRIPTION:International Symposium on Mixed and Augmented Reality\nhttps:/
+ /www.ieeeismar.net/2027/\nLocation: Kobe\, Japan
+URL:https://www.ieeeismar.net/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:icip-2027-0-paper@conference-deadlines
 DTSTAMP:20270401T115959Z
 DTSTART:20270401T115959Z

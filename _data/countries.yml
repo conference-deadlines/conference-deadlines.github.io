@@ -38,7 +38,7 @@
 - name: Greece
   count: 8
 - name: Hungary
-  count: 2
+  count: 1
 - name: Iceland
   count: 1
 - name: India
@@ -50,7 +50,7 @@
 - name: Italy
   count: 19
 - name: Japan
-  count: 13
+  count: 15
 - name: Lithuania
   count: 2
 - name: Luxembourg
@@ -60,7 +60,7 @@
 - name: Malaysia
   count: 2
 - name: Mexico
-  count: 4
+  count: 5
 - name: Morocco
   count: 3
 - name: Netherlands
@@ -94,8 +94,8 @@
 - name: Thailand
   count: 2
 - name: United Kingdom
-  count: 16
+  count: 15
 - name: United States
-  count: 88
+  count: 87
 - name: Vietnam
   count: 4

@@ -5,17 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Conference Deadlines - Artificial Intelligence
 BEGIN:VEVENT
-UID:conll-2026-0-paper@conference-deadlines
-DTSTAMP:20260220T115959Z
-DTSTART:20260220T115959Z
-DTEND:20260220T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CoNLL 2026 deadline
-DESCRIPTION:Conference on Computational Natural Language Learning\nhttps://
- www.conll.org/\nLocation: San Diego\, California\, United States
-URL:https://www.conll.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:ksem-2026-0-paper@conference-deadlines
 DTSTAMP:20260301T115959Z
 DTSTART:20260301T115959Z
@@ -184,28 +173,6 @@ DESCRIPTION:The Conference on Robot Learning\nhttps://www.corl.org/\nLocati
 URL:https://www.corl.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:bmvc-2026-0-abstract@conference-deadlines
-DTSTAMP:20260523T115959Z
-DTSTART:20260523T115959Z
-DTEND:20260523T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:BMVC 2026 abstract deadline
-DESCRIPTION:British Machine Vision Conference\nhttps://bmvc2026.bmva.org/\n
- Location: Lancaster\, UK
-URL:https://bmvc2026.bmva.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:bmvc-2026-0-paper@conference-deadlines
-DTSTAMP:20260530T115959Z
-DTSTART:20260530T115959Z
-DTEND:20260530T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:BMVC 2026 deadline
-DESCRIPTION:British Machine Vision Conference\nhttps://bmvc2026.bmva.org/\n
- Location: Lancaster\, UK
-URL:https://bmvc2026.bmva.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:iconip-2026-0-paper@conference-deadlines
 DTSTAMP:20260601T115959Z
 DTSTART:20260601T115959Z
@@ -326,18 +293,6 @@ SUMMARY:AAAI 2027 deadline
 DESCRIPTION:AAAI Conference on Artificial Intelligence\nhttps://aaai.org/co
  nference/aaai/aaai-27/\nLocation: Montréal\, Québec\, Canada
 URL:https://aaai.org/conference/aaai/aaai-27/
-END:VEVENT
-BEGIN:VEVENT
-UID:emnlp-2026-0-paper@conference-deadlines
-DTSTAMP:20260803T115959Z
-DTSTART:20260803T115959Z
-DTEND:20260803T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:EMNLP 2026 deadline (Commitment deadline for papers with ARR review
- s and meta-reviews)
-DESCRIPTION:The annual Conference on Empirical Methods in Natural Language 
- Processing\nhttps://2026.emnlp.org/\nLocation: Budapest\, Hungary (Hybrid)
-URL:https://2026.emnlp.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:dai-2026-0-paper@conference-deadlines
@@ -915,6 +870,17 @@ DESCRIPTION:International Conference on Artificial Neural Networks\nhttps:/
 URL:https://e-nns.org/icann2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:conll-2027-0-paper@conference-deadlines
+DTSTAMP:20270319T115959Z
+DTSTART:20270319T115959Z
+DTEND:20270319T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CoNLL 2027 deadline
+DESCRIPTION:Conference on Computational Natural Language Learning\nhttps://
+ conll.org/\nLocation: Kyoto\, Japan
+URL:https://conll.org/
+END:VEVENT
+BEGIN:VEVENT
 UID:ecaf-2027-0-paper@conference-deadlines
 DTSTAMP:20270326T115959Z
 DTSTART:20270326T115959Z
@@ -926,6 +892,18 @@ SUMMARY:ECAF 2027 deadline (Regular full research papers. The 5 May 2027 no
 DESCRIPTION:European Conference on Algorithmic Fairness\nhttps://2027.ecafc
  onference.org/\nLocation: Vilnius\, Lithuania
 URL:https://2027.ecafconference.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:emnlp-2027-0-paper@conference-deadlines
+DTSTAMP:20270406T115959Z
+DTSTART:20270406T115959Z
+DTEND:20270406T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:EMNLP 2027 deadline (ARR Submission)
+DESCRIPTION:The annual Conference on Empirical Methods in Natural Language 
+ Processing\nhttps://2027.emnlp.org/\nLocation: Barceló Maya Riviera\, Mex
+ ico
+URL:https://2027.emnlp.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:ijcb-2027-0-paper@conference-deadlines

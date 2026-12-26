@@ -63,21 +63,6 @@
   date: July 2-3, 2026
   place: Chania, Greece
   country: Greece
-- name: CoNLL
-  description: Conference on Computational Natural Language Learning
-  year: 2026
-  link: https://www.conll.org/
-  deadlines:
-  - date: '2026-02-19T23:59:59-12:00'
-  areas:
-  - AI
-  tags:
-  - CORE-B
-  tba: true
-  dblp: https://dblp.org/db/conf/conll/index.html
-  date: July 3 - 4, 2026
-  place: San Diego, California, United States
-  country: United States
 - name: FORTE
   description: International Conference on Formal Techniques for (Networked and) Distributed Systems
   year: 2026
@@ -1298,22 +1283,6 @@
   date: November 9-11, 2026
   place: Austin, Texas, USA
   country: United States
-- name: BMVC
-  description: British Machine Vision Conference
-  year: 2026
-  link: https://bmvc2026.bmva.org/
-  deadlines:
-  - date: '2026-05-29T23:59:59-12:00'
-    abstract: '2026-05-22T23:59:59-12:00'
-  areas:
-  - AI
-  tags:
-  - CORE-A
-  tba: true
-  dblp: https://dblp.org/db/conf/bmvc/index.html
-  date: November 23-26, 2026
-  place: Lancaster, UK
-  country: United Kingdom
 - name: UIC
   description: IEEE International Conference on Ubiquitous Intelligence and Computing
   year: 2026
@@ -2001,23 +1970,6 @@
   date: October 26-28, 2026
   place: Exeter, UK
   country: United Kingdom
-- name: SIGKDD
-  description: ACM Knowledge Discovery and Data Mining
-  year: 2027
-  link: https://kdd2027.kdd.org/
-  deadlines:
-  - date: '2026-07-26T23:59:59-12:00'
-    comment: 1st round of 2 total rounds
-    abstract: '2026-07-19T23:59:59-12:00'
-  areas:
-  - DB
-  tags:
-  - CORE-ASTAR
-  tba: true
-  dblp: https://dblp.org/db/conf/kdd/index.html
-  date: August 1-5, 2027
-  place: San Jose, California, USA
-  country: United States
 - name: AAAI
   description: AAAI Conference on Artificial Intelligence
   year: 2027
@@ -2098,22 +2050,6 @@
   date: May 24 - 27, 2027
   place: Honolulu, HI, USA
   country: United States
-- name: EMNLP
-  description: The annual Conference on Empirical Methods in Natural Language Processing
-  year: 2026
-  link: https://2026.emnlp.org/
-  deadlines:
-  - date: '2026-08-02T23:59:59-12:00'
-    comment: Commitment deadline for papers with ARR reviews and meta-reviews
-  areas:
-  - AI
-  tags:
-  - CORE-ASTAR
-  tba: true
-  dblp: https://dblp.org/db/conf/emnlp/index.html
-  date: October 25-27, 2026
-  place: Budapest, Hungary (Hybrid)
-  country: Hungary
 - name: PPoPP
   description: ACM SIGPLAN Symposium on Principles & Practice of Parallel Programming
   year: 2027
@@ -4542,6 +4478,22 @@
   date: June 28 - July 1, 2027
   place: Hamilton, New Zealand
   country: New Zealand
+- name: SIGKDD
+  description: ACM Knowledge Discovery and Data Mining
+  year: 2027
+  link: https://kdd2027.kdd.org/
+  deadlines:
+  - date: '2027-01-25T23:59:59-12:00'
+    comment: 2nd round of 2 total rounds
+    abstract: '2027-01-18T23:59:59-12:00'
+  areas:
+  - DB
+  tags:
+  - CORE-ASTAR
+  dblp: https://dblp.org/db/conf/kdd/index.html
+  date: August 1-5, 2027
+  place: San Jose, California, USA
+  country: United States
 - name: GECCO
   description: Genetic and Evolutionary Computation Conference
   year: 2027
@@ -5279,6 +5231,22 @@
   date: August 30 - September 3, 2027
   place: Eindhoven, The Netherlands
   country: Netherlands
+- name: ISMAR
+  description: International Symposium on Mixed and Augmented Reality
+  year: 2027
+  link: https://www.ieeeismar.net/2027/
+  deadlines:
+  - date: '2027-03-15T23:59:59-12:00'
+    comment: Tentative deadlines
+    abstract: '2027-03-08T23:59:59-12:00'
+  areas:
+  - CG
+  tags:
+  - CORE-ASTAR
+  dblp: https://dblp.org/db/conf/ismar/index.html
+  date: October 11-15, 2027
+  place: Kobe, Japan
+  country: Japan
 - name: ICIC
   description: International Conference on Intelligent Computing
   year: 2027
@@ -5325,6 +5293,20 @@
   date: August 24-27, 2027
   place: Linköping, Sweden
   country: Sweden
+- name: CoNLL
+  description: Conference on Computational Natural Language Learning
+  year: 2027
+  link: https://conll.org/
+  deadlines:
+  - date: '2027-03-18T23:59:59-12:00'
+  areas:
+  - AI
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/conll/index.html
+  date: August 18-19, 2027
+  place: Kyoto, Japan
+  country: Japan
 - name: MoDELS
   description: International Conference on Model Driven Engineering Languages and Systems
   year: 2027
@@ -5399,6 +5381,21 @@
   date: November 14-19, 2027
   place: Denver, Colorado, USA
   country: United States
+- name: EMNLP
+  description: The annual Conference on Empirical Methods in Natural Language Processing
+  year: 2027
+  link: https://2027.emnlp.org/
+  deadlines:
+  - date: '2027-04-05T23:59:59-12:00'
+    comment: ARR Submission
+  areas:
+  - AI
+  tags:
+  - CORE-ASTAR
+  dblp: https://dblp.org/db/conf/emnlp/index.html
+  date: November 2-7, 2027
+  place: Barceló Maya Riviera, Mexico
+  country: Mexico
 - name: IMC
   description: ACM Internet Measurement Conference
   year: 2027

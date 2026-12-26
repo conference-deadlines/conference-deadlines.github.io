@@ -74,28 +74,6 @@ DESCRIPTION:The International Conference on Advanced Data Mining and Applic
 URL:https://adma2026.github.io/
 END:VEVENT
 BEGIN:VEVENT
-UID:sigkdd-2027-0-abstract@conference-deadlines
-DTSTAMP:20260720T115959Z
-DTSTART:20260720T115959Z
-DTEND:20260720T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SIGKDD 2027 abstract deadline (1st round of 2 total rounds)
-DESCRIPTION:ACM Knowledge Discovery and Data Mining\nhttps://kdd2027.kdd.or
- g/\nLocation: San Jose\, California\, USA
-URL:https://kdd2027.kdd.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:sigkdd-2027-0-paper@conference-deadlines
-DTSTAMP:20260727T115959Z
-DTSTART:20260727T115959Z
-DTEND:20260727T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SIGKDD 2027 deadline (1st round of 2 total rounds)
-DESCRIPTION:ACM Knowledge Discovery and Data Mining\nhttps://kdd2027.kdd.or
- g/\nLocation: San Jose\, California\, USA
-URL:https://kdd2027.kdd.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:sigir-ap-2026-0-abstract@conference-deadlines
 DTSTAMP:20260723T115959Z
 DTSTART:20260723T115959Z
@@ -453,6 +431,28 @@ SUMMARY:MDM 2027 deadline
 DESCRIPTION:IEEE International Conference on Mobile Data Management\nhttps:
  //mdm2027.github.io/index.html\nLocation: Hamilton\, New Zealand
 URL:https://mdm2027.github.io/index.html
+END:VEVENT
+BEGIN:VEVENT
+UID:sigkdd-2027-0-abstract@conference-deadlines
+DTSTAMP:20270119T115959Z
+DTSTART:20270119T115959Z
+DTEND:20270119T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGKDD 2027 abstract deadline (2nd round of 2 total rounds)
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nhttps://kdd2027.kdd.or
+ g/\nLocation: San Jose\, California\, USA
+URL:https://kdd2027.kdd.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:sigkdd-2027-0-paper@conference-deadlines
+DTSTAMP:20270126T115959Z
+DTSTART:20270126T115959Z
+DTEND:20270126T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:SIGKDD 2027 deadline (2nd round of 2 total rounds)
+DESCRIPTION:ACM Knowledge Discovery and Data Mining\nhttps://kdd2027.kdd.or
+ g/\nLocation: San Jose\, California\, USA
+URL:https://kdd2027.kdd.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:apweb-waim-2027-0-paper@conference-deadlines
