@@ -5296,7 +5296,7 @@
 - name: CoNLL
   description: Conference on Computational Natural Language Learning
   year: 2027
-  link: https://conll.org/
+  link: https://www.conll.org/2027
   deadlines:
   - date: '2027-03-18T23:59:59-12:00'
   areas:

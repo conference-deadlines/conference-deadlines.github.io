@@ -5739,8 +5739,8 @@ DTEND:20270319T122959Z
 TRANSP:TRANSPARENT
 SUMMARY:CoNLL 2027 deadline
 DESCRIPTION:Conference on Computational Natural Language Learning\nhttps://
- conll.org/\nLocation: Kyoto\, Japan
-URL:https://conll.org/
+ www.conll.org/2027\nLocation: Kyoto\, Japan
+URL:https://www.conll.org/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:models-2027-0-abstract@conference-deadlines
