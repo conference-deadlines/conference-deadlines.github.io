@@ -139,28 +139,6 @@ DESCRIPTION:Hot Chips: A Symposium on High Performance Chips\nhttps://www.h
 URL:https://www.hotchips.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:appt-2026-0-abstract@conference-deadlines
-DTSTAMP:20260404T115959Z
-DTSTART:20260404T115959Z
-DTEND:20260404T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:APPT 2026 abstract deadline
-DESCRIPTION:International Symposium on Advanced Parallel Programming Techno
- logies\nhttps://www.appt-conference.com/2026\nLocation: Brussels\, Belgium
-URL:https://www.appt-conference.com/2026
-END:VEVENT
-BEGIN:VEVENT
-UID:appt-2026-0-paper@conference-deadlines
-DTSTAMP:20260411T115959Z
-DTSTART:20260411T115959Z
-DTEND:20260411T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:APPT 2026 deadline
-DESCRIPTION:International Symposium on Advanced Parallel Programming Techno
- logies\nhttps://www.appt-conference.com/2026\nLocation: Brussels\, Belgium
-URL:https://www.appt-conference.com/2026
-END:VEVENT
-BEGIN:VEVENT
 UID:asap-2026-0-abstract@conference-deadlines
 DTSTAMP:20260404T115959Z
 DTSTART:20260404T115959Z

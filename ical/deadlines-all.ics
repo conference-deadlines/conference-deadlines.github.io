@@ -559,28 +559,6 @@ DESCRIPTION:Hot Chips: A Symposium on High Performance Chips\nhttps://www.h
 URL:https://www.hotchips.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:appt-2026-0-abstract@conference-deadlines
-DTSTAMP:20260404T115959Z
-DTSTART:20260404T115959Z
-DTEND:20260404T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:APPT 2026 abstract deadline
-DESCRIPTION:International Symposium on Advanced Parallel Programming Techno
- logies\nhttps://www.appt-conference.com/2026\nLocation: Brussels\, Belgium
-URL:https://www.appt-conference.com/2026
-END:VEVENT
-BEGIN:VEVENT
-UID:appt-2026-0-paper@conference-deadlines
-DTSTAMP:20260411T115959Z
-DTSTART:20260411T115959Z
-DTEND:20260411T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:APPT 2026 deadline
-DESCRIPTION:International Symposium on Advanced Parallel Programming Techno
- logies\nhttps://www.appt-conference.com/2026\nLocation: Brussels\, Belgium
-URL:https://www.appt-conference.com/2026
-END:VEVENT
-BEGIN:VEVENT
 UID:asap-2026-0-abstract@conference-deadlines
 DTSTAMP:20260404T115959Z
 DTSTART:20260404T115959Z
@@ -4196,17 +4174,6 @@ DESCRIPTION:European Symposium on Research in Computer Security\nhttps://ww
 URL:https://www.esorics2027.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:isit-2027-0-paper@conference-deadlines
-DTSTAMP:20270111T115959Z
-DTSTART:20270111T115959Z
-DTEND:20270111T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ISIT 2027 deadline
-DESCRIPTION:IEEE International Symposium on Information Theory\nhttps://202
- 7.ieee-isit.org/\nLocation: Sorrento\, Italy
-URL:https://2027.ieee-isit.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:icme-2027-0-paper@conference-deadlines
 DTSTAMP:20270111T115959Z
 DTSTART:20270111T115959Z
@@ -4408,6 +4375,17 @@ SUMMARY:CHES 2027 deadline (Schedule for TCHES Volume 2027/4)
 DESCRIPTION:International Conference on Cryptographic Hardware and Embedded
   Systems\nhttps://ches.iacr.org/2027/\nLocation: Cancún\, Mexico
 URL:https://ches.iacr.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:isit-2027-0-paper@conference-deadlines
+DTSTAMP:20270116T115959Z
+DTSTART:20270116T115959Z
+DTEND:20270116T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ISIT 2027 deadline
+DESCRIPTION:IEEE International Symposium on Information Theory\nhttps://202
+ 7.ieee-isit.org/\nLocation: Sorrento\, Italy
+URL:https://2027.ieee-isit.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:cvc-2027-0-paper@conference-deadlines
@@ -5319,6 +5297,17 @@ DESCRIPTION:International Conference on Theory and Applications of Satisfia
  bility Testing\nhttps://satisfiability.org/SAT27/\nLocation: Barcelona\, S
  pain
 URL:https://satisfiability.org/SAT27/
+END:VEVENT
+BEGIN:VEVENT
+UID:ecscw-2027-0-paper@conference-deadlines
+DTSTAMP:20270225T115959Z
+DTSTART:20270225T115959Z
+DTEND:20270225T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ECSCW 2027 deadline (Conference papers)
+DESCRIPTION:European Conference on Computer Supported Cooperative Work\nhtt
+ ps://ecscw.eusset.eu/2027/\nLocation: Limassol\, Cyprus
+URL:https://ecscw.eusset.eu/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:miccai-2027-0-abstract@conference-deadlines

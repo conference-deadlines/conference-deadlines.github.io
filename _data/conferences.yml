@@ -515,22 +515,6 @@
   date: August 24-25, 2026
   place: Memorial Auditorium, Stanford, Palo Alto, CA
   country: United States
-- name: APPT
-  description: International Symposium on Advanced Parallel Programming Technologies
-  year: 2026
-  link: https://www.appt-conference.com/2026
-  deadlines:
-  - date: '2026-04-10T23:59:59-12:00'
-    abstract: '2026-04-03T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/appt/index.html
-  date: July 27-30, 2026
-  place: Brussels, Belgium
-  country: Belgium
 - name: ASAP
   description: IEEE International Conference on Application-Specific Systems, Architectures, and Processors
   year: 2026
@@ -4017,20 +4001,6 @@
   date: September 13-15, 2027
   place: Vienna, Austria
   country: Austria
-- name: ISIT
-  description: IEEE International Symposium on Information Theory
-  year: 2027
-  link: https://2027.ieee-isit.org/
-  deadlines:
-  - date: '2027-01-10T23:59:59-12:00'
-  areas:
-  - CT
-  tags:
-  - CORE-B
-  dblp: https://dblp.org/db/conf/isit/index.html
-  date: June 27 - July 2, 2027
-  place: Sorrento, Italy
-  country: Italy
 - name: ICME
   description: The IEEE International Conference on Multimedia & Expo
   year: 2027
@@ -4186,6 +4156,20 @@
   date: September 6 - 9, 2027
   place: Cancún, Mexico
   country: Mexico
+- name: ISIT
+  description: IEEE International Symposium on Information Theory
+  year: 2027
+  link: https://2027.ieee-isit.org/
+  deadlines:
+  - date: '2027-01-15T23:59:59-12:00'
+  areas:
+  - CT
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/isit/index.html
+  date: June 27 - July 2, 2027
+  place: Sorrento, Italy
+  country: Italy
 - name: CVC
   description: Computer Vision Conference
   year: 2027
@@ -4955,6 +4939,21 @@
   date: July 5-9, 2027
   place: Barcelona, Spain
   country: Spain
+- name: ECSCW
+  description: European Conference on Computer Supported Cooperative Work
+  year: 2027
+  link: https://ecscw.eusset.eu/2027/
+  deadlines:
+  - date: '2027-02-24T23:59:59-12:00'
+    comment: Conference papers
+  areas:
+  - HI
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/ecscw/index.html
+  date: July 5-9, 2027
+  place: Limassol, Cyprus
+  country: Cyprus
 - name: MICCAI
   description: International Conference on Medical Image Computing and Computer Assisted Intervention
   year: 2027

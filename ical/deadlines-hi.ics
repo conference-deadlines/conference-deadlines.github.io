@@ -312,6 +312,17 @@ DESCRIPTION:ACM International Conference on Mobile Human-Computer Interacti
 URL:https://mobilehci.acm.org/2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:ecscw-2027-0-paper@conference-deadlines
+DTSTAMP:20270225T115959Z
+DTSTART:20270225T115959Z
+DTEND:20270225T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ECSCW 2027 deadline (Conference papers)
+DESCRIPTION:European Conference on Computer Supported Cooperative Work\nhtt
+ ps://ecscw.eusset.eu/2027/\nLocation: Limassol\, Cyprus
+URL:https://ecscw.eusset.eu/2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:uist-2027-0-abstract@conference-deadlines
 DTSTAMP:20270401T115959Z
 DTSTART:20270401T115959Z

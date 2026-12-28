@@ -8,7 +8,7 @@
 - name: Barbados
   count: 1
 - name: Belgium
-  count: 5
+  count: 4
 - name: Brazil
   count: 4
 - name: Cambodia
@@ -22,7 +22,7 @@
 - name: China / Online
   count: 1
 - name: Cyprus
-  count: 2
+  count: 3
 - name: Czechia
   count: 3
 - name: Denmark
