@@ -82,30 +82,6 @@ DESCRIPTION:Great Lakes Symposium on VLSI\nhttps://www.glsvlsi.org/\nLocati
 URL:https://www.glsvlsi.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:codes-isss-2026-0-abstract@conference-deadlines
-DTSTAMP:20260324T115959Z
-DTSTART:20260324T115959Z
-DTEND:20260324T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CODES+ISSS 2026 abstract deadline
-DESCRIPTION:International Conference on Hardware/Software Co-design and Sys
- tem Synthesis\nhttps://esweek.org/codes_isss_cfp/\nLocation: Barcelona\, S
- pain
-URL:https://esweek.org/codes_isss_cfp/
-END:VEVENT
-BEGIN:VEVENT
-UID:codes-isss-2026-0-paper@conference-deadlines
-DTSTAMP:20260331T115959Z
-DTSTART:20260331T115959Z
-DTEND:20260331T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CODES+ISSS 2026 deadline
-DESCRIPTION:International Conference on Hardware/Software Co-design and Sys
- tem Synthesis\nhttps://esweek.org/codes_isss_cfp/\nLocation: Barcelona\, S
- pain
-URL:https://esweek.org/codes_isss_cfp/
-END:VEVENT
-BEGIN:VEVENT
 UID:micro-2026-0-abstract@conference-deadlines
 DTSTAMP:20260401T035959Z
 DTSTART:20260401T035959Z
@@ -295,17 +271,6 @@ SUMMARY:ITC-Asia 2026 deadline
 DESCRIPTION:IEEE International Test Conference in Asia\nhttps://www.castest
  .com.cn/itcasia_2026\nLocation: Ningbo Qianhu Hotel\, Ningbo\, China
 URL:https://www.castest.com.cn/itcasia_2026
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster-2026-0-paper@conference-deadlines
-DTSTAMP:20260508T115959Z
-DTSTART:20260508T115959Z
-DTEND:20260508T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CLUSTER 2026 deadline
-DESCRIPTION:IEEE International Conference on Cluster Computing\nhttps://clu
- stercomp.org/2026\nLocation: Alexandria\, Virginia\, USA
-URL:https://clustercomp.org/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:sec-2026-0-paper@conference-deadlines
@@ -1042,6 +1007,30 @@ SUMMARY:FAST 2028 deadline (Fall deadline\; USENIX preliminary CFP)
 DESCRIPTION:USENIX Conference on File and Storage Technologies\nhttps://www
  .usenix.org/conference/fast28\nLocation: Seattle\, WA\, USA
 URL:https://www.usenix.org/conference/fast28
+END:VEVENT
+BEGIN:VEVENT
+UID:codes-isss-2027-0-abstract@conference-deadlines
+DTSTAMP:20270323T115959Z
+DTSTART:20270323T115959Z
+DTEND:20270323T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CODES+ISSS 2027 abstract deadline
+DESCRIPTION:International Conference on Hardware/Software Co-design and Sys
+ tem Synthesis\nhttps://esweek.org/codes_isss_cfp/\nLocation: Long Beach\, 
+ California\, USA
+URL:https://esweek.org/codes_isss_cfp/
+END:VEVENT
+BEGIN:VEVENT
+UID:codes-isss-2027-0-paper@conference-deadlines
+DTSTAMP:20270330T115959Z
+DTSTART:20270330T115959Z
+DTEND:20270330T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CODES+ISSS 2027 deadline
+DESCRIPTION:International Conference on Hardware/Software Co-design and Sys
+ tem Synthesis\nhttps://esweek.org/codes_isss_cfp/\nLocation: Long Beach\, 
+ California\, USA
+URL:https://esweek.org/codes_isss_cfp/
 END:VEVENT
 BEGIN:VEVENT
 UID:sc-2027-0-abstract@conference-deadlines

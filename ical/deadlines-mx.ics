@@ -27,28 +27,6 @@ DESCRIPTION:International Symposium on Bioinformatics Research and Applicat
 URL:https://isbra2026.scimeeting.cn/
 END:VEVENT
 BEGIN:VEVENT
-UID:emsoft-2026-0-abstract@conference-deadlines
-DTSTAMP:20260324T115959Z
-DTSTART:20260324T115959Z
-DTEND:20260324T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:EMSOFT 2026 abstract deadline
-DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
- rg/emsoft/\nLocation: Barcelona\, Spain
-URL:https://esweek.org/emsoft/
-END:VEVENT
-BEGIN:VEVENT
-UID:emsoft-2026-0-paper@conference-deadlines
-DTSTAMP:20260331T115959Z
-DTSTART:20260331T115959Z
-DTEND:20260331T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:EMSOFT 2026 deadline
-DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
- rg/emsoft/\nLocation: Barcelona\, Spain
-URL:https://esweek.org/emsoft/
-END:VEVENT
-BEGIN:VEVENT
 UID:smc-2026-0-paper@conference-deadlines
 DTSTAMP:20260504T065959Z
 DTSTART:20260504T065959Z
@@ -374,5 +352,27 @@ SUMMARY:ICIC 2027 deadline (Regular papers\; rebuttal notification April 15
 DESCRIPTION:International Conference on Intelligent Computing\nhttp://ic-ic
  c.cn/2027/index.php\nLocation: Jinan\, China
 URL:http://ic-icc.cn/2027/index.php
+END:VEVENT
+BEGIN:VEVENT
+UID:emsoft-2027-0-abstract@conference-deadlines
+DTSTAMP:20270323T115959Z
+DTSTART:20270323T115959Z
+DTEND:20270323T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:EMSOFT 2027 abstract deadline
+DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
+ rg/emsoft/\nLocation: Long Beach\, California\, USA
+URL:https://esweek.org/emsoft/
+END:VEVENT
+BEGIN:VEVENT
+UID:emsoft-2027-0-paper@conference-deadlines
+DTSTAMP:20270330T115959Z
+DTSTART:20270330T115959Z
+DTEND:20270330T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:EMSOFT 2027 deadline
+DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
+ rg/emsoft/\nLocation: Long Beach\, California\, USA
+URL:https://esweek.org/emsoft/
 END:VEVENT
 END:VCALENDAR

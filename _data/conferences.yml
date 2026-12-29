@@ -387,38 +387,6 @@
   date: August 31-September 2, 2026
   place: University of Trento, Trento, Italy
   country: Italy
-- name: CODES+ISSS
-  description: International Conference on Hardware/Software Co-design and System Synthesis
-  year: 2026
-  link: https://esweek.org/codes_isss_cfp/
-  deadlines:
-  - date: '2026-03-30T23:59:59-12:00'
-    abstract: '2026-03-23T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/codes/index.html
-  date: October 4-9, 2026
-  place: Barcelona, Spain
-  country: Spain
-- name: EMSOFT
-  description: International Conference on Embedded Software
-  year: 2026
-  link: https://esweek.org/emsoft/
-  deadlines:
-  - date: '2026-03-30T23:59:59-12:00'
-    abstract: '2026-03-23T23:59:59-12:00'
-  areas:
-  - MX
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/emsoft/index.html
-  date: October 5-7, 2026
-  place: Barcelona, Spain
-  country: Spain
 - name: COLM
   description: Conference on Language Modeling
   year: 2026
@@ -878,21 +846,6 @@
   date: December 8-10 (Sydney), December 9-11 (Atlanta and Paris), 2026
   place: Sydney, Australia; Atlanta, USA; Paris, France
   country: France
-- name: CLUSTER
-  description: IEEE International Conference on Cluster Computing
-  year: 2026
-  link: https://clustercomp.org/2026
-  deadlines:
-  - date: '2026-05-07T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-C
-  tba: true
-  dblp: https://dblp.org/db/conf/cluster/index.html
-  date: September 23-25, 2026
-  place: Alexandria, Virginia, USA
-  country: United States
 - name: SAS
   description: International Static Analysis Symposium
   year: 2026
@@ -5336,6 +5289,36 @@
   date: August 25-27, 2027
   place: Vilnius, Lithuania
   country: Lithuania
+- name: CODES+ISSS
+  description: International Conference on Hardware/Software Co-design and System Synthesis
+  year: 2027
+  link: https://esweek.org/codes_isss_cfp/
+  deadlines:
+  - date: '2027-03-29T23:59:59-12:00'
+    abstract: '2027-03-22T23:59:59-12:00'
+  areas:
+  - DS
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/codes/index.html
+  date: October 10-15, 2027
+  place: Long Beach, California, USA
+  country: United States
+- name: EMSOFT
+  description: International Conference on Embedded Software
+  year: 2027
+  link: https://esweek.org/emsoft/
+  deadlines:
+  - date: '2027-03-29T23:59:59-12:00'
+    abstract: '2027-03-22T23:59:59-12:00'
+  areas:
+  - MX
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/emsoft/index.html
+  date: October 10-15, 2027
+  place: Long Beach, California, USA
+  country: United States
 - name: ICIP
   description: The IEEE International Conference on Image Processing
   year: 2027

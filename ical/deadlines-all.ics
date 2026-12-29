@@ -398,52 +398,6 @@ DESCRIPTION:International Conference on Parallel Problem Solving From Natur
 URL:https://ppsn2026.disi.unitn.it/
 END:VEVENT
 BEGIN:VEVENT
-UID:codes-isss-2026-0-abstract@conference-deadlines
-DTSTAMP:20260324T115959Z
-DTSTART:20260324T115959Z
-DTEND:20260324T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CODES+ISSS 2026 abstract deadline
-DESCRIPTION:International Conference on Hardware/Software Co-design and Sys
- tem Synthesis\nhttps://esweek.org/codes_isss_cfp/\nLocation: Barcelona\, S
- pain
-URL:https://esweek.org/codes_isss_cfp/
-END:VEVENT
-BEGIN:VEVENT
-UID:codes-isss-2026-0-paper@conference-deadlines
-DTSTAMP:20260331T115959Z
-DTSTART:20260331T115959Z
-DTEND:20260331T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CODES+ISSS 2026 deadline
-DESCRIPTION:International Conference on Hardware/Software Co-design and Sys
- tem Synthesis\nhttps://esweek.org/codes_isss_cfp/\nLocation: Barcelona\, S
- pain
-URL:https://esweek.org/codes_isss_cfp/
-END:VEVENT
-BEGIN:VEVENT
-UID:emsoft-2026-0-abstract@conference-deadlines
-DTSTAMP:20260324T115959Z
-DTSTART:20260324T115959Z
-DTEND:20260324T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:EMSOFT 2026 abstract deadline
-DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
- rg/emsoft/\nLocation: Barcelona\, Spain
-URL:https://esweek.org/emsoft/
-END:VEVENT
-BEGIN:VEVENT
-UID:emsoft-2026-0-paper@conference-deadlines
-DTSTAMP:20260331T115959Z
-DTSTART:20260331T115959Z
-DTEND:20260331T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:EMSOFT 2026 deadline
-DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
- rg/emsoft/\nLocation: Barcelona\, Spain
-URL:https://esweek.org/emsoft/
-END:VEVENT
-BEGIN:VEVENT
 UID:colm-2026-0-abstract@conference-deadlines
 DTSTAMP:20260327T115959Z
 DTSTART:20260327T115959Z
@@ -979,17 +933,6 @@ DESCRIPTION:Conference on Neural Information Processing Systems\nhttps://ne
  urips.cc/Conferences/2026\nLocation: Sydney\, Australia\; Atlanta\, USA\; 
  Paris\, France
 URL:https://neurips.cc/Conferences/2026
-END:VEVENT
-BEGIN:VEVENT
-UID:cluster-2026-0-paper@conference-deadlines
-DTSTAMP:20260508T115959Z
-DTSTART:20260508T115959Z
-DTEND:20260508T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CLUSTER 2026 deadline
-DESCRIPTION:IEEE International Conference on Cluster Computing\nhttps://clu
- stercomp.org/2026\nLocation: Alexandria\, Virginia\, USA
-URL:https://clustercomp.org/2026
 END:VEVENT
 BEGIN:VEVENT
 UID:sas-2026-0-abstract@conference-deadlines
@@ -5767,6 +5710,52 @@ SUMMARY:ECAF 2027 deadline (Regular full research papers. The 5 May 2027 no
 DESCRIPTION:European Conference on Algorithmic Fairness\nhttps://2027.ecafc
  onference.org/\nLocation: Vilnius\, Lithuania
 URL:https://2027.ecafconference.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:codes-isss-2027-0-abstract@conference-deadlines
+DTSTAMP:20270323T115959Z
+DTSTART:20270323T115959Z
+DTEND:20270323T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CODES+ISSS 2027 abstract deadline
+DESCRIPTION:International Conference on Hardware/Software Co-design and Sys
+ tem Synthesis\nhttps://esweek.org/codes_isss_cfp/\nLocation: Long Beach\, 
+ California\, USA
+URL:https://esweek.org/codes_isss_cfp/
+END:VEVENT
+BEGIN:VEVENT
+UID:codes-isss-2027-0-paper@conference-deadlines
+DTSTAMP:20270330T115959Z
+DTSTART:20270330T115959Z
+DTEND:20270330T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CODES+ISSS 2027 deadline
+DESCRIPTION:International Conference on Hardware/Software Co-design and Sys
+ tem Synthesis\nhttps://esweek.org/codes_isss_cfp/\nLocation: Long Beach\, 
+ California\, USA
+URL:https://esweek.org/codes_isss_cfp/
+END:VEVENT
+BEGIN:VEVENT
+UID:emsoft-2027-0-abstract@conference-deadlines
+DTSTAMP:20270323T115959Z
+DTSTART:20270323T115959Z
+DTEND:20270323T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:EMSOFT 2027 abstract deadline
+DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
+ rg/emsoft/\nLocation: Long Beach\, California\, USA
+URL:https://esweek.org/emsoft/
+END:VEVENT
+BEGIN:VEVENT
+UID:emsoft-2027-0-paper@conference-deadlines
+DTSTAMP:20270330T115959Z
+DTSTART:20270330T115959Z
+DTEND:20270330T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:EMSOFT 2027 deadline
+DESCRIPTION:International Conference on Embedded Software\nhttps://esweek.o
+ rg/emsoft/\nLocation: Long Beach\, California\, USA
+URL:https://esweek.org/emsoft/
 END:VEVENT
 BEGIN:VEVENT
 UID:icip-2027-0-paper@conference-deadlines
