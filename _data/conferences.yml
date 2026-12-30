@@ -202,22 +202,6 @@
   date: August 6-7, 2026
   place: Singapore
   country: Singapore
-- name: Euro-Par
-  description: European Conference on Parallel and Distributed Computing
-  year: 2026
-  link: https://2026.euro-par.org/
-  deadlines:
-  - date: '2026-03-13T23:59:59-12:00'
-    abstract: '2026-03-06T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-B
-  tba: true
-  dblp: https://dblp.org/db/conf/europar/index.html
-  date: August 26-28, 2026
-  place: Pisa, Italy
-  country: Italy
 - name: CP
   description: International Conference on Principles and Practice of Constraint Programming
   year: 2026
