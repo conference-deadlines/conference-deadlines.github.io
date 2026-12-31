@@ -139,50 +139,6 @@ DESCRIPTION:IEEE/ACM International Conference on Computer-Aided Design\nhtt
 URL:https://iccad.com/2026
 END:VEVENT
 BEGIN:VEVENT
-UID:jcc-2026-0-abstract@conference-deadlines
-DTSTAMP:20260411T115959Z
-DTSTART:20260411T115959Z
-DTEND:20260411T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:JCC 2026 abstract deadline
-DESCRIPTION:International Conference on JointCloud Computing\nhttps://joint
- cloud.cloud\nLocation: TBD
-URL:https://jointcloud.cloud
-END:VEVENT
-BEGIN:VEVENT
-UID:jcc-2026-0-paper@conference-deadlines
-DTSTAMP:20260416T115959Z
-DTSTART:20260416T115959Z
-DTEND:20260416T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:JCC 2026 deadline
-DESCRIPTION:International Conference on JointCloud Computing\nhttps://joint
- cloud.cloud\nLocation: TBD
-URL:https://jointcloud.cloud
-END:VEVENT
-BEGIN:VEVENT
-UID:itc-2026-0-abstract@conference-deadlines
-DTSTAMP:20260321T115959Z
-DTSTART:20260321T115959Z
-DTEND:20260321T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ITC 2026 abstract deadline
-DESCRIPTION:International Test Conference\nhttps://www.itctestweek.org/\nLo
- cation: Grand Hyatt San Antonio Riverwalk\, TX\, USA
-URL:https://www.itctestweek.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:itc-2026-0-paper@conference-deadlines
-DTSTAMP:20260425T115959Z
-DTSTART:20260425T115959Z
-DTEND:20260425T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ITC 2026 deadline
-DESCRIPTION:International Test Conference\nhttps://www.itctestweek.org/\nLo
- cation: Grand Hyatt San Antonio Riverwalk\, TX\, USA
-URL:https://www.itctestweek.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:pact-2026-0-abstract@conference-deadlines
 DTSTAMP:20260424T115959Z
 DTSTART:20260424T115959Z
@@ -205,28 +161,6 @@ DESCRIPTION:International Conference on Parallel Architectures and Compilat
  ion Techniques\nhttps://pact2026.github.io/\nLocation: Chicago\, Illinois\
  , USA
 URL:https://pact2026.github.io/
-END:VEVENT
-BEGIN:VEVENT
-UID:icpp-2026-0-abstract@conference-deadlines
-DTSTAMP:20260425T115959Z
-DTSTART:20260425T115959Z
-DTEND:20260425T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ICPP 2026 abstract deadline
-DESCRIPTION:International Conference on Parallel Processing\nhttps://icpp20
- 26.github.io/\nLocation: Singapore
-URL:https://icpp2026.github.io/
-END:VEVENT
-BEGIN:VEVENT
-UID:icpp-2026-0-paper@conference-deadlines
-DTSTAMP:20260502T115959Z
-DTSTART:20260502T115959Z
-DTEND:20260502T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ICPP 2026 deadline
-DESCRIPTION:International Conference on Parallel Processing\nhttps://icpp20
- 26.github.io/\nLocation: Singapore
-URL:https://icpp2026.github.io/
 END:VEVENT
 BEGIN:VEVENT
 UID:itc-asia-2026-0-abstract@conference-deadlines
@@ -613,18 +547,6 @@ DESCRIPTION:International Symposium on Physical Design\nhttps://ispd.cc/isp
 URL:https://ispd.cc/ispd2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:ispa-2026-0-paper@conference-deadlines
-DTSTAMP:20261001T115959Z
-DTSTART:20261001T115959Z
-DTEND:20261001T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ISPA 2026 deadline
-DESCRIPTION:IEEE International Symposium on Parallel and Distributed Proces
- sing with Applications\nhttps://ieee-ai-for-science.org/2026/ispa/\nLocati
- on: Kuala Lumpur\, Malaysia
-URL:https://ieee-ai-for-science.org/2026/ispa/
-END:VEVENT
-BEGIN:VEVENT
 UID:fpga-2027-0-abstract@conference-deadlines
 DTSTAMP:20261002T115959Z
 DTSTART:20261002T115959Z
@@ -667,6 +589,18 @@ SUMMARY:IPDPS 2027 deadline
 DESCRIPTION:IEEE International Parallel and Distributed Processing Symposiu
  m\nhttps://www.ipdps.org/\nLocation: Seattle\, USA
 URL:https://www.ipdps.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:ispa-2026-0-paper@conference-deadlines
+DTSTAMP:20261016T115959Z
+DTSTART:20261016T115959Z
+DTEND:20261016T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ISPA 2026 deadline
+DESCRIPTION:IEEE International Symposium on Parallel and Distributed Proces
+ sing with Applications\nhttps://ieee-ai-for-science.org/2026/ispa/\nLocati
+ on: Kuala Lumpur\, Malaysia
+URL:https://ieee-ai-for-science.org/2026/ispa/
 END:VEVENT
 BEGIN:VEVENT
 UID:pdcat-2026-0-paper@conference-deadlines
@@ -965,6 +899,30 @@ DESCRIPTION:ACM Symposium on Parallelism in Algorithms and Architectures\nh
 URL:https://spaa.acm.org/
 END:VEVENT
 BEGIN:VEVENT
+UID:jcc-2027-0-abstract@conference-deadlines
+DTSTAMP:20270126T115959Z
+DTSTART:20270126T115959Z
+DTEND:20270126T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:JCC 2027 abstract deadline (Regular research papers)
+DESCRIPTION:International Conference on JointCloud Computing\nhttps://ieee-
+ cisose-congress.org/2027/jcc/\nLocation: Oxford Brookes University\, Oxfor
+ d\, UK
+URL:https://ieee-cisose-congress.org/2027/jcc/
+END:VEVENT
+BEGIN:VEVENT
+UID:jcc-2027-0-paper@conference-deadlines
+DTSTAMP:20270202T115959Z
+DTSTART:20270202T115959Z
+DTEND:20270202T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:JCC 2027 deadline (Regular research papers)
+DESCRIPTION:International Conference on JointCloud Computing\nhttps://ieee-
+ cisose-congress.org/2027/jcc/\nLocation: Oxford Brookes University\, Oxfor
+ d\, UK
+URL:https://ieee-cisose-congress.org/2027/jcc/
+END:VEVENT
+BEGIN:VEVENT
 UID:fast-2028-0-paper@conference-deadlines
 DTSTAMP:20270317T115959Z
 DTSTART:20270317T115959Z
@@ -1033,5 +991,27 @@ DESCRIPTION:International Conference for High Performance Computing\, Netwo
  rking\, Storage\, and Analysis\nhttps://sc27.supercomputing.org/\nLocation
  : Denver\, Colorado\, USA
 URL:https://sc27.supercomputing.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:itc-2027-0-abstract@conference-deadlines
+DTSTAMP:20270306T115959Z
+DTSTART:20270306T115959Z
+DTEND:20270306T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ITC 2027 abstract deadline
+DESCRIPTION:International Test Conference\nhttps://www.itctestweek.org/\nLo
+ cation: Grand Hyatt San Antonio Riverwalk\, TX\, USA
+URL:https://www.itctestweek.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:itc-2027-0-paper@conference-deadlines
+DTSTAMP:20270410T115959Z
+DTSTART:20270410T115959Z
+DTEND:20270410T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ITC 2027 deadline
+DESCRIPTION:International Test Conference\nhttps://www.itctestweek.org/\nLo
+ cation: Grand Hyatt San Antonio Riverwalk\, TX\, USA
+URL:https://www.itctestweek.org/
 END:VEVENT
 END:VCALENDAR

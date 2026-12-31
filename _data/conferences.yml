@@ -531,21 +531,6 @@
   date: November 8 - 12, 2026
   place: San Jose, California, USA
   country: United States
-- name: JCC
-  description: International Conference on JointCloud Computing
-  year: 2026
-  link: https://jointcloud.cloud
-  deadlines:
-  - date: '2026-04-15T23:59:59-12:00'
-    abstract: '2026-04-10T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/N/index.html
-  date: Jul 27-30, 2026
-  place: TBD
 - name: RAID
   description: International Symposium on Recent Advances in Intrusion Detection
   year: 2026
@@ -672,22 +657,6 @@
   date: October 6-8, 2026
   place: Napoli, Italy
   country: Italy
-- name: ITC
-  description: International Test Conference
-  year: 2026
-  link: https://www.itctestweek.org/
-  deadlines:
-  - date: '2026-04-24T23:59:59-12:00'
-    abstract: '2026-03-20T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-A
-  tba: true
-  dblp: https://dblp.org/db/conf/itc/index.html
-  date: October 11-16, 2026
-  place: Grand Hyatt San Antonio Riverwalk, TX, USA
-  country: United States
 - name: PACT
   description: International Conference on Parallel Architectures and Compilation Techniques
   year: 2026
@@ -704,22 +673,6 @@
   date: October 20-22, 2026
   place: Chicago, Illinois, USA
   country: United States
-- name: ICPP
-  description: International Conference on Parallel Processing
-  year: 2026
-  link: https://icpp2026.github.io/
-  deadlines:
-  - date: '2026-05-01T23:59:59-12:00'
-    abstract: '2026-04-24T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-B
-  tba: true
-  dblp: https://dblp.org/db/conf/icpp/index.html
-  date: September 29-October 1, 2026
-  place: Singapore
-  country: Singapore
 - name: CollaborateCom
   description: 'International Conference on Collaborative Computing: Networking, Applications and Worksharing'
   year: 2026
@@ -2616,21 +2569,6 @@
   date: December 2-4, 2026
   place: Bratislava, Slovakia (Hybrid)
   country: Slovakia
-- name: ISPA
-  description: IEEE International Symposium on Parallel and Distributed Processing with Applications
-  year: 2026
-  link: https://ieee-ai-for-science.org/2026/ispa/
-  deadlines:
-  - date: '2026-09-30T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-C
-  tba: true
-  dblp: https://dblp.org/db/conf/ispa/index.html
-  date: December 27-30, 2026
-  place: Kuala Lumpur, Malaysia
-  country: Malaysia
 - name: VMCAI
   description: International Conference on Verification, Model Checking, and Abstract Interpretation
   year: 2027
@@ -2820,6 +2758,21 @@
   date: March 9-12, 2027
   place: Leiden, Netherlands
   country: Netherlands
+- name: ISPA
+  description: IEEE International Symposium on Parallel and Distributed Processing with Applications
+  year: 2026
+  link: https://ieee-ai-for-science.org/2026/ispa/
+  deadlines:
+  - date: '2026-10-15T23:59:59-12:00'
+  areas:
+  - DS
+  tags:
+  - CORE-C
+  tba: true
+  dblp: https://dblp.org/db/conf/ispa/index.html
+  date: December 27-31, 2026
+  place: Kuala Lumpur, Malaysia
+  country: Malaysia
 - name: ETAPS
   description: European Joint Conferences on Theory and Practice of Software
   year: 2027
@@ -4610,6 +4563,22 @@
   date: August 2-5, 2027
   place: Chapel Hill, NC, USA
   country: United States
+- name: JCC
+  description: International Conference on JointCloud Computing
+  year: 2027
+  link: https://ieee-cisose-congress.org/2027/jcc/
+  deadlines:
+  - date: '2027-02-01T23:59:59-12:00'
+    comment: Regular research papers
+    abstract: '2027-01-25T23:59:59-12:00'
+  areas:
+  - DS
+  tags:
+  - CORE-N
+  dblp: https://dblp.org/db/conf/N/index.html
+  date: June 8-11, 2027
+  place: Oxford Brookes University, Oxford, UK
+  country: United Kingdom
 - name: SecureComm
   description: International Conference on Security and Privacy in Communication Networks
   year: 2027
@@ -5422,6 +5391,21 @@
   dblp: https://dblp.org/db/conf/recsys/index.html
   date: August 23-27, 2027
   place: Honolulu, O‘ahu, Hawaii, USA
+  country: United States
+- name: ITC
+  description: International Test Conference
+  year: 2027
+  link: https://www.itctestweek.org/
+  deadlines:
+  - date: '2027-04-09T23:59:59-12:00'
+    abstract: '2027-03-05T23:59:59-12:00'
+  areas:
+  - DS
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/itc/index.html
+  date: October 10-15, 2027
+  place: Grand Hyatt San Antonio Riverwalk, TX, USA
   country: United States
 - name: IJCB
   description: International Joint Conference on Biometrics
