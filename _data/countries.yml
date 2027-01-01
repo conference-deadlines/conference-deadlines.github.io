@@ -2,7 +2,7 @@
 - name: Argentina
   count: 1
 - name: Australia
-  count: 14
+  count: 12
 - name: Austria
   count: 4
 - name: Barbados
@@ -32,15 +32,15 @@
 - name: Finland
   count: 1
 - name: France
-  count: 8
+  count: 9
 - name: Germany
-  count: 13
+  count: 12
 - name: Greece
   count: 8
 - name: Hungary
   count: 1
 - name: Iceland
-  count: 1
+  count: 2
 - name: India
   count: 4
 - name: Indonesia
@@ -48,7 +48,7 @@
 - name: Ireland
   count: 6
 - name: Italy
-  count: 18
+  count: 17
 - name: Japan
   count: 15
 - name: Lithuania
@@ -76,7 +76,7 @@
 - name: Romania
   count: 1
 - name: Singapore
-  count: 13
+  count: 14
 - name: Slovakia
   count: 1
 - name: South Africa
@@ -93,9 +93,11 @@
   count: 3
 - name: Thailand
   count: 2
+- name: United Arab Emirates
+  count: 2
 - name: United Kingdom
-  count: 16
+  count: 15
 - name: United States
-  count: 88
+  count: 87
 - name: Vietnam
   count: 4

@@ -38,28 +38,6 @@ DESCRIPTION:International Joint Conference on Automated Reasoning\nhttps://
 URL:https://www.floc26.org/ijcar
 END:VEVENT
 BEGIN:VEVENT
-UID:podc-2026-0-abstract@conference-deadlines
-DTSTAMP:20260212T115959Z
-DTSTART:20260212T115959Z
-DTEND:20260212T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PODC 2026 abstract deadline
-DESCRIPTION:ACM Symposium on Principles of Distributed Computing\nhttps://w
- ww.podc.org/podc2026/\nLocation: Egham\, England
-URL:https://www.podc.org/podc2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:podc-2026-0-paper@conference-deadlines
-DTSTAMP:20260217T115959Z
-DTSTART:20260217T115959Z
-DTEND:20260217T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PODC 2026 deadline
-DESCRIPTION:ACM Symposium on Principles of Distributed Computing\nhttps://w
- ww.podc.org/podc2026/\nLocation: Egham\, England
-URL:https://www.podc.org/podc2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:dimva-2026-0-paper@conference-deadlines
 DTSTAMP:20260219T115959Z
 DTSTART:20260219T115959Z
@@ -126,18 +104,6 @@ SUMMARY:IH&MMSec 2026 deadline
 DESCRIPTION:ACM Workshop on Information Hiding and Multimedia Security\nhtt
  ps://www.ihmmsec.org/cms/home/home2026.html\nLocation: Florence\, Italy
 URL:https://www.ihmmsec.org/cms/home/home2026.html
-END:VEVENT
-BEGIN:VEVENT
-UID:wisec-2026-0-paper@conference-deadlines
-DTSTAMP:20260304T115959Z
-DTSTART:20260304T115959Z
-DTEND:20260304T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:WiSec 2026 deadline (Round 2)
-DESCRIPTION:ACM Conference on Security and Privacy in Wireless and Mobile N
- etworks\nhttps://wisec26.events.cispa.de/\nLocation: Saarbrücken\, German
- y
-URL:https://wisec26.events.cispa.de/
 END:VEVENT
 BEGIN:VEVENT
 UID:cocoon-2026-0-paper@conference-deadlines
@@ -283,29 +249,6 @@ SUMMARY:ProbML 2026 deadline
 DESCRIPTION:Symposium on Probabilistic Machine Learning\nhttps://probml.cc\
  nLocation: Seoul\, South Korea
 URL:https://probml.cc
-END:VEVENT
-BEGIN:VEVENT
-UID:cloud-2026-0-paper@conference-deadlines
-DTSTAMP:20260323T110000Z
-DTSTART:20260323T110000Z
-DTEND:20260323T113000Z
-TRANSP:TRANSPARENT
-SUMMARY:Cloud 2026 deadline
-DESCRIPTION:IEEE International Conference on Cloud Computing\nhttps://servi
- ces.conferences.computer.org/2026/cloud/\nLocation: Sydney\, Australia
-URL:https://services.conferences.computer.org/2026/cloud/
-END:VEVENT
-BEGIN:VEVENT
-UID:icws-2026-0-paper@conference-deadlines
-DTSTAMP:20260323T115959Z
-DTSTART:20260323T115959Z
-DTEND:20260323T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ICWS 2026 deadline
-DESCRIPTION:IEEE International Conference on Web Services (Research Track)\
- nhttps://services.conferences.computer.org/2026/icws-2026/\nLocation: Sydn
- ey\, Australia
-URL:https://services.conferences.computer.org/2026/icws-2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:sse-2026-0-paper@conference-deadlines
@@ -629,30 +572,6 @@ DESCRIPTION:SIAM International Conference on Data Mining\nhttps://www.siam.
 URL:https://www.siam.org/conferences-events/siam-conferences/sdm26/
 END:VEVENT
 BEGIN:VEVENT
-UID:qrs-2026-0-abstract@conference-deadlines
-DTSTAMP:20260409T115959Z
-DTSTART:20260409T115959Z
-DTEND:20260409T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:QRS 2026 abstract deadline
-DESCRIPTION:IEEE International Conference on Software Quality\, Reliability
-  and Security\nhttps://qrs26.techconf.org/\nLocation: University of Floren
- ce\, Florence\, Italy
-URL:https://qrs26.techconf.org/
-END:VEVENT
-BEGIN:VEVENT
-UID:qrs-2026-0-paper@conference-deadlines
-DTSTAMP:20260423T115959Z
-DTSTART:20260423T115959Z
-DTEND:20260423T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:QRS 2026 deadline
-DESCRIPTION:IEEE International Conference on Software Quality\, Reliability
-  and Security\nhttps://qrs26.techconf.org/\nLocation: University of Floren
- ce\, Florence\, Italy
-URL:https://qrs26.techconf.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:assets-2026-0-paper@conference-deadlines
 DTSTAMP:20260423T115959Z
 DTSTART:20260423T115959Z
@@ -867,17 +786,6 @@ SUMMARY:SAS 2026 deadline
 DESCRIPTION:International Static Analysis Symposium\nhttps://conf.researchr
  .org/home/splash-issta-2026/sas-2026\nLocation: Oakland\, California\, USA
 URL:https://conf.researchr.org/home/splash-issta-2026/sas-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:sec-2026-0-paper@conference-deadlines
-DTSTAMP:20260509T115959Z
-DTSTART:20260509T115959Z
-DTEND:20260509T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SEC 2026 deadline
-DESCRIPTION:ACM/IEEE Symposium on Edge Computing\nhttps://acm-ieee-sec.org/
- 2026/\nLocation: Santa Clara University\, CA\, USA
-URL:https://acm-ieee-sec.org/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:inscrypt-2026-0-paper@conference-deadlines
@@ -4210,28 +4118,6 @@ DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
 URL:https://www.sigsac.org/ccs/CCS2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:ches-2027-0-paper@conference-deadlines
-DTSTAMP:20270116T115959Z
-DTSTART:20270116T115959Z
-DTEND:20270116T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CHES 2027 deadline (Schedule for TCHES Volume 2027/3)
-DESCRIPTION:International Conference on Cryptographic Hardware and Embedded
-  Systems\nhttps://ches.iacr.org/2027/\nLocation: Cancún\, Mexico
-URL:https://ches.iacr.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:ches-2027-1-paper@conference-deadlines
-DTSTAMP:20270416T115959Z
-DTSTART:20270416T115959Z
-DTEND:20270416T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CHES 2027 deadline (Schedule for TCHES Volume 2027/4)
-DESCRIPTION:International Conference on Cryptographic Hardware and Embedded
-  Systems\nhttps://ches.iacr.org/2027/\nLocation: Cancún\, Mexico
-URL:https://ches.iacr.org/2027/
-END:VEVENT
-BEGIN:VEVENT
 UID:isit-2027-0-paper@conference-deadlines
 DTSTAMP:20270116T115959Z
 DTSTART:20270116T115959Z
@@ -5054,6 +4940,30 @@ DESCRIPTION:Symposium on Solid and Physical Modeling\nhttps://spmconf2027.g
 URL:https://spmconf2027.github.io/
 END:VEVENT
 BEGIN:VEVENT
+UID:podc-2027-0-abstract@conference-deadlines
+DTSTAMP:20270203T115959Z
+DTSTART:20270203T115959Z
+DTEND:20270203T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PODC 2027 abstract deadline
+DESCRIPTION:ACM Symposium on Principles of Distributed Computing\nhttps://w
+ ww.podc.org/podc2027/\nLocation: Reykjavik University\, Reykjavik\, Icelan
+ d
+URL:https://www.podc.org/podc2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:podc-2027-0-paper@conference-deadlines
+DTSTAMP:20270209T115959Z
+DTSTART:20270209T115959Z
+DTEND:20270209T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PODC 2027 deadline
+DESCRIPTION:ACM Symposium on Principles of Distributed Computing\nhttps://w
+ ww.podc.org/podc2027/\nLocation: Reykjavik University\, Reykjavik\, Icelan
+ d
+URL:https://www.podc.org/podc2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:interspeech-2027-0-paper@conference-deadlines
 DTSTAMP:20270210T115959Z
 DTSTART:20270210T115959Z
@@ -5086,6 +4996,29 @@ SUMMARY:SACMAT 2027 deadline (Second Cycle)
 DESCRIPTION:ACM Symposium on Access Control Models and Technologies\nhttps:
  //www.sacmat.org/2027/\nLocation: Durham\, England\, United Kingdom
 URL:https://www.sacmat.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ches-2027-0-paper@conference-deadlines
+DTSTAMP:20270216T115959Z
+DTSTART:20270216T115959Z
+DTEND:20270216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CHES 2027 deadline (Schedule for TCHES Volume 2027/3 (final regular
+  issue\; Issue 4 submission cancelled\; other dates tentative))
+DESCRIPTION:International Conference on Cryptographic Hardware and Embedded
+  Systems\nhttps://ches.iacr.org/2027/\nLocation: Cancún\, Mexico
+URL:https://ches.iacr.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:wisec-2027-0-paper@conference-deadlines
+DTSTAMP:20270216T115959Z
+DTSTART:20270216T115959Z
+DTEND:20270216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:WiSec 2027 deadline (Round 2)
+DESCRIPTION:ACM Conference on Security and Privacy in Wireless and Mobile N
+ etworks\nhttps://ntu-dtc.github.io/wisec2027/\nLocation: Singapore
+URL:https://ntu-dtc.github.io/wisec2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:mobilehci-2027-0-abstract@conference-deadlines
@@ -5369,6 +5302,29 @@ SUMMARY:IROS 2027 deadline (Paper submission deadline: March 1\, 2027\; exa
 DESCRIPTION:IEEE/RSJ International Conference on Intelligent Robots and Sys
  tems\nhttps://2027.ieee-iros.org/\nLocation: Florence\, Italy
 URL:https://2027.ieee-iros.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:icws-2027-0-paper@conference-deadlines
+DTSTAMP:20270304T115959Z
+DTSTART:20270304T115959Z
+DTEND:20270304T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:ICWS 2027 deadline
+DESCRIPTION:IEEE International Conference on Web Services (Research Track)\
+ nhttps://services.conferences.computer.org/2027/icws-2027/\nLocation: Abu 
+ Dhabi\, UAE
+URL:https://services.conferences.computer.org/2027/icws-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:cloud-2027-0-paper@conference-deadlines
+DTSTAMP:20270304T115959Z
+DTSTART:20270304T115959Z
+DTEND:20270304T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:Cloud 2027 deadline
+DESCRIPTION:IEEE International Conference on Cloud Computing\nhttps://servi
+ ces.conferences.computer.org/2027/cloud-2027/\nLocation: Abu Dhabi\, UAE
+URL:https://services.conferences.computer.org/2027/cloud-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:icdar-2027-0-abstract@conference-deadlines
@@ -5898,6 +5854,28 @@ SUMMARY:SSTD 2027 deadline (Round 2\; Regular research papers\; notificatio
 DESCRIPTION:International Symposium on Spatial and Temporal Data\nhttps://s
  stdconf27.github.io/\nLocation: Raleigh\, North Carolina\, USA
 URL:https://sstdconf27.github.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:qrs-2027-0-abstract@conference-deadlines
+DTSTAMP:20270407T115959Z
+DTSTART:20270407T115959Z
+DTEND:20270407T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:QRS 2027 abstract deadline
+DESCRIPTION:IEEE International Conference on Software Quality\, Reliability
+  and Security\nhttps://qrs27.techconf.org/\nLocation: Paris\, France
+URL:https://qrs27.techconf.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:qrs-2027-0-paper@conference-deadlines
+DTSTAMP:20270421T115959Z
+DTSTART:20270421T115959Z
+DTEND:20270421T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:QRS 2027 deadline
+DESCRIPTION:IEEE International Conference on Software Quality\, Reliability
+  and Security\nhttps://qrs27.techconf.org/\nLocation: Paris\, France
+URL:https://qrs27.techconf.org/
 END:VEVENT
 BEGIN:VEVENT
 UID:cgi-2027-0-paper@conference-deadlines

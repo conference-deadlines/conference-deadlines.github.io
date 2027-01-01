@@ -38,18 +38,6 @@ DESCRIPTION:ACM Workshop on Information Hiding and Multimedia Security\nhtt
 URL:https://www.ihmmsec.org/cms/home/home2026.html
 END:VEVENT
 BEGIN:VEVENT
-UID:wisec-2026-0-paper@conference-deadlines
-DTSTAMP:20260304T115959Z
-DTSTART:20260304T115959Z
-DTEND:20260304T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:WiSec 2026 deadline (Round 2)
-DESCRIPTION:ACM Conference on Security and Privacy in Wireless and Mobile N
- etworks\nhttps://wisec26.events.cispa.de/\nLocation: Saarbrücken\, German
- y
-URL:https://wisec26.events.cispa.de/
-END:VEVENT
-BEGIN:VEVENT
 UID:raid-2026-0-paper@conference-deadlines
 DTSTAMP:20260417T115959Z
 DTSTART:20260417T115959Z
@@ -529,28 +517,6 @@ DESCRIPTION:ACM Conference on Computer and Communications Security\nhttps:/
 URL:https://www.sigsac.org/ccs/CCS2027/
 END:VEVENT
 BEGIN:VEVENT
-UID:ches-2027-0-paper@conference-deadlines
-DTSTAMP:20270116T115959Z
-DTSTART:20270116T115959Z
-DTEND:20270116T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CHES 2027 deadline (Schedule for TCHES Volume 2027/3)
-DESCRIPTION:International Conference on Cryptographic Hardware and Embedded
-  Systems\nhttps://ches.iacr.org/2027/\nLocation: Cancún\, Mexico
-URL:https://ches.iacr.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:ches-2027-1-paper@conference-deadlines
-DTSTAMP:20270416T115959Z
-DTSTART:20270416T115959Z
-DTEND:20270416T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:CHES 2027 deadline (Schedule for TCHES Volume 2027/4)
-DESCRIPTION:International Conference on Cryptographic Hardware and Embedded
-  Systems\nhttps://ches.iacr.org/2027/\nLocation: Cancún\, Mexico
-URL:https://ches.iacr.org/2027/
-END:VEVENT
-BEGIN:VEVENT
 UID:acns-2027-0-paper@conference-deadlines
 DTSTAMP:20270122T115959Z
 DTSTART:20270122T115959Z
@@ -651,6 +617,29 @@ SUMMARY:SACMAT 2027 deadline (Second Cycle)
 DESCRIPTION:ACM Symposium on Access Control Models and Technologies\nhttps:
  //www.sacmat.org/2027/\nLocation: Durham\, England\, United Kingdom
 URL:https://www.sacmat.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ches-2027-0-paper@conference-deadlines
+DTSTAMP:20270216T115959Z
+DTSTART:20270216T115959Z
+DTEND:20270216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:CHES 2027 deadline (Schedule for TCHES Volume 2027/3 (final regular
+  issue\; Issue 4 submission cancelled\; other dates tentative))
+DESCRIPTION:International Conference on Cryptographic Hardware and Embedded
+  Systems\nhttps://ches.iacr.org/2027/\nLocation: Cancún\, Mexico
+URL:https://ches.iacr.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:wisec-2027-0-paper@conference-deadlines
+DTSTAMP:20270216T115959Z
+DTSTART:20270216T115959Z
+DTEND:20270216T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:WiSec 2027 deadline (Round 2)
+DESCRIPTION:ACM Conference on Security and Privacy in Wireless and Mobile N
+ etworks\nhttps://ntu-dtc.github.io/wisec2027/\nLocation: Singapore
+URL:https://ntu-dtc.github.io/wisec2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:soups-2027-0-abstract@conference-deadlines

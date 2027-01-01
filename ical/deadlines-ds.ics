@@ -5,28 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Conference Deadlines - Architecture & Systems
 BEGIN:VEVENT
-UID:podc-2026-0-abstract@conference-deadlines
-DTSTAMP:20260212T115959Z
-DTSTART:20260212T115959Z
-DTEND:20260212T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PODC 2026 abstract deadline
-DESCRIPTION:ACM Symposium on Principles of Distributed Computing\nhttps://w
- ww.podc.org/podc2026/\nLocation: Egham\, England
-URL:https://www.podc.org/podc2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:podc-2026-0-paper@conference-deadlines
-DTSTAMP:20260217T115959Z
-DTSTART:20260217T115959Z
-DTEND:20260217T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:PODC 2026 deadline
-DESCRIPTION:ACM Symposium on Principles of Distributed Computing\nhttps://w
- ww.podc.org/podc2026/\nLocation: Egham\, England
-URL:https://www.podc.org/podc2026/
-END:VEVENT
-BEGIN:VEVENT
 UID:netys-2026-0-abstract@conference-deadlines
 DTSTAMP:20260312T115959Z
 DTSTART:20260312T115959Z
@@ -183,17 +161,6 @@ SUMMARY:ITC-Asia 2026 deadline
 DESCRIPTION:IEEE International Test Conference in Asia\nhttps://www.castest
  .com.cn/itcasia_2026\nLocation: Ningbo Qianhu Hotel\, Ningbo\, China
 URL:https://www.castest.com.cn/itcasia_2026
-END:VEVENT
-BEGIN:VEVENT
-UID:sec-2026-0-paper@conference-deadlines
-DTSTAMP:20260509T115959Z
-DTSTART:20260509T115959Z
-DTEND:20260509T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:SEC 2026 deadline
-DESCRIPTION:ACM/IEEE Symposium on Edge Computing\nhttps://acm-ieee-sec.org/
- 2026/\nLocation: Santa Clara University\, CA\, USA
-URL:https://acm-ieee-sec.org/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:apsys-2026-0-abstract@conference-deadlines
@@ -921,6 +888,30 @@ DESCRIPTION:International Conference on JointCloud Computing\nhttps://ieee-
  cisose-congress.org/2027/jcc/\nLocation: Oxford Brookes University\, Oxfor
  d\, UK
 URL:https://ieee-cisose-congress.org/2027/jcc/
+END:VEVENT
+BEGIN:VEVENT
+UID:podc-2027-0-abstract@conference-deadlines
+DTSTAMP:20270203T115959Z
+DTSTART:20270203T115959Z
+DTEND:20270203T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PODC 2027 abstract deadline
+DESCRIPTION:ACM Symposium on Principles of Distributed Computing\nhttps://w
+ ww.podc.org/podc2027/\nLocation: Reykjavik University\, Reykjavik\, Icelan
+ d
+URL:https://www.podc.org/podc2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:podc-2027-0-paper@conference-deadlines
+DTSTAMP:20270209T115959Z
+DTSTART:20270209T115959Z
+DTEND:20270209T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:PODC 2027 deadline
+DESCRIPTION:ACM Symposium on Principles of Distributed Computing\nhttps://w
+ ww.podc.org/podc2027/\nLocation: Reykjavik University\, Reykjavik\, Icelan
+ d
+URL:https://www.podc.org/podc2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:fast-2028-0-paper@conference-deadlines

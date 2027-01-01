@@ -5,17 +5,6 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Conference Deadlines - Interdisciplinary & Emerging
 BEGIN:VEVENT
-UID:cloud-2026-0-paper@conference-deadlines
-DTSTAMP:20260323T110000Z
-DTSTART:20260323T110000Z
-DTEND:20260323T113000Z
-TRANSP:TRANSPARENT
-SUMMARY:Cloud 2026 deadline
-DESCRIPTION:IEEE International Conference on Cloud Computing\nhttps://servi
- ces.conferences.computer.org/2026/cloud/\nLocation: Sydney\, Australia
-URL:https://services.conferences.computer.org/2026/cloud/
-END:VEVENT
-BEGIN:VEVENT
 UID:isbra-2026-0-paper@conference-deadlines
 DTSTAMP:20260323T115959Z
 DTSTART:20260323T115959Z
@@ -340,6 +329,17 @@ DESCRIPTION:International Conference on Medical Image Computing and Compute
  r Assisted Intervention\nhttps://conferences.miccai.org/2027/en/\nLocation
  : Auckland\, New Zealand
 URL:https://conferences.miccai.org/2027/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:cloud-2027-0-paper@conference-deadlines
+DTSTAMP:20270304T115959Z
+DTSTART:20270304T115959Z
+DTEND:20270304T122959Z
+TRANSP:TRANSPARENT
+SUMMARY:Cloud 2027 deadline
+DESCRIPTION:IEEE International Conference on Cloud Computing\nhttps://servi
+ ces.conferences.computer.org/2027/cloud-2027/\nLocation: Abu Dhabi\, UAE
+URL:https://services.conferences.computer.org/2027/cloud-2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:icic-2027-0-paper@conference-deadlines

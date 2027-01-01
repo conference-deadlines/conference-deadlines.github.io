@@ -31,22 +31,6 @@
   date: July 26-29, 2026
   place: Lisbon, Portugal
   country: Portugal
-- name: PODC
-  description: ACM Symposium on Principles of Distributed Computing
-  year: 2026
-  link: https://www.podc.org/podc2026/
-  deadlines:
-  - date: '2026-02-16T23:59:59-12:00'
-    abstract: '2026-02-11T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-ASTAR
-  tba: true
-  dblp: https://dblp.org/db/conf/podc/index.html
-  date: July 7-9, 2026
-  place: Egham, England
-  country: United Kingdom
 - name: DIMVA
   description: Detection of Intrusions and Malware & Vulnerability Assessment
   year: 2026
@@ -124,22 +108,6 @@
   date: June 17-19, 2026
   place: Florence, Italy
   country: Italy
-- name: WiSec
-  description: ACM Conference on Security and Privacy in Wireless and Mobile Networks
-  year: 2026
-  link: https://wisec26.events.cispa.de/
-  deadlines:
-  - date: '2026-03-03T23:59:59-12:00'
-    comment: Round 2
-  areas:
-  - SC
-  tags:
-  - CORE-B
-  tba: true
-  dblp: https://dblp.org/db/conf/wisec/index.html
-  date: June 30 - July 2, 2026
-  place: Saarbrücken, Germany
-  country: Germany
 - name: COCOON
   description: International Computing and Combinatorics Conference
   year: 2026
@@ -265,36 +233,6 @@
   date: July 5, 2026
   place: Seoul, South Korea
   country: South Korea
-- name: Cloud
-  description: IEEE International Conference on Cloud Computing
-  year: 2026
-  link: https://services.conferences.computer.org/2026/cloud/
-  deadlines:
-  - date: '2026-03-22T23:00:00-12:00'
-  areas:
-  - MX
-  tags:
-  - CORE-B
-  tba: true
-  dblp: https://dblp.org/db/conf/IEEEcloud/index.html
-  date: July 13-17, 2026
-  place: Sydney, Australia
-  country: Australia
-- name: ICWS
-  description: IEEE International Conference on Web Services (Research Track)
-  year: 2026
-  link: https://services.conferences.computer.org/2026/icws-2026/
-  deadlines:
-  - date: '2026-03-22T23:59:59-12:00'
-  areas:
-  - SE
-  tags:
-  - CORE-A
-  tba: true
-  dblp: https://dblp.org/db/conf/icws/index.html
-  date: July 13-18, 2026
-  place: Sydney, Australia
-  country: Australia
 - name: SSE
   description: IEEE International Conference on Software Services Engineering
   year: 2026
@@ -593,22 +531,6 @@
   date: November 19-20, 2026
   place: Salt Lake City, Utah, USA
   country: United States
-- name: QRS
-  description: IEEE International Conference on Software Quality, Reliability and Security
-  year: 2026
-  link: https://qrs26.techconf.org/
-  deadlines:
-  - date: '2026-04-22T23:59:59-12:00'
-    abstract: '2026-04-08T23:59:59-12:00'
-  areas:
-  - SE
-  tags:
-  - CORE-C
-  tba: true
-  dblp: https://dblp.org/db/conf/qrs/index.html
-  date: July 22-25, 2026
-  place: University of Florence, Florence, Italy
-  country: Italy
 - name: ASSETS
   description: ACM SIGACCESS Conference on Computers and Accessibility
   year: 2026
@@ -798,21 +720,6 @@
   dblp: https://dblp.org/db/conf/sas/index.html
   date: October 6-8, 2026
   place: Oakland, California, USA
-  country: United States
-- name: SEC
-  description: ACM/IEEE Symposium on Edge Computing
-  year: 2026
-  link: https://acm-ieee-sec.org/2026/
-  deadlines:
-  - date: '2026-05-08T23:59:59-12:00'
-  areas:
-  - DS
-  tags:
-  - CORE-N
-  tba: true
-  dblp: https://dblp.org/db/conf/ieeesec/index.html
-  date: Oct 13-16, 2026
-  place: Santa Clara University, CA, USA
   country: United States
 - name: INSCRYPT
   description: International Conference on Information Security and Cryptology
@@ -4029,23 +3936,6 @@
   date: October 11-15, 2027
   place: Atlanta, USA
   country: United States
-- name: CHES
-  description: International Conference on Cryptographic Hardware and Embedded Systems
-  year: 2027
-  link: https://ches.iacr.org/2027/
-  deadlines:
-  - date: '2027-01-15T23:59:59-12:00'
-    comment: Schedule for TCHES Volume 2027/3
-  - date: '2027-04-15T23:59:59-12:00'
-    comment: Schedule for TCHES Volume 2027/4
-  areas:
-  - SC
-  tags:
-  - CORE-A
-  dblp: https://dblp.org/db/conf/ches/index.html
-  date: September 6 - 9, 2027
-  place: Cancún, Mexico
-  country: Mexico
 - name: ISIT
   description: IEEE International Symposium on Information Theory
   year: 2027
@@ -4740,6 +4630,21 @@
   date: June 21-25, 2027
   place: Singapore
   country: Singapore
+- name: PODC
+  description: ACM Symposium on Principles of Distributed Computing
+  year: 2027
+  link: https://www.podc.org/podc2027/
+  deadlines:
+  - date: '2027-02-08T23:59:59-12:00'
+    abstract: '2027-02-02T23:59:59-12:00'
+  areas:
+  - DS
+  tags:
+  - CORE-ASTAR
+  dblp: https://dblp.org/db/conf/podc/index.html
+  date: June 21-25, 2027
+  place: Reykjavik University, Reykjavik, Iceland
+  country: Iceland
 - name: InterSpeech
   description: Conference of the International Speech Communication Association
   year: 2027
@@ -4785,6 +4690,36 @@
   date: July 19-21, 2027
   place: Durham, England, United Kingdom
   country: United Kingdom
+- name: CHES
+  description: International Conference on Cryptographic Hardware and Embedded Systems
+  year: 2027
+  link: https://ches.iacr.org/2027/
+  deadlines:
+  - date: '2027-02-15T23:59:59-12:00'
+    comment: Schedule for TCHES Volume 2027/3 (final regular issue; Issue 4 submission cancelled; other dates tentative)
+  areas:
+  - SC
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/ches/index.html
+  date: September 6 - 9, 2027
+  place: Cancún, Mexico
+  country: Mexico
+- name: WiSec
+  description: ACM Conference on Security and Privacy in Wireless and Mobile Networks
+  year: 2027
+  link: https://ntu-dtc.github.io/wisec2027/
+  deadlines:
+  - date: '2027-02-15T23:59:59-12:00'
+    comment: Round 2
+  areas:
+  - SC
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/wisec/index.html
+  date: June 29 - July 2, 2027
+  place: Singapore
+  country: Singapore
 - name: MobileHCI
   description: ACM International Conference on Mobile Human-Computer Interaction
   year: 2027
@@ -5027,6 +4962,34 @@
   date: September 27 - October 1, 2027
   place: Florence, Italy
   country: Italy
+- name: ICWS
+  description: IEEE International Conference on Web Services (Research Track)
+  year: 2027
+  link: https://services.conferences.computer.org/2027/icws-2027/
+  deadlines:
+  - date: '2027-03-03T23:59:59-12:00'
+  areas:
+  - SE
+  tags:
+  - CORE-A
+  dblp: https://dblp.org/db/conf/icws/index.html
+  date: July 5-9, 2027
+  place: Abu Dhabi, UAE
+  country: United Arab Emirates
+- name: Cloud
+  description: IEEE International Conference on Cloud Computing
+  year: 2027
+  link: https://services.conferences.computer.org/2027/cloud-2027/
+  deadlines:
+  - date: '2027-03-03T23:59:59-12:00'
+  areas:
+  - MX
+  tags:
+  - CORE-B
+  dblp: https://dblp.org/db/conf/IEEEcloud/index.html
+  date: July 5-9, 2027
+  place: Abu Dhabi, UAE
+  country: United Arab Emirates
 - name: ICDAR
   description: International Conference on Document Analysis and Recognition
   year: 2027
@@ -5437,6 +5400,21 @@
   date: August 9-11, 2027
   place: Raleigh, North Carolina, USA
   country: United States
+- name: QRS
+  description: IEEE International Conference on Software Quality, Reliability and Security
+  year: 2027
+  link: https://qrs27.techconf.org/
+  deadlines:
+  - date: '2027-04-20T23:59:59-12:00'
+    abstract: '2027-04-06T23:59:59-12:00'
+  areas:
+  - SE
+  tags:
+  - CORE-C
+  dblp: https://dblp.org/db/conf/qrs/index.html
+  date: July 20-22, 2027
+  place: Paris, France
+  country: France
 - name: CGI
   description: Computer Graphics International
   year: 2027
