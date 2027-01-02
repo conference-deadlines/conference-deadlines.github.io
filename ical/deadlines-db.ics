@@ -266,72 +266,6 @@ DESCRIPTION:European Semantic Web Conference\nhttps://2027.eswc-conferences
 URL:https://2027.eswc-conferences.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:vldb-2027-0-abstract@conference-deadlines
-DTSTAMP:20261226T010000Z
-DTSTART:20261226T010000Z
-DTEND:20261226T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 abstract deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-0-paper@conference-deadlines
-DTSTAMP:20270102T010000Z
-DTSTART:20270102T010000Z
-DTEND:20270102T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-1-abstract@conference-deadlines
-DTSTAMP:20270126T010000Z
-DTSTART:20270126T010000Z
-DTEND:20270126T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 abstract deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-1-paper@conference-deadlines
-DTSTAMP:20270202T010000Z
-DTSTART:20270202T010000Z
-DTEND:20270202T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-2-abstract@conference-deadlines
-DTSTAMP:20270226T010000Z
-DTSTART:20270226T010000Z
-DTEND:20270226T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 abstract deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-2-paper@conference-deadlines
-DTSTAMP:20270302T010000Z
-DTSTART:20270302T010000Z
-DTEND:20270302T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
 UID:sigmod-2028-0-abstract@conference-deadlines
 DTSTAMP:20270111T115959Z
 DTSTART:20270111T115959Z
@@ -453,6 +387,50 @@ SUMMARY:SIGKDD 2027 deadline (2nd round of 2 total rounds)
 DESCRIPTION:ACM Knowledge Discovery and Data Mining\nhttps://kdd2027.kdd.or
  g/\nLocation: San Jose\, California\, USA
 URL:https://kdd2027.kdd.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-0-abstract@conference-deadlines
+DTSTAMP:20270126T010000Z
+DTSTART:20270126T010000Z
+DTEND:20270126T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 abstract deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-0-paper@conference-deadlines
+DTSTAMP:20270202T010000Z
+DTSTART:20270202T010000Z
+DTEND:20270202T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-1-abstract@conference-deadlines
+DTSTAMP:20270226T010000Z
+DTSTART:20270226T010000Z
+DTEND:20270226T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 abstract deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-1-paper@conference-deadlines
+DTSTAMP:20270302T010000Z
+DTSTART:20270302T010000Z
+DTEND:20270302T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:apweb-waim-2027-0-paper@conference-deadlines

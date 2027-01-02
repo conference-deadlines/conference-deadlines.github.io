@@ -30,17 +30,6 @@ DESCRIPTION:ACM International Conference on Supporting Group Work\nhttps://
 URL:https://group.acm.org/conferences/group27/
 END:VEVENT
 BEGIN:VEVENT
-UID:assets-2026-0-paper@conference-deadlines
-DTSTAMP:20260423T115959Z
-DTSTART:20260423T115959Z
-DTEND:20260423T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ASSETS 2026 deadline
-DESCRIPTION:ACM SIGACCESS Conference on Computers and Accessibility\nhttps:
- //assets26.sigaccess.org/\nLocation: Porto\, Portugal
-URL:https://assets26.sigaccess.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:icmi-2026-0-abstract@conference-deadlines
 DTSTAMP:20260414T065959Z
 DTSTART:20260414T065959Z

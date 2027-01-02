@@ -572,17 +572,6 @@ DESCRIPTION:SIAM International Conference on Data Mining\nhttps://www.siam.
 URL:https://www.siam.org/conferences-events/siam-conferences/sdm26/
 END:VEVENT
 BEGIN:VEVENT
-UID:assets-2026-0-paper@conference-deadlines
-DTSTAMP:20260423T115959Z
-DTSTART:20260423T115959Z
-DTEND:20260423T122959Z
-TRANSP:TRANSPARENT
-SUMMARY:ASSETS 2026 deadline
-DESCRIPTION:ACM SIGACCESS Conference on Computers and Accessibility\nhttps:
- //assets26.sigaccess.org/\nLocation: Porto\, Portugal
-URL:https://assets26.sigaccess.org/
-END:VEVENT
-BEGIN:VEVENT
 UID:esa-2026-0-abstract@conference-deadlines
 DTSTAMP:20260422T115959Z
 DTSTART:20260422T115959Z
@@ -3838,72 +3827,6 @@ DESCRIPTION:The Annual Conference of the North American Chapter of the Asso
 URL:https://2027.naacl.org/
 END:VEVENT
 BEGIN:VEVENT
-UID:vldb-2027-0-abstract@conference-deadlines
-DTSTAMP:20261226T010000Z
-DTSTART:20261226T010000Z
-DTEND:20261226T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 abstract deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-0-paper@conference-deadlines
-DTSTAMP:20270102T010000Z
-DTSTART:20270102T010000Z
-DTEND:20270102T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-1-abstract@conference-deadlines
-DTSTAMP:20270126T010000Z
-DTSTART:20270126T010000Z
-DTEND:20270126T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 abstract deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-1-paper@conference-deadlines
-DTSTAMP:20270202T010000Z
-DTSTART:20270202T010000Z
-DTEND:20270202T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-2-abstract@conference-deadlines
-DTSTAMP:20270226T010000Z
-DTSTART:20270226T010000Z
-DTEND:20270226T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 abstract deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
-UID:vldb-2027-2-paper@conference-deadlines
-DTSTAMP:20270302T010000Z
-DTSTART:20270302T010000Z
-DTEND:20270302T013000Z
-TRANSP:TRANSPARENT
-SUMMARY:VLDB 2027 deadline
-DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
- vldb.org/2027/\nLocation: Athens\, Greece
-URL:https://www.vldb.org/2027/
-END:VEVENT
-BEGIN:VEVENT
 UID:acl-2027-0-paper@conference-deadlines
 DTSTAMP:20270105T115959Z
 DTSTART:20270105T115959Z
@@ -4743,6 +4666,50 @@ DESCRIPTION:IEEE/ACM Conference on Connected Health: Applications\, Systems
   and Engineering Technologies\nhttps://conferences.computer.org/chase2027/
  \nLocation: Chapel Hill\, NC\, USA
 URL:https://conferences.computer.org/chase2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-0-abstract@conference-deadlines
+DTSTAMP:20270126T010000Z
+DTSTART:20270126T010000Z
+DTEND:20270126T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 abstract deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-0-paper@conference-deadlines
+DTSTAMP:20270202T010000Z
+DTSTART:20270202T010000Z
+DTEND:20270202T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-1-abstract@conference-deadlines
+DTSTAMP:20270226T010000Z
+DTSTART:20270226T010000Z
+DTEND:20270226T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 abstract deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:vldb-2027-1-paper@conference-deadlines
+DTSTAMP:20270302T010000Z
+DTSTART:20270302T010000Z
+DTEND:20270302T013000Z
+TRANSP:TRANSPARENT
+SUMMARY:VLDB 2027 deadline
+DESCRIPTION:International Conference on Very Large Data Bases\nhttps://www.
+ vldb.org/2027/\nLocation: Athens\, Greece
+URL:https://www.vldb.org/2027/
 END:VEVENT
 BEGIN:VEVENT
 UID:jcc-2027-0-abstract@conference-deadlines
